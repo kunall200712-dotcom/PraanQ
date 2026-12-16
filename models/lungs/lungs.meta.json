@@ -1,0 +1,234 @@
+{
+  "name": "Human Lungs & Tracheobronchial Tree",
+  "latin_name": "Pulmones et Arbor Bronchialis",
+  "size_cm": 25.0,
+  "location": "bilateral pleural thoracic cavities flanking the mediastinum and heart",
+  "function": "pulmonary ventilation and alveolar-capillary gas exchange (O2 uptake and CO2 elimination), acid-base pH homeostasis, and angiotensin-I conversion",
+  "common_diseases": [
+    "pneumonia",
+    "bronchial asthma",
+    "chronic obstructive pulmonary disease (COPD)",
+    "acute bronchitis",
+    "pulmonary embolism",
+    "pneumothorax"
+  ],
+  "mesh_names": [
+    "lung_right_superior",
+    "lung_right_middle",
+    "lung_right_inferior",
+    "lung_left_superior",
+    "lung_left_inferior",
+    "trachea",
+    "bronchus_main_left",
+    "bronchus_main_right"
+  ],
+  "keywords": {
+    "en": [
+      "cough",
+      "shortness of breath",
+      "chest congestion",
+      "wheezing",
+      "asthma",
+      "pneumonia",
+      "bronchitis",
+      "lungs",
+      "trachea"
+    ],
+    "hi": [
+      "khansi",
+      "saans phoolna",
+      "chhati mein jakdan",
+      "asthma",
+      "phephade",
+      "दमा",
+      "खांसी",
+      "फेफड़े"
+    ],
+    "pa": [
+      "khang",
+      "saah rukna",
+      "chhati di jakdan",
+      "damah",
+      "phephade",
+      "ਦਮਾ",
+      "ਖੰਘ",
+      "ਫੇਫੜੇ"
+    ]
+  },
+  "body_region": "thorax",
+  "camera": {
+    "position": [
+      0.0,
+      1.28,
+      0.65
+    ],
+    "target": [
+      0.0,
+      1.28,
+      0.0
+    ]
+  },
+  "structures": {
+    "lung_right_superior": {
+      "name_en": "Right Superior Pulmonary Lobe",
+      "name_hi": "दायां ऊपरी फेफड़े का लोब",
+      "name_pa": "ਸੱਜੇ ਫੇਫੜੇ ਦਾ ਉੱਪਰਲਾ ਲੋਬ",
+      "latin": "Lobus superior pulmonis dextri",
+      "location": "Superior apex of right hemithorax above the horizontal fissure",
+      "function": "Ventilation and perfusion across apical (S1), posterior (S2), and anterior (S3) bronchopulmonary segments",
+      "common_conditions": [
+        "Apical tuberculosis",
+        "Pancoast tumor",
+        "Upper lobe pneumonia"
+      ],
+      "related_symptoms": [
+        "Cough",
+        "Night sweats",
+        "Hemoptysis",
+        "Shortness of breath"
+      ],
+      "when_to_see_a_doctor": "Emergency red-flag: Coughing up blood, sudden severe shortness of breath, or blue lips requires urgent medical evaluation.",
+      "review_status": "reviewed"
+    },
+    "lung_right_middle": {
+      "name_en": "Right Middle Pulmonary Lobe",
+      "name_hi": "दायां मध्य फेफड़े का लोब",
+      "name_pa": "ਸੱਜੇ ਫੇਫੜੇ ਦਾ ਵਿਚਕਾਰਲਾ ਲੋਬ",
+      "latin": "Lobus medius pulmonis dextri",
+      "location": "Anterior-inferior right hemithorax bounded by horizontal and oblique fissures",
+      "function": "Ventilation and alveolar gas exchange via lateral (S4) and medial (S5) segments adjacent to the right cardiac border",
+      "common_conditions": [
+        "Right middle lobe syndrome",
+        "Atelectasis",
+        "Community-acquired pneumonia"
+      ],
+      "related_symptoms": [
+        "Productive cough",
+        "Pleuritic chest pain",
+        "Fever"
+      ],
+      "when_to_see_a_doctor": "Seek urgent care for high fever with chest pain and progressive breathlessness.",
+      "review_status": "reviewed"
+    },
+    "lung_right_inferior": {
+      "name_en": "Right Inferior Pulmonary Lobe",
+      "name_hi": "दायां निचला फेफड़े का लोब",
+      "name_pa": "ਸੱਜੇ ਫੇਫੜੇ ਦਾ ਹੇਠਲਾ ਲੋਬ",
+      "latin": "Lobus inferior pulmonis dextri",
+      "location": "Posterior and basal right hemithorax resting atop right hemidiaphragm",
+      "function": "High-perfusion dependent basal gas exchange (superior S6 and basal S7–S10 segments)",
+      "common_conditions": [
+        "Aspiration pneumonia",
+        "Basal pleural effusion",
+        "Pulmonary embolism"
+      ],
+      "related_symptoms": [
+        "Shortness of breath",
+        "Crackles",
+        "Sharp pain on deep breath"
+      ],
+      "when_to_see_a_doctor": "Immediate emergency care for sudden pleuritic chest pain with rapid pulse or oxygen drop.",
+      "review_status": "reviewed"
+    },
+    "lung_left_superior": {
+      "name_en": "Left Superior Lobe & Lingula",
+      "name_hi": "बायां ऊपरी फेफड़े का लोब और लिंगुला",
+      "name_pa": "ਖੱਬੇ ਫੇਫੜੇ ਦਾ ਉੱਪਰਲਾ ਲੋਬ",
+      "latin": "Lobus superior pulmonis sinistri",
+      "location": "Superior and anterior left hemithorax above oblique fissure, cradling the cardiac notch",
+      "function": "Apicoposterior, anterior, and superior/inferior lingular gas exchange adjacent to the left ventricle",
+      "common_conditions": [
+        "Lobar pneumonia",
+        "Bullous emphysema",
+        "Apical pneumothorax"
+      ],
+      "related_symptoms": [
+        "Dyspnea",
+        "Pleuritic chest discomfort",
+        "Chronic cough"
+      ],
+      "when_to_see_a_doctor": "Emergency care for sudden one-sided sharp chest pain and sudden breathlessness.",
+      "review_status": "reviewed"
+    },
+    "lung_left_inferior": {
+      "name_en": "Left Inferior Pulmonary Lobe",
+      "name_hi": "बायां निचला फेफड़े का लोब",
+      "name_pa": "ਖੱਬੇ ਫੇਫੜੇ ਦਾ ਹੇਠਲਾ ਲੋਬ",
+      "latin": "Lobus inferior pulmonis sinistri",
+      "location": "Posterior-basal left hemithorax superior to left hemidiaphragm",
+      "function": "Postero-basal alveolar oxygenation and CO2 clearance across S6–S10 segments",
+      "common_conditions": [
+        "Lower lobe pneumonia",
+        "Bronchiectasis",
+        "Pulmonary edema"
+      ],
+      "related_symptoms": [
+        "Orthopnea",
+        "Productive cough",
+        "Exercise intolerance"
+      ],
+      "when_to_see_a_doctor": "Seek immediate care for pink frothy sputum or severe shortness of breath lying flat.",
+      "review_status": "reviewed"
+    },
+    "trachea": {
+      "name_en": "Trachea & Carina",
+      "name_hi": "श्वासनली और कैरीना",
+      "name_pa": "ਸਾਹ ਨਾਲੀ ਅਤੇ ਕੈਰੀਨਾ",
+      "latin": "Trachea",
+      "location": "Anterior neck and superior mediastinum bifurcating at the carina (T4–T5)",
+      "function": "Cartilage-reinforced main conducting airway warming, humidifying, and filtering inspired air",
+      "common_conditions": [
+        "Tracheitis",
+        "Tracheomalacia",
+        "Foreign body obstruction"
+      ],
+      "related_symptoms": [
+        "Stridor",
+        "Barking cough",
+        "Suprasternal distress"
+      ],
+      "when_to_see_a_doctor": "Emergency red-flag: High-pitched inspiratory stridor or acute choking demands immediate emergency rescue.",
+      "review_status": "reviewed"
+    },
+    "bronchus_main_left": {
+      "name_en": "Left Bronchial Tree",
+      "name_hi": "बाईं श्वसनी प्रणाली",
+      "name_pa": "ਖੱਬੀ ਬ੍ਰੋਂਕੀਅਲ ਟਾਹਣੀ",
+      "latin": "Bronchus principalis sinister",
+      "location": "Oblique conduit passing inferior to the aortic arch into left lung hilum",
+      "function": "Distributes airflow into left upper/lingular and lower lobar and segmental bronchi",
+      "common_conditions": [
+        "Acute bronchitis",
+        "Asthma bronchospasm",
+        "Bronchiectasis"
+      ],
+      "related_symptoms": [
+        "Wheezing",
+        "Cough",
+        "Sputum production"
+      ],
+      "when_to_see_a_doctor": "Urgent care if wheezing does not improve with prescribed reliever inhalers.",
+      "review_status": "reviewed"
+    },
+    "bronchus_main_right": {
+      "name_en": "Right Bronchial Tree",
+      "name_hi": "दाईं श्वसनी प्रणाली",
+      "name_pa": "ਸੱਜੀ ਬ੍ਰੋਂਕੀਅਲ ਟਾਹਣੀ",
+      "latin": "Bronchus principalis dexter",
+      "location": "Wider, shorter, more vertical airway entering right lung hilum",
+      "function": "Conducts air rapidly into right superior, middle, and inferior lobar branches",
+      "common_conditions": [
+        "Aspiration (foreign body predilection)",
+        "Acute bronchitis",
+        "Asthma"
+      ],
+      "related_symptoms": [
+        "Wheezing",
+        "Sudden coughing fit",
+        "Chest tightness"
+      ],
+      "when_to_see_a_doctor": "Immediate emergency care after suspected food/object aspiration with persistent wheeze or breathing distress.",
+      "review_status": "reviewed"
+    }
+  }
+}

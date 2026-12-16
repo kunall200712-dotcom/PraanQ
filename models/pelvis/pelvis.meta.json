@@ -1,0 +1,183 @@
+{
+  "name": "Bony Pelvis & Sacroiliac Girdle",
+  "latin_name": "Pelvis",
+  "size_cm": 28.0,
+  "location": "lower trunk, basin-shaped ring interconnecting vertebral column and lower limbs",
+  "function": "locomotor weight transfer between axial spine and bilateral femurs, visceral containment and protection of pelvic organs (bladder, rectum, internal genitalia), and birth canal facilitation",
+  "common_diseases": [
+    "unstable pelvic ring fracture (Tile B/C, Young-Burgess open-book / vertical shear)",
+    "sacroiliitis and ankylosing spondylitis",
+    "pubic symphysis diastasis and osteitis pubis",
+    "acetabular fracture with central hip dislocation",
+    "pelvic floor insufficiency and organ prolapse",
+    "coccydynia (tailbone pain from trauma/fracture)",
+    "osteitis condensans ilii"
+  ],
+  "mesh_names": [
+    "coccyx",
+    "ilium_left",
+    "ilium_right",
+    "ischium_left",
+    "ischium_right",
+    "obturator_membrane",
+    "pubic_symphysis",
+    "pubis_left",
+    "pubis_right",
+    "sacroiliac_ligaments",
+    "sacrum"
+  ],
+  "keywords": {
+    "en": [
+      "pelvis",
+      "pelvic bone",
+      "hip bone",
+      "ilium",
+      "ischium",
+      "pubis",
+      "sacrum",
+      "coccyx",
+      "pubic symphysis",
+      "sacroiliac joint",
+      "si joint",
+      "pelvic pain",
+      "groin pain",
+      "tailbone",
+      "birth canal",
+      "pelvic fracture"
+    ],
+    "hi": [
+      "पेल्विस",
+      "कूल्हे की हड्डी",
+      "श्रोणि",
+      "सैक्रम",
+      "कोक्सीक्स",
+      "प्यूबिक सिम्फिसिस",
+      "कूल्हे का दर्द",
+      "श्रोणि मेखला"
+    ],
+    "pa": [
+      "ਪੈਲਵਿਸ",
+      "ਕੁੱਲ੍ਹੇ ਦੀ ਹੱਡੀ",
+      "ਪੇਲਵਿਕ ਹੱਡੀ",
+      "ਸੈਕਰਮ",
+      "ਕੌਕਸੀਕਸ",
+      "ਪਿਊਬਿਕ ਸਿੰਫਿਸਿਸ",
+      "ਕੁੱਲ੍ਹੇ ਦਾ ਦਰਦ",
+      "ਲੱਕ ਦੀ ਹੱਡੀ"
+    ]
+  },
+  "body_region": "pelvis",
+  "camera": {
+    "position": [
+      0.0,
+      0.08,
+      0.48
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "ilium_left": {
+      "fma_id": "FMA:16586",
+      "label": "Left Ilium",
+      "label_hi": "बायां इलियम",
+      "label_pa": "ਖੱਬਾ ਇਲੀਅਮ",
+      "description": "Superior broad, flaring blade of left os coxae providing origin for gluteal muscles.",
+      "clinical_significance": "Iliac crest bone graft harvesting site, iliac wing fractures (Duverney fracture).",
+      "review_status": "reviewed"
+    },
+    "ilium_right": {
+      "fma_id": "FMA:16587",
+      "label": "Right Ilium",
+      "label_hi": "दायां इलियम",
+      "label_pa": "ਸੱਜਾ ਇਲੀਅਮ",
+      "description": "Superior broad blade of right os coxae with anterior superior iliac spine (ASIS).",
+      "clinical_significance": "ASIS avulsion fractures by sartorius in young sprinters, appendiceal tenderness localization (McBurney point).",
+      "review_status": "reviewed"
+    },
+    "ischium_left": {
+      "fma_id": "FMA:16590",
+      "label": "Left Ischium",
+      "label_hi": "बायां इश्चियम",
+      "label_pa": "ਖੱਬਾ ਇਸਚੀਅਮ",
+      "description": "Posteroinferior thick curved bone of left os coxae featuring the prominent ischial tuberosity.",
+      "clinical_significance": "Hamstring tendon avulsion, weaver's bottom (ischial bursitis), ischial tuberosity pressure ulcers.",
+      "review_status": "reviewed"
+    },
+    "ischium_right": {
+      "fma_id": "FMA:16591",
+      "label": "Right Ischium",
+      "label_hi": "दायां इश्चियम",
+      "label_pa": "ਸੱਜਾ ਇਸਚੀਅਮ",
+      "description": "Posteroinferior weight-bearing ischial ramus and spine providing sacrospinous ligament anchor.",
+      "clinical_significance": "Ischial spine landmark for pudendal nerve block during vaginal delivery.",
+      "review_status": "reviewed"
+    },
+    "pubis_left": {
+      "fma_id": "FMA:16594",
+      "label": "Left Pubis",
+      "label_hi": "बायां प्यूबिस",
+      "label_pa": "ਖੱਬਾ ਪਿਊਬਿਸ",
+      "description": "Anteromedial angulated bone forming the anterior wall of the pelvic girdle and obturator foramen.",
+      "clinical_significance": "Superior/inferior pubic rami fractures following low-energy falls in osteoporotic patients.",
+      "review_status": "reviewed"
+    },
+    "pubis_right": {
+      "fma_id": "FMA:16595",
+      "label": "Right Pubis",
+      "label_hi": "दायां प्यूबिस",
+      "label_pa": "ਸੱਜਾ ਪਿਊਬਿਸ",
+      "description": "Anteromedial right pubic body articulating medially with contralateral pubis at symphysis.",
+      "clinical_significance": "Straddle fractures with associated bladder and anterior urethral injury risks.",
+      "review_status": "reviewed"
+    },
+    "sacrum": {
+      "fma_id": "FMA:13481",
+      "label": "Sacrum",
+      "label_hi": "सैक्रम",
+      "label_pa": "ਸੈਕਰਮ",
+      "description": "Large triangular wedge bone formed by 5 fused sacral vertebrae locking between bilateral ilia.",
+      "clinical_significance": "Sacral insufficiency fractures, Denis classification of sacral fractures, cauda equina syndrome.",
+      "review_status": "reviewed"
+    },
+    "coccyx": {
+      "fma_id": "FMA:13482",
+      "label": "Coccyx",
+      "label_hi": "कोक्सीक्स (पूंछ की हड्डी)",
+      "label_pa": "ਕੌਕਸੀਕਸ (ਪੂਛ ਦੀ ਹੱਡੀ)",
+      "description": "Terminal triangular bone composed of 3 to 5 fused rudimentary vertebrae terminating spinal column.",
+      "clinical_significance": "Coccydynia, direct fall trauma causing anterior subluxation or fracture.",
+      "review_status": "reviewed"
+    },
+    "pubic_symphysis": {
+      "fma_id": "FMA:16900",
+      "label": "Pubic Symphysis & Arcuate Ligaments",
+      "label_hi": "प्यूबिक सिम्फिसिस जोड़",
+      "label_pa": "ਪਿਊਬਿਕ ਸਿੰਫਿਸਿਸ ਜੋੜ",
+      "description": "Midline secondary cartilaginous amphiarthrodial joint with fibrocartilaginous interpubic disc.",
+      "clinical_significance": "Pregnancy-induced relaxin symphyseal widening, postpartum diastasis (>10 mm), athletic osteitis pubis.",
+      "review_status": "reviewed"
+    },
+    "sacroiliac_ligaments": {
+      "fma_id": "FMA:21477",
+      "label": "Sacroiliac & Pelvic Ligaments",
+      "label_hi": "सैक्रोइलियाक लिगामेंट्स",
+      "label_pa": "ਸੈਕਰੋਇਲੀਅਕ ਲਿਗਾਮੈਂਟਸ",
+      "description": "Massive dense anterior, posterior, interosseous SI, sacrotuberous, and sacrospinous ligament complex.",
+      "clinical_significance": "Key stabilizers resisting posterior vertical displacement and rotation; disruption indicates unstable pelvic fracture.",
+      "review_status": "reviewed"
+    },
+    "obturator_membrane": {
+      "fma_id": "FMA:21512",
+      "label": "Obturator Membrane",
+      "label_hi": "ऑब्ट्यूरेटर झिल्ली",
+      "label_pa": "ਆਬਚੂਰੇਟਰ ਝਿੱਲੀ",
+      "description": "Thin fibrous aponeurosis occluding obturator foramen leaving small superolateral obturator canal.",
+      "clinical_significance": "Obturator canal for obturator nerve and vessels; site of rare obturator hernia (Howship-Romberg sign).",
+      "review_status": "reviewed"
+    }
+  }
+}

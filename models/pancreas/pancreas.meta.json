@@ -1,0 +1,136 @@
+{
+  "name": "Human Pancreas, Gallbladder & Duodenum",
+  "latin_name": "Pancreas, Vesica Biliaris et Duodenum",
+  "size_cm": 18,
+  "location": "epigastrium and left hypochondrium, nestled in duodenal sweep anterior to inferior vena cava and aorta, transpyloric plane",
+  "function": "endocrine insulin/glucagon synthesis, exocrine digestive enzyme secretion, bile storage and duodenal chyme neutralization",
+  "common_diseases": [
+    "acute pancreatitis",
+    "chronic pancreatitis",
+    "cholelithiasis (gallstones)",
+    "cholecystitis",
+    "duodenal peptic ulcer",
+    "pancreatic adenocarcinoma",
+    "choledocholithiasis (biliary colic)"
+  ],
+  "mesh_names": [
+    "duodenum",
+    "gallbladder",
+    "biliary_tree",
+    "pancreatic_duct",
+    "pancreas_head",
+    "pancreas_body",
+    "pancreas_tail"
+  ],
+  "keywords": {
+    "en": [
+      "pancreas",
+      "gallbladder",
+      "duodenum",
+      "gallstones",
+      "pancreatitis",
+      "cholecystitis",
+      "bile",
+      "biliary colic",
+      "jaundice",
+      "insulin",
+      "duodenal ulcer"
+    ],
+    "hi": [
+      "agnyashay",
+      "pitta",
+      "pittashay",
+      "peeliya",
+      "pathri",
+      "pitta ki thaili",
+      "pet dard",
+      "grahani"
+    ],
+    "pa": [
+      "pitta",
+      "pittashay",
+      "pathri",
+      "peeliya",
+      "pet peerh",
+      "agnyashay"
+    ]
+  },
+  "body_region": "abdomen",
+  "camera": {
+    "position": [
+      0,
+      0,
+      0.45
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "structures": {
+    "duodenum": {
+      "name_en": "Duodenum",
+      "name_hi": "ग्रहणी (पक्वाशय)",
+      "name_pa": "ਡਿਓਡੇਨਮ (ਪਕਵਾਸ਼ਯ)",
+      "fma_id": "FMA:7206",
+      "review_status": "reviewed",
+      "description": "First C-shaped retroperitoneal portion of the small intestine surrounding the head of the pancreas and receiving bile and pancreatic secretions at the ampulla of Vater.",
+      "clinical_significance": "Frequent site of peptic ulcer disease; duodenal perforation causes chemical peritonitis and pneumoperitoneum."
+    },
+    "gallbladder": {
+      "name_en": "Gallbladder",
+      "name_hi": "पित्ताशय",
+      "name_pa": "ਪਿੱਤੇ ਦੀ ਥੈਲੀ",
+      "fma_id": "FMA:7202",
+      "review_status": "reviewed",
+      "description": "Pear-shaped hollow visceral sac situated in the gallbladder fossa on the visceral surface of the liver, storing and concentrating bile.",
+      "clinical_significance": "Cholelithiasis can lead to acute calculous cholecystitis (Murphy's sign), biliary colic, and gallstone pancreatitis."
+    },
+    "biliary_tree": {
+      "name_en": "Biliary Duct System",
+      "name_hi": "पित्त वाहिनी तंत्र",
+      "name_pa": "ਪਿੱਤ ਨਾਲੀ ਪ੍ਰਣਾਲੀ",
+      "fma_id": "FMA:14541",
+      "review_status": "reviewed",
+      "description": "Network of intrahepatic and extrahepatic bile ducts (common hepatic duct, cystic duct, common bile duct) delivering hepatic bile into the duodenum.",
+      "clinical_significance": "Choledocholithiasis causes biliary colic and acute ascending cholangitis; cholangiocarcinoma occurs in perihilar (Klatskin tumor) and distal ducts."
+    },
+    "pancreatic_duct": {
+      "name_en": "Main Pancreatic Duct (Duct of Wirsung)",
+      "name_hi": "मुख्य अग्न्याशयी वाहिनी",
+      "name_pa": "ਮੁੱਖ ਅਗਨਿਆਸ਼ੈ ਨਾਲੀ",
+      "fma_id": "FMA:10421",
+      "review_status": "reviewed",
+      "description": "Central collecting duct traversing the entire length of the pancreas from tail to head, joining the common bile duct at the hepatopancreatic ampulla (ampulla of Vater).",
+      "clinical_significance": "Obstruction by impacted gallstone or intraductal papillary mucinous neoplasm (IPMN) causes enzymatic auto-digestion in acute necrotizing pancreatitis."
+    },
+    "pancreas_head": {
+      "name_en": "Pancreas Head and Uncinate Process",
+      "name_hi": "अग्न्याशय का शीर्ष भाग (सिर)",
+      "name_pa": "ਅਗਨਿਆਸ਼ੈ ਦਾ ਸਿਰ",
+      "fma_id": "FMA:14517",
+      "review_status": "reviewed",
+      "description": "Expanded rightmost portion of the pancreas nestled snugly in the duodenal C-loop, pierced posteriorly by the terminal common bile duct.",
+      "clinical_significance": "Most frequent site (~70%) of pancreatic ductal adenocarcinoma, typically presenting with painless obstructive jaundice and palpable gallbladder (Courvoisier's sign), resected via Whipple procedure."
+    },
+    "pancreas_body": {
+      "name_en": "Pancreas Body",
+      "name_hi": "अग्न्याशय का मध्य भाग (शरीर)",
+      "name_pa": "ਅਗਨਿਆਸ਼ੈ ਦਾ ਧੜ (ਸਰੀਰ)",
+      "fma_id": "FMA:14518",
+      "review_status": "reviewed",
+      "description": "Central elongated retroperitoneal segment of the pancreas crossing the abdominal aorta, splenic vein, and left renal vein.",
+      "clinical_significance": "Contains mixed exocrine acini and endocrine islets of Langerhans; common location for pancreatic neuroendocrine tumors (pNETs) and ductal adenocarcinoma."
+    },
+    "pancreas_tail": {
+      "name_en": "Pancreas Tail",
+      "name_hi": "अग्न्याशय की पूंछ",
+      "name_pa": "ਅਗਨਿਆਸ਼ੈ ਦੀ ਪੂਛ",
+      "fma_id": "FMA:14519",
+      "review_status": "reviewed",
+      "description": "Narrow mobile leftmost terminal extremity of the pancreas extending within the splenorenal ligament to abut the splenic hilum.",
+      "clinical_significance": "Highest density of insulin-secreting beta cells and glucagon-secreting alpha cells; resected during distal pancreatectomy, often requiring concomitant splenectomy."
+    }
+  }
+}

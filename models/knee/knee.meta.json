@@ -1,0 +1,216 @@
+{
+  "name": "Human Knee Joint",
+  "latin_name": "Articulatio Genus",
+  "size_cm": 34.0,
+  "location": "lower limb, between the distal thigh (femur) and the proximal leg (tibia and fibula)",
+  "function": "Compound synovial hinge joint enabling weight-bearing, walking, running, deep flexion, extension, and terminal screw-home medial/lateral rotation",
+  "common_diseases": [
+    "osteoarthritis",
+    "anterior_cruciate_ligament_tear",
+    "posterior_cruciate_ligament_tear",
+    "meniscal_tear",
+    "medial_collateral_ligament_sprain",
+    "patellar_tendinopathy",
+    "chondromalacia_patellae",
+    "prepatellar_bursitis",
+    "baker_cyst",
+    "patellar_dislocation"
+  ],
+  "mesh_names": [
+    "articular_cartilage",
+    "femur",
+    "fibula",
+    "ligament_acl",
+    "ligament_collateral",
+    "ligament_pcl",
+    "meniscus_lateral",
+    "meniscus_medial",
+    "patella",
+    "patellar_tendon",
+    "tibia"
+  ],
+  "keywords": {
+    "en": [
+      "knee",
+      "knee joint",
+      "knee pain",
+      "swollen knee",
+      "acl tear",
+      "pcl tear",
+      "meniscus",
+      "torn meniscus",
+      "patella",
+      "kneecap",
+      "mcl",
+      "lcl",
+      "runner's knee",
+      "jumper's knee",
+      "knee arthritis",
+      "osteoarthritis",
+      "knee locking",
+      "knee giving way",
+      "popping sound in knee",
+      "joint effusion"
+    ],
+    "hi": [
+      "ghutna",
+      "ghutne ka dard",
+      "ghutne ki sujan",
+      "ghutna jamna",
+      "patella",
+      "ghutne ka jod",
+      "ligament tootna",
+      "acl chot",
+      "ghutne me aawaz aana",
+      "gathiya ghutna"
+    ],
+    "pa": [
+      "godda",
+      "godde di peer",
+      "godde di sooj",
+      "godda aakadna",
+      "godde da jod",
+      "ligament khichna",
+      "godde di gith",
+      "godde di chapni",
+      "chalne ch takleef",
+      "godde di aawaz"
+    ]
+  },
+  "body_region": "lower_limb",
+  "camera": {
+    "position": [
+      -0.3,
+      0.08,
+      0.48
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "femur": {
+      "fma_id": "FMA:9959",
+      "name_en": "Distal Femur",
+      "name_hi": "Nichla Femur (Jangh ki Haddi)",
+      "name_pa": "Hethla Femur (Patt di Haddi)",
+      "review_status": "reviewed",
+      "description": "Distal extremity of the femur featuring prominent lateral and medial condyles, adductor tubercle, and anterior patellar trochlear groove articulating with the patella.",
+      "arterial_supply": "Lateral and medial superior genicular arteries branching from the popliteal artery",
+      "nerve_supply": "Branches from femoral and obturator nerves (Hilton's Law)",
+      "clinical_significance": "Site of distal femoral supracondylar fractures and osteochondritis dissecans of the medial femoral condyle."
+    },
+    "tibia": {
+      "fma_id": "FMA:24476",
+      "name_en": "Proximal Tibia",
+      "name_hi": "Oopri Tibia (Pindli ki Mukhy Haddi)",
+      "name_pa": "Upparla Tibia (Pinni di Mukh Haddi)",
+      "review_status": "reviewed",
+      "description": "Proximal weight-bearing plateau of the shin bone with medial and lateral condyles, central intercondylar eminence (tibial spine), and anterior tibial tuberosity.",
+      "arterial_supply": "Anterior and posterior recurrent tibial arteries",
+      "nerve_supply": "Deep fibular and tibial nerves",
+      "clinical_significance": "Tibial plateau fractures from high-energy axial loads; site of Osgood-Schlatter apophysitis at the tibial tuberosity."
+    },
+    "fibula": {
+      "fma_id": "FMA:24479",
+      "name_en": "Proximal Fibula",
+      "name_hi": "Fibula ka Sir (Pindli ki Bahri Haddi)",
+      "name_pa": "Fibula da Sir (Pinni di Baharli Haddi)",
+      "review_status": "reviewed",
+      "description": "Head and neck of the slender lateral leg bone, providing the distal insertion point for the biceps femoris tendon and the fibular collateral ligament (LCL).",
+      "arterial_supply": "Inferior lateral genicular and circumflex fibular arteries",
+      "nerve_supply": "Common fibular (peroneal) nerve coursing around the fibular neck",
+      "clinical_significance": "Direct trauma to the fibular neck risks common peroneal nerve entrapment, causing foot drop and sensory loss over the dorsal foot."
+    },
+    "patella": {
+      "fma_id": "FMA:24485",
+      "name_en": "Patella (Kneecap)",
+      "name_hi": "Patella (Ghutne ki Chapni)",
+      "name_pa": "Patella (Godde di Chapni)",
+      "review_status": "reviewed",
+      "description": "Largest sesamoid bone embedded within the quadriceps-patellar tendon complex, functioning as an anatomical pulley to increase the mechanical leverage of the extensor apparatus by 30-50%.",
+      "arterial_supply": "Rich prepatellar arterial anastomotic ring formed by genicular arches",
+      "nerve_supply": "Articular branches of femoral nerve via nerve to vastus medialis",
+      "clinical_significance": "Chondromalacia patellae (runner's knee), patellofemoral subluxation/dislocation, and transverse fractures from direct impact."
+    },
+    "articular_cartilage": {
+      "fma_id": "FMA:76694",
+      "name_en": "Articular Hyaline Cartilage",
+      "name_hi": "Ghutne ki Cartilage (Naram Haddi)",
+      "name_pa": "Godde di Cartilage (Komal Haddi)",
+      "review_status": "reviewed",
+      "description": "Glistening, low-friction, avascular hyaline cartilage layer (2-4 mm thick) capping the femoral condyles, tibial plateaus, and posterior patella to cushion joint loads.",
+      "arterial_supply": "Avascular; nourished entirely by diffusion from synovial fluid during joint loading and cycling",
+      "nerve_supply": "Aneural (contains no pain fibers); pain in osteoarthritis arises from underlying subchondral bone and synovial inflammation",
+      "clinical_significance": "Progressive wear and loss of this cartilage layer defines knee osteoarthritis, resulting in joint space narrowing, bone spurs, and grinding pain."
+    },
+    "meniscus_lateral": {
+      "fma_id": "FMA:44589",
+      "name_en": "Lateral Meniscus",
+      "name_hi": "Bahri Meniscus (Lateral Shock Absorber)",
+      "name_pa": "Baharli Meniscus (Lateral Shock Absorber)",
+      "review_status": "reviewed",
+      "description": "Circular fibrocartilaginous shock absorber covering approximately 70% of the lateral tibial plateau, more mobile than the medial meniscus with no attachment to the LCL.",
+      "arterial_supply": "Lateral inferior and superior genicular arteries (peripheral red zone only)",
+      "nerve_supply": "Branches of tibial and common fibular nerves",
+      "clinical_significance": "Radial, flap, or horizontal cleavage tears; discoid lateral meniscus congenital variant susceptible to early tears."
+    },
+    "meniscus_medial": {
+      "fma_id": "FMA:44588",
+      "name_en": "Medial Meniscus",
+      "name_hi": "Androoni Meniscus (Medial Shock Absorber)",
+      "name_pa": "Andarli Meniscus (Medial Shock Absorber)",
+      "review_status": "reviewed",
+      "description": "C-shaped fibrocartilaginous crescent firmly anchored to the tibial collateral ligament (MCL), bearing up to 50% of the medial compartment compressive force.",
+      "arterial_supply": "Medial inferior and superior genicular arteries (outer 10-25% vascularized red zone)",
+      "nerve_supply": "Articular branches of saphenous and tibial nerves",
+      "clinical_significance": "Bucket-handle tears causing mechanical knee locking; highly vulnerable to injury in twisting knee trauma alongside ACL and MCL (O'Donoghue's Unhappy Triad)."
+    },
+    "ligament_acl": {
+      "fma_id": "FMA:44618",
+      "name_en": "Anterior Cruciate Ligament (ACL)",
+      "name_hi": "Anterior Cruciate Ligament (Agla Ligament)",
+      "name_pa": "Anterior Cruciate Ligament (Agla Ligament)",
+      "review_status": "reviewed",
+      "description": "Primary restraint to anterior translation of the tibia relative to the femur, composed of anteromedial (AM) and posterolateral (PL) functional fiber bundles.",
+      "arterial_supply": "Middle genicular artery piercing the posterior joint capsule",
+      "nerve_supply": "Posterior articular nerve from tibial nerve (contains mechanoreceptors for joint proprioception)",
+      "clinical_significance": "Acute non-contact pivoting/deceleration rupture accompanied by an audible 'pop', rapid hemarthrosis swelling, and positive Lachman / anterior drawer tests."
+    },
+    "ligament_pcl": {
+      "fma_id": "FMA:44619",
+      "name_en": "Posterior Cruciate Ligament (PCL)",
+      "name_hi": "Posterior Cruciate Ligament (Pichhla Ligament)",
+      "name_pa": "Posterior Cruciate Ligament (Pichhla Ligament)",
+      "review_status": "reviewed",
+      "description": "Strongest knee ligament, preventing posterior displacement of the tibia on the femur, consisting of anterolateral and posteromedial bundles.",
+      "arterial_supply": "Middle genicular artery",
+      "nerve_supply": "Tibial nerve articular branches",
+      "clinical_significance": "Dashboard injury in motor vehicle collisions or falling directly on a flexed knee; positive posterior drawer and posterior sag signs."
+    },
+    "ligament_collateral": {
+      "fma_id": "FMA:44614",
+      "name_en": "Collateral & Supporting Ligaments",
+      "name_hi": "Collateral Ligaments (Side Stabilizers)",
+      "name_pa": "Collateral Ligaments (Side Stabilizers)",
+      "review_status": "reviewed",
+      "description": "Medial collateral ligament (MCL, deep and superficial components resisting valgus stress), lateral collateral ligament (LCL, resisting varus stress), and posterior transverse/popliteal stabilizing bands.",
+      "arterial_supply": "Superior and inferior medial and lateral genicular arteries",
+      "nerve_supply": "Saphenous nerve (medial) and common fibular nerve (lateral)",
+      "clinical_significance": "MCL sprain/tear from a lateral blow to the knee (valgus stress); LCL tear from severe varus stress, often accompanied by posterolateral corner (PLC) instability."
+    },
+    "patellar_tendon": {
+      "fma_id": "FMA:44622",
+      "name_en": "Patellar Tendon / Ligament",
+      "name_hi": "Patellar Tendon (Kneecap Band)",
+      "name_pa": "Patellar Tendon (Kneecap Band)",
+      "review_status": "reviewed",
+      "description": "Stout fibrous band continuing from the apex of the patella to the tibial tuberosity, transmitting the entire quadriceps extensor power to the leg.",
+      "arterial_supply": "Inferior genicular arteries and recurrent tibial artery",
+      "nerve_supply": "Femoral nerve articular branches",
+      "clinical_significance": "Patellar tendinitis (Jumper's Knee) in jumping athletes; complete rupture causes immediate inability to perform a straight leg raise."
+    }
+  }
+}

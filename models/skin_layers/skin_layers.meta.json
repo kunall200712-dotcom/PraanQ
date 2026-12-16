@@ -1,0 +1,207 @@
+{
+  "name": "Cutaneous Envelope & Appendages",
+  "latin_name": "Integumentum Commune",
+  "size_cm": 15.0,
+  "location": "external anatomical boundary covering the entire human body",
+  "function": "thermoregulation, sensory reception, immunologic barrier defense, mechanical protection, and transdermal fluid containment",
+  "common_diseases": [
+    "atopic dermatitis (eczema)",
+    "plaque psoriasis",
+    "cutaneous malignant melanoma",
+    "folliculitis and acne vulgaris",
+    "second-degree partial-thickness burn",
+    "hidradenitis suppurativa",
+    "necrotizing fasciitis (emergency)"
+  ],
+  "mesh_names": [
+    "arrector_pili_muscle",
+    "dermal_microvasculature",
+    "dermis_papillary",
+    "dermis_reticular",
+    "eccrine_sweat_gland",
+    "epidermis_cellular",
+    "hair_follicle_shaft",
+    "hypodermis_adipose",
+    "sebaceous_gland",
+    "sensory_mechanoreceptors",
+    "stratum_corneum"
+  ],
+  "keywords": {
+    "en": [
+      "skin",
+      "epidermis",
+      "dermis",
+      "hypodermis",
+      "hair follicle",
+      "sweat gland",
+      "sebaceous gland",
+      "rash",
+      "itching",
+      "burn",
+      "melanoma",
+      "eczema",
+      "psoriasis",
+      "acne",
+      "blister",
+      "mole"
+    ],
+    "hi": [
+      "त्वचा",
+      "चमड़ी",
+      "रोमछिद्र",
+      "बाल की जड़",
+      "पसीना ग्रंथि",
+      "खुजली",
+      "चकत्ते",
+      "जलन",
+      "एक्जिमा",
+      "सोरायसिस"
+    ],
+    "pa": [
+      "ਚਮੜੀ",
+      "ਵਾਲਾਂ ਦੀ ਜੜ੍ਹ",
+      "ਮੁੜ੍ਹਕੇ ਦੀ ਗ੍ਰੰਥੀ",
+      "ਖਾਰਸ਼",
+      "ਧੱਫੜ",
+      "ਸੜਨ",
+      "ਐਗਜ਼ੀਮਾ",
+      "ਸੋਰਾਇਸਿਸ"
+    ]
+  },
+  "body_region": "integumentary",
+  "camera": {
+    "position": [
+      0.22,
+      0.18,
+      0.22
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "stratum_corneum": {
+      "fma_id": "FMA:70545",
+      "name_en": "Stratum Corneum (Cornified Layer)",
+      "name_hi": "Stratum Corneum (बाहरी मृत परत)",
+      "name_pa": "Stratum Corneum (ਬਾਹਰੀ ਮ੍ਰਿਤ ਪਰਤ)",
+      "review_status": "reviewed",
+      "description": "Outermost protective layer composed of 15-30 layers of dead, anucleated corneocytes embedded in a hydrophobic intercellular lipid matrix (ceramides, cholesterol, free fatty acids) acting as the primary barrier against desiccation, pathogens, and chemical penetration.",
+      "arterial_supply": "Avascular; nourished entirely by diffusion of nutrients from dermal capillary loops",
+      "nerve_supply": "Aneural; nociceptors terminate in adjacent viable epidermis as free nerve endings",
+      "clinical_significance": "Disrupted in eczema and contact dermatitis, leading to transepidermal water loss (TEWL) and secondary microbial colonization."
+    },
+    "epidermis_cellular": {
+      "fma_id": "FMA:70544",
+      "name_en": "Cellular Epidermis (Stratum Granulosum, Spinosum & Basale)",
+      "name_hi": "Cellular Epidermis (सक्रिय कोशिका परत)",
+      "name_pa": "Cellular Epidermis (ਸਰਗਰਮ ਸੈੱਲ ਪਰਤ)",
+      "review_status": "reviewed",
+      "description": "Stratified squamous cellular layers containing proliferating basal keratinocyte stem cells, melanin-synthesizing melanocytes, antigen-presenting Langerhans dendritic cells, and tactile Merkel cells with rete pegs interdigitating with dermal papillae.",
+      "arterial_supply": "Nutrient diffusion via subpapillary dermal capillary arcades across the basal lamina",
+      "nerve_supply": "Intraepidermal free nerve endings (pain, temperature, pruritus) and Merkel cell-neurite complexes",
+      "clinical_significance": "Site of basal cell carcinoma, squamous cell carcinoma, melanoma, and immune-mediated keratinocyte hyperproliferation in psoriasis."
+    },
+    "dermis_papillary": {
+      "fma_id": "FMA:70547",
+      "name_en": "Papillary Dermis (Dermal Papillae)",
+      "name_hi": "Papillary Dermis (पैपिलरी डर्मिस)",
+      "name_pa": "Papillary Dermis (ਪੈਪਿਲਰੀ ਡਰਮਿਸ)",
+      "review_status": "reviewed",
+      "description": "Superficial dermal zone composed of delicate loose areolar connective tissue with Type III collagen fibers, elastin networks, capillary loops, and Meissner tactile corpuscles forming conical papillae that interlock with epidermal rete ridges.",
+      "arterial_supply": "Subpapillary arteriolar network giving rise to vertical hairpin capillary loops",
+      "nerve_supply": "Meissner corpuscles (low-frequency vibration, light touch) and free sensory nerve endings",
+      "clinical_significance": "Site of bullous pemphigoid split at the dermo-epidermal junction and primary locus of erythema and edema in urticaria (hives)."
+    },
+    "dermis_reticular": {
+      "fma_id": "FMA:70548",
+      "name_en": "Reticular Dermis (Dense Connective Tissue)",
+      "name_hi": "Reticular Dermis (घनी संयोजी परत)",
+      "name_pa": "Reticular Dermis (ਸੰਘਣੀ ਜੋੜਨ ਵਾਲੀ ਪਰਤ)",
+      "review_status": "reviewed",
+      "description": "Thick deep dermal layer featuring dense irregular collagenous bundles (predominantly Type I collagen) and thick elastic fibers arranged along Langer cleavage lines, providing mechanical tensile strength, shear resistance, and structural housing for skin appendages.",
+      "arterial_supply": "Deep cutaneous arterial plexus and transverse anastomotic arcade",
+      "nerve_supply": "Sensory cutaneous nerves, Ruffini endings, and sympathetic autonomic fibers to vascular smooth muscle",
+      "clinical_significance": "Impaired collagen crosslinking causes striae distensae (stretch marks); site of deep dermal fibrosis in systemic sclerosis (scleroderma)."
+    },
+    "hypodermis_adipose": {
+      "fma_id": "FMA:70551",
+      "name_en": "Hypodermis (Subcutaneous Adipose Tissue)",
+      "name_hi": "Hypodermis (सबक्यूटेनियस वसा परत)",
+      "name_pa": "Hypodermis (ਚਰਬੀ ਦੀ ਪਰਤ)",
+      "review_status": "reviewed",
+      "description": "Subcutaneous layer composed of lobules of unilocular adipocytes enclosed by vascularized fibrous connective tissue septa, serving as metabolic energy reservoir, thermal insulator, shock-absorbing cushion, and structural anchor to underlying muscle fascia.",
+      "arterial_supply": "Perforating septal arteries and arteriolar plexuses supplying adipose lobules",
+      "nerve_supply": "Cutaneous nerve trunks and sympathetic postganglionic lipolytic fibers",
+      "clinical_significance": "Site of subcutaneous lipomas, panniculitis (erythema nodosum), and deep tracking necrotizing fasciitis."
+    },
+    "hair_follicle_shaft": {
+      "fma_id": "FMA:59665",
+      "name_en": "Hair Follicle & Hair Shaft",
+      "name_hi": "Hair Follicle (बाल की जड़ और तना)",
+      "name_pa": "Hair Follicle (ਵਾਲਾਂ ਦੀ ਜੜ੍ਹ ਅਤੇ ਸ਼ਾਫਟ)",
+      "review_status": "reviewed",
+      "description": "Specialized invagination of the epidermis extending obliquely into the reticular dermis/hypodermis, featuring a basal dermal papilla with germinative matrix, inner/outer root sheaths, and an emerging keratinized hair shaft.",
+      "arterial_supply": "Follicular capillary loop arcade derived from deep dermal arteriolar branches",
+      "nerve_supply": "Follicular nerve network (peritrichial nerve collar) responding with high sensitivity to hair deflection",
+      "clinical_significance": "Involved in androgenetic alopecia, alopecia areata, folliculitis, and furuncles/carbuncles."
+    },
+    "arrector_pili_muscle": {
+      "fma_id": "FMA:70553",
+      "name_en": "Arrector Pili Muscle",
+      "name_hi": "Arrector Pili Muscle (रोंगटे खड़े करने वाली मांसपेशी)",
+      "name_pa": "Arrector Pili Muscle (ਵਾਲ ਖੜ੍ਹੇ ਕਰਨ ਵਾਲੀ ਮਾਸਪੇਸ਼ੀ)",
+      "review_status": "reviewed",
+      "description": "Slanted ribbon of involuntary smooth muscle originating in the follicular dermal sheath and inserting into the papillary dermis; contraction erects the hair shaft ('goosebumps' or cutis anserina) and compresses the adjacent sebaceous gland to discharge sebum.",
+      "arterial_supply": "Capillaries from reticular dermal plexus",
+      "nerve_supply": "Sympathetic adrenergic autonomic nerve fibers (alpha-1 adrenoceptors triggered by cold or emotional stress)",
+      "clinical_significance": "Hypertrophied in chronic follicular inflammatory dermatoses; absent in scar tissue."
+    },
+    "sebaceous_gland": {
+      "fma_id": "FMA:59667",
+      "name_en": "Sebaceous Gland (Holocrine Acinar Gland)",
+      "name_hi": "Sebaceous Gland (सीबम ग्रंथि)",
+      "name_pa": "Sebaceous Gland (ਸੀਬਮ ਗ੍ਰੰਥੀ)",
+      "review_status": "reviewed",
+      "description": "Multi-acinar holocrine gland located in the angle between the hair follicle and arrector pili muscle, producing lipid-rich sebum that lubricates hair and skin and inhibits bacterial growth through antimicrobial fatty acids.",
+      "arterial_supply": "Perifollicular capillary network",
+      "nerve_supply": "Modulated primarily by endocrine androgens (DHT) and local autonomic tone",
+      "clinical_significance": "Follicular plugging and Cutibacterium acnes overgrowth cause acne vulgaris; sebaceous hyperplasia and sebaceous cysts."
+    },
+    "eccrine_sweat_gland": {
+      "fma_id": "FMA:59666",
+      "name_en": "Eccrine Sweat Gland & Spiral Duct",
+      "name_hi": "Eccrine Sweat Gland (पसीना ग्रंथि और वाहिनी)",
+      "name_pa": "Eccrine Sweat Gland (ਮੁੜ੍ਹਕੇ ਦੀ ਗ੍ਰੰਥੀ ਅਤੇ ਨਾਲੀ)",
+      "review_status": "reviewed",
+      "description": "Simple coiled tubular merocrine gland with a deep secretory glomerulus in the deep reticular dermis/hypodermis and a corkscrew/spiral excretory duct that opens directly onto the epidermal surface, regulating body temperature via evaporative heat loss.",
+      "arterial_supply": "Dense microvascular capillary meshwork surrounding secretory tubule",
+      "nerve_supply": "Sympathetic cholinergic autonomic fibers (uniquely utilizing acetylcholine at postganglionic terminals)",
+      "clinical_significance": "Hyperhidrosis, anhidrosis in autonomic neuropathy, and heat stroke when evaporative cooling fails."
+    },
+    "dermal_microvasculature": {
+      "fma_id": "FMA:70555",
+      "name_en": "Dermal Microvasculature (Subpapillary Arcade & Loops)",
+      "name_hi": "Dermal Microvasculature (सूक्ष्म रक्त वाहिकाएं)",
+      "name_pa": "Dermal Microvasculature (ਸੂਖਮ ਖੂਨ ਨਾੜੀਆਂ)",
+      "review_status": "reviewed",
+      "description": "Dual vascular system consisting of a deep dermal plexus at the dermal-subcutaneous junction and a superficial subpapillary plexus, giving off vertical hairpin capillary loops into dermal papillae to facilitate heat dissipation and nutrient exchange.",
+      "arterial_supply": "Cutaneous perforating branches from muscular arteries",
+      "nerve_supply": "Sympathetic noradrenergic vasoconstrictor fibers controlling dermal blood flow and thermoregulation",
+      "clinical_significance": "Vasculitis manifesting as palpable purpura, Raynaud phenomenon, and decubitus pressure ulceration from microvascular ischemia."
+    },
+    "sensory_mechanoreceptors": {
+      "fma_id": "FMA:70557",
+      "name_en": "Cutaneous Mechanoreceptors (Pacinian & Meissner Corpuscles)",
+      "name_hi": "Cutaneous Mechanoreceptors (स्पर्श और कंपन संवेदी तंत्रिकाएं)",
+      "name_pa": "Cutaneous Mechanoreceptors (ਛੂਹਣ ਅਤੇ ਕੰਬਣੀ ਸੰਵੇਦੀ ਅੰਗ)",
+      "review_status": "reviewed",
+      "description": "Encapsulated specialized mechanoreceptors: Pacinian (lamellar) corpuscles in deep dermis/hypodermis sensing high-frequency vibration and transient pressure, and Meissner corpuscles in dermal papillae detecting delicate tactile friction and slip.",
+      "arterial_supply": "Capillaries from adjacent deep dermal or papillary vascular beds",
+      "nerve_supply": "Myelinated A-beta afferent sensory nerve fibers projecting into the dorsal column-medial lemniscal pathway",
+      "clinical_significance": "Loss of tactile sensitivity and vibration sense in diabetic peripheral neuropathy and dorsal column myelopathies."
+    }
+  }
+}

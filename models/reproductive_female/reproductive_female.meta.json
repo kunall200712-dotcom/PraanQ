@@ -1,0 +1,138 @@
+{
+  "name": "Female Reproductive Pelvic Suite",
+  "latin_name": "Systema Genitale Femininum",
+  "size_cm": 13.9,
+  "location": "lesser pelvis between urinary bladder anteriorly and rectum posteriorly",
+  "function": "oogenesis, cyclic ovulation, sperm transport, fertilization, blastocyst implantation, fetal gestation, parturition, and endocrine sex hormone production (estrogens, progesterone)",
+  "common_diseases": [
+    "endometriosis",
+    "uterine leiomyomas (fibroids)",
+    "ovarian cysts & torsion",
+    "pelvic inflammatory disease (PID)",
+    "ectopic pregnancy",
+    "cervical dysplasia / neoplasia"
+  ],
+  "mesh_names": [
+    "cervix_uterine",
+    "fallopian_tubes",
+    "ovaries_bilateral",
+    "uterine_ligaments",
+    "uterine_vasculature",
+    "uterus_fundus_body",
+    "vaginal_canal"
+  ],
+  "structures": {
+    "uterus_fundus_body": {
+      "fma_id": "FMA:17558",
+      "label": "Uterine Fundus & Corpus (Myometrium)",
+      "label_hi": "गर्भाशय फंडस और कॉर्पस",
+      "label_pa": "ਬੱਚੇਦਾਨੀ ਫੰਡਸ ਅਤੇ ਸਰੀਰ",
+      "description": "Thick muscular pear-shaped organ consisting of outer perimetrium, smooth muscle myometrium capable of massive gestational hypertrophy, and glandular endometrium.",
+      "clinical_significance": "Leiomyomas (uterine fibroids) develop within myometrium causing menorrhagia and pelvic pressure; adenomyosis represents benign ingrowth of endometrium into muscularis.",
+      "review_status": "reviewed"
+    },
+    "cervix_uterine": {
+      "fma_id": "FMA:17740",
+      "label": "Uterine Cervix & Os",
+      "label_hi": "गर्भाशय ग्रीवा",
+      "label_pa": "ਬੱਚੇਦਾਨੀ ਦਾ ਮੂੰਹ",
+      "description": "Fibrous cylindrical inferior neck of the uterus projecting into the vaginal vault, containing the endocervical canal and squamocolumnar transformation zone.",
+      "clinical_significance": "Cervical intraepithelial neoplasia (CIN) and carcinoma arise predominantly at squamocolumnar junction secondary to oncogenic HPV types 16 and 18; Pap screening targets this zone.",
+      "review_status": "reviewed"
+    },
+    "ovaries_bilateral": {
+      "fma_id": "FMA:7210",
+      "label": "Bilateral Ovaries (Female Gonads)",
+      "label_hi": "अंडाशय (द्विपक्षीय)",
+      "label_pa": "ਦੋਵੇਂ ਅੰਡਕੋਸ਼",
+      "description": "Paired nodular primary reproductive organs suspended in the ovarian fossa, housing developing primordial follicles and producing estradiol and progesterone.",
+      "clinical_significance": "Ovarian torsion is a gynecologic emergency where rotation on infundibulopelvic ligament occludes venous return and arterial inflow, requiring emergent detorsion to prevent necrosis.",
+      "review_status": "reviewed"
+    },
+    "fallopian_tubes": {
+      "fma_id": "FMA:18249",
+      "label": "Fallopian Tubes (Oviducts & Fimbriae)",
+      "label_hi": "डिम्बवाहिनी नलिकाएं",
+      "label_pa": "ਫੈਲੋਪਿਅਨ ਟਿਊਬਾਂ",
+      "description": "Bilateral ciliated tubular conduits spanning from uterine cornua to finger-like fimbriae that capture ovulated oocytes and provide the site of fertilization.",
+      "clinical_significance": "Ectopic pregnancy occurs most commonly in ampullary region (90%+); acute rupture can cause catastrophic intra-abdominal hemorrhage and hemorrhagic shock.",
+      "review_status": "reviewed"
+    },
+    "vaginal_canal": {
+      "fma_id": "FMA:19949",
+      "label": "Vaginal Canal & Vault",
+      "label_hi": "योनि मार्ग",
+      "label_pa": "ਯੋਨੀ ਮਾਰਗ",
+      "description": "Elastic muscular sheath lined by stratified non-keratinized squamous epithelium with transverse mucosal rugae, extending from the cervix to the vulva.",
+      "clinical_significance": "Pelvic organ prolapse (cystocele, rectocele, vaginal vault prolapse) occurs secondary to pelvic floor levator ani attenuation and endopelvic fascial tears.",
+      "review_status": "reviewed"
+    },
+    "uterine_ligaments": {
+      "fma_id": "FMA:18176",
+      "label": "Broad, Round & Uterosacral Ligamentous Apparatus",
+      "label_hi": "गर्भाशय स्नायुबंधन",
+      "label_pa": "ਗਰਭਾਸ਼ਯ ਲਿਗਾਮੈਂਟਸ",
+      "description": "Peritoneal broad ligament drape (mesometrium, mesovarium, mesosalpinx) together with condensed fibrous round and uterosacral ligaments stabilizing pelvic position.",
+      "clinical_significance": "Round ligament syndrome causes sharp unilateral or bilateral groin pain in second trimester gestation due to ligament stretching; endometriosis frequently implants on uterosacral folds.",
+      "review_status": "reviewed"
+    },
+    "uterine_vasculature": {
+      "fma_id": "FMA:18826",
+      "label": "Uterine & Ovarian Vascular Arcade",
+      "label_hi": "गर्भाशय संवहनी तंत्र",
+      "label_pa": "ਗਰਭਾਸ਼ਯ ਖੂਨ ਦੀਆਂ ਨਾੜੀਆਂ",
+      "description": "Extensively tortuous anastomotic arcade of uterine arteries (from internal iliac) and ovarian arteries providing high-volume perfusion to gestational tissues.",
+      "clinical_significance": "Uterine artery embolization (UAE) targets uterine arterial branches to treat symptomatic fibroids and intractable postpartum pelvic hemorrhage.",
+      "review_status": "reviewed"
+    }
+  },
+  "keywords": {
+    "en": [
+      "uterus",
+      "womb",
+      "ovary",
+      "ovaries",
+      "fallopian tube",
+      "cervix",
+      "vagina",
+      "pelvis",
+      "menstruation",
+      "period pain",
+      "cramps",
+      "ovulation",
+      "fibroids"
+    ],
+    "hi": [
+      "गर्भाशय",
+      "अंडाशय",
+      "डिम्बवाहिनी",
+      "योनि",
+      "गर्भाशय ग्रीवा",
+      "माहवारी",
+      "पेल्विक दर्द"
+    ],
+    "pa": [
+      "ਬੱਚੇਦਾਨੀ",
+      "ਅੰਡਕੋਸ਼",
+      "ਫੈਲੋਪਿਅਨ ਟਿਊਬਾਂ",
+      "ਬੱਚੇਦਾਨੀ ਦਾ ਮੂੰਹ",
+      "ਮਾਹਵਾਰੀ",
+      "ਪੇਡੂ ਦਾ ਦਰਦ"
+    ]
+  },
+  "body_region": "pelvis",
+  "camera": {
+    "position": [
+      0.0,
+      -0.26,
+      0.14
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clinical_triage": "Red",
+  "review_status": "reviewed"
+}

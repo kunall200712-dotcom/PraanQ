@@ -1,0 +1,146 @@
+{
+  "name": "Micro-Renal Glomerular & Tubular Apparatus",
+  "latin_name": "Nephronum",
+  "size_cm": 25.0,
+  "location": "renal cortex and medullary pyramids, extending from renal corpuscles in cortex to papillae",
+  "function": "ultrafiltration of plasma across the glomerular barrier generating ~180 L/day of protein-free filtrate, selective tubular reabsorption of water, sodium, bicarbonate, glucose, and amino acids, active tubular secretion of organic acids/potassium/hydrogen ions, and countercurrent medullary hypertonicity generation for concentrated urine excretion",
+  "common_diseases": [
+    "rapidly progressive glomerulonephritis (RPGN) & crescentic formation",
+    "acute tubular necrosis (ischemic / nephrotoxic ATN)",
+    "minimal change disease & focal segmental glomerulosclerosis (podocyte effacement)",
+    "diabetic glomerulosclerosis (Kimmelstiel-Wilson nodules)",
+    "renal Fanconi syndrome (proximal tubular reabsorption defect)",
+    "nephrogenic diabetes insipidus (collecting duct vasopressin unresponsiveness)"
+  ],
+  "mesh_names": [
+    "afferent_efferent_arterioles",
+    "glomerular_tuft_podocytes",
+    "bowman_capsule",
+    "proximal_convoluted_tubule",
+    "loop_of_henle_descending_ascending",
+    "distal_convoluted_tubule",
+    "collecting_duct"
+  ],
+  "structures": {
+    "afferent_efferent_arterioles": {
+      "fma_id": "FMA:71607",
+      "label": "Afferent & Efferent Arterioles",
+      "label_hi": "अभिवाही और अपवाही धमनिकाएं",
+      "label_pa": "ਗੁਰਦੇ ਦੀਆਂ ਛੋਟੀਆਂ ਧਮਨੀਆਂ (ਐਫਰੈਂਟ ਤੇ ਇਫਰੈਂਟ)",
+      "description": "Unique dual-arteriolar microvascular circuit: wider afferent arteriole containing myoepithelial juxtaglomerular renin-secreting cells, and narrower efferent arteriole creating high glomerular capillary hydrostatic pressure (~50 mmHg) favoring ultrafiltration.",
+      "clinical_significance": "ACE inhibitors dilate the efferent arteriole reducing intraglomerular pressure, which slows diabetic nephropathy progression but may precipitate acute kidney injury in bilateral renal artery stenosis.",
+      "review_status": "reviewed"
+    },
+    "glomerular_tuft_podocytes": {
+      "fma_id": "FMA:15629",
+      "label": "Glomerular Capillary Tuft & Podocytes",
+      "label_hi": "केशिकागुच्छ (ग्लोमेरुलस) और पोडोसाइट्स",
+      "label_pa": "ਗਲੋਮੇਰੂਲਸ ਛਾਨਣੀ ਅਤੇ ਪੋਡੋਸਾਈਟ ਸੈੱਲ",
+      "description": "Specialized anastomosing capillary network enveloped by visceral epithelial podocytes, primary trabeculae, and interdigitating pedicels (foot processes) creating 4 to 14 nm filtration slit diaphragms over negative-charge heparan sulfate proteoglycans.",
+      "clinical_significance": "Podocyte foot process effacement causes nephrotic syndrome with massive selective proteinuria (>3.5 g/day); immune complex deposition triggers acute post-streptococcal glomerulonephritis with hematuria and RBC casts.",
+      "review_status": "reviewed"
+    },
+    "bowman_capsule": {
+      "fma_id": "FMA:15630",
+      "label": "Bowman's Capsule & Urinary Space",
+      "label_hi": "बोमन कैप्सूल और मूत्र अवकाश",
+      "label_pa": "ਬੋਮਨ ਕੈਪਸੂਲ (ਪਿਸ਼ਾਬ ਇਕੱਠਾ ਕਰਨ ਵਾਲਾ ਕੱਪ)",
+      "description": "Double-walled epithelial expansion at the origin of the nephron comprising outer parietal simple squamous epithelium and the enclosed urinary Bowman's space capturing ~125 mL/min (GFR) of raw primary ultrafiltrate.",
+      "clinical_significance": "Crescentic glomerulonephritis features cellular proliferation of parietal epithelial cells inside Bowman's capsule compressing the glomerular tuft and causing acute renal failure.",
+      "review_status": "reviewed"
+    },
+    "proximal_convoluted_tubule": {
+      "fma_id": "FMA:17693",
+      "label": "Proximal Convoluted Tubule (PCT)",
+      "label_hi": "समीपस्थ कुंडलित नलिका (पीसीटी)",
+      "label_pa": "ਪ੍ਰੌਕਸੀਮਲ ਕੰਵੋਲੂਟਿਡ ਟਿਊਬ (ਮੁੜ ਸੋਖਣ ਵਾਲੀ ਨਲੀ)",
+      "description": "Highly tortuous initial tubular segment lined by tall cuboidal epithelium with a dense apical brush border (microvilli) and abundant basolateral mitochondria powering active reabsorption of ~67% of filtered sodium and water, and 100% of glucose (SGLT2) and amino acids.",
+      "clinical_significance": "Ischemia or aminoglycosides selectively damage the PCT causing acute tubular necrosis (ATN) with muddy brown granular casts; SGLT2 inhibitors block proximal glucose reabsorption to treat diabetes and heart failure.",
+      "review_status": "reviewed"
+    },
+    "loop_of_henle_descending_ascending": {
+      "fma_id": "FMA:17694",
+      "label": "Loop of Henle (Countercurrent Multiplier)",
+      "label_hi": "हेनले का लूप (पतला व मोटा भाग)",
+      "label_pa": "ਹੈਨਲੇ ਦਾ ਲੂਪ (ਕਾਊਂਟਰ ਕਰੰਟ ਸਿਸਟਮ)",
+      "description": "Hairpin medullary loop divided into thin descending limb (highly permeable to water via AQP1, impermeable to solutes) and thick ascending limb (impermeable to water, actively transporting Na-K-2Cl via NKCC2 cotransporter) generating a 300 to 1200 mOsm/kg medullary osmotic gradient.",
+      "clinical_significance": "Loop diuretics (furosemide) inhibit the NKCC2 cotransporter in the thick ascending limb, abolishing medullary hypertonicity and producing rapid massive natriuresis in acute pulmonary edema.",
+      "review_status": "reviewed"
+    },
+    "distal_convoluted_tubule": {
+      "fma_id": "FMA:17695",
+      "label": "Distal Convoluted Tubule & Macula Densa",
+      "label_hi": "दूरस्थ कुंडलित नलिका और मैकुला डेंसा",
+      "label_pa": "ਡਿਸਟਲ ਟਿਊਬ ਅਤੇ ਮੈਕੁਲਾ ਡੈਂਸਾ ਸੈਂਸਰ",
+      "description": "Cortical convoluted segment containing the specialized macula densa chemoreceptor plaque sensing luminal NaCl concentration to modulate tubuloglomerular feedback, followed by cuboidal cells with apical Na-Cl cotransporters (NCC) regulated by aldosterone.",
+      "clinical_significance": "Thiazide diuretics inhibit the distal NCC cotransporter; Gitelman syndrome causes genetic loss of NCC function presenting with hypokalemia, hypomagnesemia, and hypocalciuria.",
+      "review_status": "reviewed"
+    },
+    "collecting_duct": {
+      "fma_id": "FMA:17696",
+      "label": "Medullary Collecting Duct System",
+      "label_hi": "संग्रह नलिका तंत्र",
+      "label_pa": "ਕਲੈਕਟਿੰਗ ਡਕਟ (ਪਿਸ਼ਾਬ ਗਾੜ੍ਹਾ ਕਰਨ ਵਾਲੀ ਨਲੀ)",
+      "description": "Straight medullary collecting conduit lined by principal cells (epithelial sodium channels ENaC, aquaporin-2 water channels inserted under antidiuretic hormone / vasopressin regulation) and alpha/beta intercalated cells maintaining systemic acid-base balance via H+ secretion and HCO3- exchange.",
+      "clinical_significance": "Central or nephrogenic diabetes insipidus impairs collecting duct water reabsorption causing massive polyuria (>10 L/day) and polydipsia; spironolactone blocks aldosterone receptors in principal cells.",
+      "review_status": "reviewed"
+    }
+  },
+  "keywords": {
+    "en": [
+      "nephron",
+      "kidney",
+      "glomerulus",
+      "podocytes",
+      "bowman capsule",
+      "loop of henle",
+      "collecting duct",
+      "dialysis",
+      "gfr",
+      "creatinine",
+      "proteinuria",
+      "acute kidney injury",
+      "tubular",
+      "renal"
+    ],
+    "hi": [
+      "नेफ्रॉन",
+      "गुर्दा",
+      "ग्लोमेरुलस",
+      "किडनी",
+      "डायलिसिस",
+      "मूत्र निर्माण",
+      "क्रिएटिनिन",
+      "गुर्दे की विफलता",
+      "नलिका",
+      "छानना"
+    ],
+    "pa": [
+      "ਨੈਫਰੋਨ",
+      "ਗੁਰਦਾ",
+      "ਗਲੋਮੇਰੂਲਸ",
+      "ਕਿਡਨੀ",
+      "ਡਾਇਲਸਿਸ",
+      "ਪਿਸ਼ਾਬ ਪ੍ਰਣਾਲੀ",
+      "ਗੁਰਦੇ ਦੀ ਸੋਜ",
+      "ਕ੍ਰਿਏਟਿਨਿਨ",
+      "ਫਿਲਟਰ",
+      "ਛਾਨਣੀ"
+    ]
+  },
+  "body_region": "abdomen",
+  "camera": {
+    "position": [
+      0.0,
+      -0.45,
+      0.0
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clinical_triage": "Orange",
+  "review_status": "reviewed"
+}

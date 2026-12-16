@@ -1,0 +1,204 @@
+{
+  "name": "Human Ankle, Foot & Plantar Vault",
+  "latin_name": "Pes et Tarsus",
+  "size_cm": 24.0,
+  "location": "terminal weight-bearing segment of the lower limb comprising the ankle mortise, tarsus, metatarsus, digits, and plantar arches",
+  "function": "Dynamic biomechanical foundation facilitating bipedal erect posture, shock absorption, elastic energy storage, and forward propulsion during the human gait cycle.",
+  "common_diseases": [
+    "plantar_fasciitis",
+    "lateral_ankle_inversion_sprain",
+    "achilles_tendon_rupture",
+    "calcaneal_spur",
+    "hallux_valgus_bunion",
+    "tarsal_tunnel_syndrome",
+    "lisfranc_fracture_dislocation",
+    "mortons_neuroma",
+    "stress_fracture_metatarsal",
+    "talocrural_osteoarthritis"
+  ],
+  "mesh_names": [
+    "distal_tibia_fibula",
+    "talus_calcaneus",
+    "tarsal_bones",
+    "metatarsal_bones",
+    "phalanges",
+    "deltoid_ligament",
+    "lateral_collateral_ligaments",
+    "achilles_tendon",
+    "plantar_fascia",
+    "articular_cartilage"
+  ],
+  "keywords": {
+    "en": [
+      "foot",
+      "ankle",
+      "ankle pain",
+      "plantar fasciitis",
+      "heel pain",
+      "sprained ankle",
+      "achilles tendonitis",
+      "achilles rupture",
+      "foot arch pain",
+      "flat foot",
+      "bunion",
+      "hallux valgus",
+      "tarsal tunnel syndrome",
+      "swollen ankle",
+      "talus fracture",
+      "metatarsal stress fracture",
+      "calcaneal spur",
+      "ankle stiffness",
+      "foot tingling",
+      "ankle arthritis"
+    ],
+    "hi": [
+      "pair",
+      "takhna",
+      "takhne ka dard",
+      "edi ka dard",
+      "plantar fasciitis",
+      "takhne ki moch",
+      "achilles tendon chot",
+      "pair me sujan",
+      "pair ki haddi",
+      "talve me dard"
+    ],
+    "pa": [
+      "pair",
+      "gitta",
+      "gitte da dard",
+      "addi di peer",
+      "plantar fasciitis",
+      "gitte di moch",
+      "achilles tendon peer",
+      "pair di sooj",
+      "pair di haddi",
+      "talve ch jalan"
+    ]
+  },
+  "body_region": "lower_limb",
+  "camera": {
+    "position": [
+      -0.24,
+      0.14,
+      0.3
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "distal_tibia_fibula": {
+      "fma_id": "FMA:24476",
+      "name_en": "Distal Tibia & Fibula (Ankle Mortise)",
+      "name_hi": "Distal Tibia aur Fibula (Takhne ki Goti)",
+      "name_pa": "Distal Tibia te Fibula (Gitte di Goti)",
+      "review_status": "reviewed",
+      "description": "Distal articular bracket comprising the horizontal tibial plafond, subcutaneous medial malleolus, and lateral fibular malleolus bound tightly by the distal tibiofibular syndesmosis to form the socket for the talar body.",
+      "arterial_supply": "Malleolar branches of anterior and posterior tibial arteries and fibular artery",
+      "nerve_supply": "Deep fibular, superficial fibular, and tibial nerves",
+      "clinical_significance": "Weber malleolar ankle fractures (Types A, B, C based on fibular level relative to the syndesmosis); syndesmotic diastasis (high ankle sprain)."
+    },
+    "talus_calcaneus": {
+      "fma_id": "FMA:24491",
+      "name_en": "Talus & Calcaneus (Hindfoot Keystone & Heel)",
+      "name_hi": "Talus aur Calcaneus (Edi aur Takhne ki Haddi)",
+      "name_pa": "Talus te Calcaneus (Addi te Gitte di Haddi)",
+      "review_status": "reviewed",
+      "description": "Hindfoot foundation consisting of the talus (trochlea articulating superiorly with the mortise, head articulating with navicular) and calcaneus (largest tarsal bone bearing the posterior tuberosity and sustentaculum tali supporting the medial longitudinal arch).",
+      "arterial_supply": "Artery of tarsal canal (posterior tibial artery) and sinus tarsi artery (anterior tibial/peroneal branches)",
+      "nerve_supply": "Tibial and deep fibular nerves",
+      "clinical_significance": "Talus neck fractures (Hawkins classification with risk of avascular necrosis due to retrograde supply); calcaneal burst fractures (fall from height disrupting subtalar articular facets and Bohler's angle)."
+    },
+    "tarsal_bones": {
+      "fma_id": "FMA:24493",
+      "name_en": "Tarsal Bones (Navicular, Cuboid & 3 Cuneiforms)",
+      "name_hi": "Tarsal Haddiya (Midfoot ki 5 Haddiya)",
+      "name_pa": "Tarsal Haddian (Midfoot dian 5 Haddian)",
+      "review_status": "reviewed",
+      "description": "Five interlocking midfoot bones forming the transverse tarsal (Chopart's) and tarsometatarsal (Lisfranc's) joints, key in converting the foot from a flexible shock absorber at heel strike to a rigid lever at toe-off.",
+      "arterial_supply": "Dorsalis pedis artery, lateral tarsal artery, and medial plantar artery",
+      "nerve_supply": "Deep fibular nerve and medial/lateral plantar nerves",
+      "clinical_significance": "Lisfranc fracture-dislocation (midfoot injury disrupting the Lisfranc ligament between medial cuneiform and second metatarsal base); navicular stress fractures in running athletes."
+    },
+    "metatarsal_bones": {
+      "fma_id": "FMA:24495",
+      "name_en": "Metatarsal Bones I-V (Forefoot Skeletal Rays)",
+      "name_hi": "Metatarsal Haddiya (Panje ki 5 Haddiya)",
+      "name_pa": "Metatarsal Haddian (Panje dian 5 Haddian)",
+      "review_status": "reviewed",
+      "description": "Five long miniature bones forming the forefoot ball, with the stout first metatarsal bearing sesamoid bones beneath its head and the fifth metatarsal displaying a styloid tuberosity anchoring the peroneus brevis tendon.",
+      "arterial_supply": "Plantar metatarsal arteries from deep plantar arch and dorsal metatarsal arteries",
+      "nerve_supply": "Digital branches of medial and lateral plantar nerves and superficial fibular nerve",
+      "clinical_significance": "March stress fractures (frequently 2nd and 3rd metatarsal necks); Jones fracture and pseudo-Jones avulsion fracture at the base of the fifth metatarsal."
+    },
+    "phalanges": {
+      "fma_id": "FMA:24497",
+      "name_en": "Phalanges (14 Digital Toe Bones)",
+      "name_hi": "Pair ki Ungliyo ki Haddiya (14 Phalanges)",
+      "name_pa": "Pair dian Unglan dian Haddian (14 Phalanges)",
+      "review_status": "reviewed",
+      "description": "Fourteen digital bones of the toes (two for hallux/great toe, three each for toes II-V) providing the terminal levers for push-off during locomotion.",
+      "arterial_supply": "Plantar and dorsal digital arteries",
+      "nerve_supply": "Plantar and dorsal digital nerves",
+      "clinical_significance": "Hallux valgus (bunion deformity with lateral deviation of great toe and medial prominence of first metatarsal head); hammer toes, claw toes, and interphalangeal fractures."
+    },
+    "deltoid_ligament": {
+      "fma_id": "FMA:44052",
+      "name_en": "Deltoid Ligament Complex (Medial Collateral Ligament of Ankle)",
+      "name_hi": "Deltoid Ligament (Andar ka Majboot Band)",
+      "name_pa": "Deltoid Ligament (Anderla Pakka Band)",
+      "review_status": "reviewed",
+      "description": "Massive, triangular fibrous complex radiating from the medial malleolus into superficial (tibionavicular, tibiocalcaneal) and deep (anterior/posterior tibiotalar) components, resisting excessive ankle eversion and talar external rotation.",
+      "arterial_supply": "Medial malleolar arterial network (posterior tibial artery branches)",
+      "nerve_supply": "Tibial nerve articular twigs",
+      "clinical_significance": "Rupture occurs in severe eversion pronation injuries, commonly accompanied by fibular fracture (Pott's / Dupuytren's / Maisonneuve fracture)."
+    },
+    "lateral_collateral_ligaments": {
+      "fma_id": "FMA:44054",
+      "name_en": "Lateral Collateral Ligament Complex (ATFL, PTFL, CFL)",
+      "name_hi": "Lateral Ankle Ligaments (Bahar ke 3 Ligaments)",
+      "name_pa": "Lateral Ankle Ligaments (Bahar de 3 Ligaments)",
+      "review_status": "reviewed",
+      "description": "Three distinct ligaments stabilizing the lateral ankle against inversion: anterior talofibular ligament (ATFL, weakest, tight in plantarflexion), calcaneofibular ligament (CFL, tight in dorsiflexion), and posterior talofibular ligament (PTFL, strongest).",
+      "arterial_supply": "Fibular artery perforating branches and lateral malleolar artery",
+      "nerve_supply": "Sural nerve and superficial fibular nerve sensory branches",
+      "clinical_significance": "Most frequently injured ligaments in the human body; inversion ankle sprains tear the ATFL first (anterior drawer test positive), then CFL (talar tilt test positive), predisposing to chronic ankle instability."
+    },
+    "achilles_tendon": {
+      "fma_id": "FMA:44056",
+      "name_en": "Achilles Tendon (Tendo Calcaneus)",
+      "name_hi": "Achilles Tendon (Edi ka Sabse Bada Pattha)",
+      "name_pa": "Achilles Tendon (Addi da Sab ton Vadda Pattha)",
+      "review_status": "reviewed",
+      "description": "Thickest and strongest tendon in the human body, formed by the conjoined aponeuroses of gastrocnemius and soleus, spiraling 90 degrees before inserting onto the middle facet of the posterior calcaneal tuberosity.",
+      "arterial_supply": "Posterior tibial artery longitudinal mesotenon network (watershed zone of hypovascularity 2-6 cm proximal to calcaneal insertion)",
+      "nerve_supply": "Tibial nerve (S1, S2 root levels via sural nerve twigs)",
+      "clinical_significance": "Acute Achilles tendon rupture in the hypovascular watershed zone during sudden push-off (audible pop, palpable gap, positive Thompson squeeze test); insertional and non-insertional Achilles tendinopathy."
+    },
+    "plantar_fascia": {
+      "fma_id": "FMA:44058",
+      "name_en": "Plantar Fascia (Plantar Aponeurosis & Windlass Mechanism)",
+      "name_hi": "Plantar Fascia (Talve ka Parda)",
+      "name_pa": "Plantar Fascia (Talve da Parda)",
+      "review_status": "reviewed",
+      "description": "Dense, longitudinally oriented fibrous connective tissue band originating from the medial process of the calcaneal tuberosity and fanning out into five digital slips inserting into the plantar plates and proximal phalanges.",
+      "arterial_supply": "Medial and lateral plantar arteries",
+      "nerve_supply": "Medial calcaneal nerve and lateral plantar nerve branches (nerve to abductor digiti minimi / Baxter's nerve)",
+      "clinical_significance": "Plantar fasciitis (repetitive microtrauma and enthesopathy causing severe localized medial heel pain with the first steps in the morning; aggravated by tight calf musculature and windlass mechanism dorsiflexion)."
+    },
+    "articular_cartilage": {
+      "fma_id": "FMA:35176",
+      "name_en": "Articular Hyaline Cartilage (Talocrural & Subtalar Facets)",
+      "name_hi": "Articular Cartilage (Takhne ki Gaddi)",
+      "name_pa": "Articular Cartilage (Gitte di Gaddi)",
+      "review_status": "reviewed",
+      "description": "Resilient, low-friction hyaline cartilage coating the talar trochlea, tibial plafond, medial and lateral malleolar facets, and subtalar anterior, middle, and posterior articular surfaces.",
+      "arterial_supply": "Avascular; nourished exclusively by synovial fluid via cyclic load imbibition",
+      "nerve_supply": "Aneural; pain manifests from subchondral micro-fractures, synovitis, and osteophyte impingement",
+      "clinical_significance": "Osteochondral lesions of the talus (OLT) secondary to ankle inversion trauma; post-traumatic ankle osteoarthritis following intra-articular pilon or malleolar fractures."
+    }
+  }
+}

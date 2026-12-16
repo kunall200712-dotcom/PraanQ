@@ -1,0 +1,113 @@
+{
+  "name": "Human Eye & Visual Apparatus",
+  "latin_name": "Organum Visus (Bulbus Oculi)",
+  "size_cm": 4.7,
+  "location": "bony orbit of the craniofacial skull, resting in retrobulbar adipose tissue",
+  "function": "photoreception and image formation via corneal and crystalline lens refraction, pupillary aperture regulation, sensory phototransduction across retinal photoreceptors, and visual field transmission via the optic nerve (CN II)",
+  "common_diseases": [
+    "cataracts",
+    "glaucoma",
+    "age-related macular degeneration",
+    "diabetic retinopathy",
+    "retinal detachment",
+    "uveitis",
+    "strabismus",
+    "optic neuritis",
+    "corneal ulcer",
+    "floaters"
+  ],
+  "mesh_names": [
+    "sclera",
+    "choroid",
+    "retina",
+    "macula_lutea",
+    "fovea_centralis",
+    "optic_disc",
+    "cornea",
+    "limbus",
+    "iris_pupil",
+    "crystalline_lens",
+    "ciliary_body",
+    "zonules",
+    "trabecular_meshwork",
+    "vitreous_body",
+    "optic_nerve",
+    "lateral_rectus",
+    "inferior_rectus",
+    "medial_rectus",
+    "superior_rectus"
+  ],
+  "keywords": {
+    "en": [
+      "eye",
+      "eyes",
+      "vision",
+      "cornea",
+      "iris",
+      "pupil",
+      "lens",
+      "cataract",
+      "glaucoma",
+      "macular degeneration",
+      "retina",
+      "retinal detachment",
+      "fovea",
+      "optic nerve",
+      "blurred vision",
+      "vision loss",
+      "double vision",
+      "diplopia",
+      "strabismus",
+      "eye pain",
+      "red eye",
+      "conjunctivitis",
+      "floaters",
+      "tunnel vision",
+      "uveitis",
+      "scleritis"
+    ],
+    "hi": [
+      "aankh",
+      "aankhein",
+      "drishti",
+      "nazar",
+      "motiyabind",
+      "kala motia",
+      "glaucoma",
+      "aankh ka dard",
+      "dhundhla dikhna",
+      "nazar kamzor hona",
+      "aankh lal hona",
+      "retina ka rog",
+      "palak jhukna",
+      "do-do dikhna",
+      "aankh ki roshni"
+    ],
+    "pa": [
+      "akh",
+      "akhan",
+      "nazar",
+      "motiyabind",
+      "akh dard",
+      "dhundhla dikhna",
+      "nazar ghattna",
+      "akh lal honi",
+      "dohra dikhna",
+      "palak diggna",
+      "akh di roshni"
+    ]
+  },
+  "body_region": "head",
+  "camera": {
+    "position": [
+      0.0,
+      0.02,
+      0.14
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

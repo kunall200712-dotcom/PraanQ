@@ -1,0 +1,449 @@
+{
+  "name": "Human Heart",
+  "latin_name": "Cor",
+  "fma_id": "FMA:7088",
+  "fma_name": "Heart",
+  "size_cm": 18.9,
+  "location": "Middle mediastinum of the thoracic cavity (T5–T8 levels), resting upon the central tendon of the diaphragm, enclosed within the fibroserous pericardium, flanked bilaterally by the lungs and pleurae, and situated two-thirds to the left of the thoracic midline.",
+  "function": "Vital four-chambered muscular pump that maintains double circulation: receiving deoxygenated systemic venous return and pumping it into the pulmonary circuit for gas exchange, while simultaneously receiving re-oxygenated pulmonary venous blood and propelling it under high systolic pressure through the systemic arterial tree to perfuse the brain and organs.",
+  "arterial_supply": "Supplied primarily by the right coronary artery (RCA) and left coronary artery (LCA / left main stem), which originate from the right anterior and left posterior aortic sinuses of Valsalva at the base of the ascending aorta. Major branches include the left anterior descending (LAD), circumflex (LCx), marginal, and posterior descending (PDA) arteries.",
+  "venous_drainage": "Venous blood is collected by the great, middle, and small cardiac veins alongside the posterior vein of the left ventricle, converging into the wide coronary sinus (FMA:4709) located in the posterior coronary sulcus, which empties directly into the right atrium; anterior cardiac and thebesian veins drain directly into cardiac chambers.",
+  "nerve_supply": "Autonomic regulation via the superficial and deep cardiac plexuses (situated beneath the aortic arch and anterior to the tracheal bifurcation). Sympathetic innervation arises from cervical and upper thoracic ganglia (T1–T4/T5), releasing norepinephrine onto beta-1 receptors to accelerate heart rate (positive chronotropy), AV conduction speed (positive dromotropy), and contractile force (positive inotropy). Parasympathetic preganglionic fibers arrive via the vagus nerve (CN X), releasing acetylcholine onto muscarinic M2 receptors to slow pacemaker firing and retard AV conduction. Visceral sensory pain fibers travel retrograde alongside sympathetic nerves to upper thoracic spinal segments (T1–T5), producing classic cardiac referred pain to the precordium, left shoulder, inner arm, neck, and mandible.",
+  "clinical_summary": "According to StatPearls and TeachMeAnatomy, cardiovascular diseases remain the leading global cause of morbidity and mortality. Ischemic heart disease, acute coronary syndromes (STEMI/NSTEMI), hypertensive heart disease, heart failure (HFrEF/HFpEF), valvular stenosis/regurgitation, and lethal cardiac dysrhythmias (ventricular fibrillation, complete heart block) require swift recognition of emergency warning symptoms (crushing substernal pressure, diaphoresis, dyspnea, syncope).",
+  "common_diseases": [
+    "acute coronary syndrome (STEMI / NSTEMI)",
+    "coronary artery disease (angina pectoris)",
+    "heart failure with reduced ejection fraction (HFrEF)",
+    "atrial fibrillation and supraventricular arrhythmias",
+    "calcific aortic stenosis and mitral regurgitation",
+    "complete heart block and lethal ventricular dysrhythmias",
+    "cardiomyopathy (dilated, hypertrophic, restrictive)",
+    "acute pericarditis and cardiac tamponade"
+  ],
+  "mesh_names": [
+    "aorta",
+    "cardiac_valves",
+    "coronary_arteries",
+    "coronary_veins",
+    "inferior_vena_cava",
+    "left_atrium",
+    "left_ventricle",
+    "papillary_muscles",
+    "pulmonary_trunk",
+    "pulmonary_veins",
+    "right_atrium",
+    "right_ventricle",
+    "superior_vena_cava"
+  ],
+  "keywords": {
+    "en": [
+      "heart",
+      "cor",
+      "cardiac",
+      "chest pain",
+      "heart attack",
+      "angina",
+      "palpitations",
+      "shortness of breath",
+      "cardiac arrest",
+      "myocardial infarction",
+      "arrhythmia",
+      "heart block",
+      "murmur",
+      "left ventricle",
+      "coronary artery",
+      "aorta"
+    ],
+    "hi": [
+      "dil",
+      "hridaya",
+      "dil ka daura",
+      "chhati mein dard",
+      "dil ki bimari",
+      "dhadkan",
+      "dil ki dhadkan",
+      "ghabrahat",
+      "saans phoolna",
+      "kamzori"
+    ],
+    "pa": [
+      "dil",
+      "hrida",
+      "dil da daura",
+      "chhati vich dard",
+      "dil di bimari",
+      "ghabrahat",
+      "dhadkan tez hona",
+      "saah chadhna",
+      "kamzori"
+    ]
+  },
+  "body_region": "thorax",
+  "camera": {
+    "position": [
+      0.0,
+      1.28,
+      0.65
+    ],
+    "target": [
+      0.0,
+      1.28,
+      0.0
+    ]
+  },
+  "structures": {
+    "left_ventricle": {
+      "fma_id": "FMA:7101",
+      "name_en": "Left Ventricle",
+      "name_hi": "बायां निलय (वेंट्रिकल)",
+      "name_pa": "ਖੱਬਾ ਵੈਂਟ੍ਰੀਕਲ",
+      "latin": "Ventriculus sinister cordis",
+      "location": "Inferoposterior aspect of the heart, forming the cardiac apex (5th left intercostal space in the midclavicular line) nestled within the cardiac notch of the left lung.",
+      "function": "High-pressure muscular pump (wall thickness 8–12 mm, 3x thicker than right ventricle) that generates systolic pressures of 100–140 mmHg to eject oxygenated blood through the aortic valve into systemic circulation.",
+      "arterial_supply": "Left anterior descending artery (LAD) supplying anterior wall, anterior two-thirds of interventricular septum, and apex; Left circumflex artery (LCx) supplying lateral and posterior walls; and Posterior descending artery (PDA, branch of RCA in 85% right-dominant individuals) supplying inferior/diaphragmatic wall.",
+      "venous_drainage": "Great cardiac vein (running with LAD in anterior interventricular sulcus) and posterior vein of left ventricle, draining into the coronary sinus which empties into the right atrium.",
+      "nerve_supply": "Superficial and deep cardiac plexuses: sympathetic inotropic/chronotropic input via postganglionic fibers from T1–T4 cervical/thoracic sympathetic chain ganglia; parasympathetic negative chronotropic input via vagus nerve (CN X); cardiac sensory visceral afferents transmitting through T1–T5 dorsal root ganglia (mediating classical referred anginal pain to the left arm and jaw).",
+      "common_conditions": [
+        "Acute myocardial infarction (anterior/lateral STEMI / 'widow maker' LAD occlusion)",
+        "Left ventricular hypertrophy (LVH, secondary to systemic hypertension or aortic stenosis)",
+        "Heart failure with reduced ejection fraction (HFrEF / systolic heart failure)",
+        "Dilated and hypertrophic cardiomyopathies",
+        "Ventricular aneurysm and apical mural thrombus"
+      ],
+      "related_symptoms": [
+        "Severe retrosternal chest pressure / crushing substernal chest pain",
+        "Exertional dyspnea, orthopnea, and paroxysmal nocturnal dyspnea (PND)",
+        "Diaphoresis (cold sweats) and presyncope/syncope",
+        "Profound fatigue and poor exercise tolerance"
+      ],
+      "when_to_see_a_doctor": "EMERGENCY RED-FLAG: Sudden crushing retrosternal chest pain or tightness, particularly if radiating to the left arm, neck, or jaw, accompanied by sweating, nausea, or shortness of breath, requires immediate 911/emergency department activation.",
+      "clinical_pearls": "According to StatPearls and TeachMeAnatomy: Occlusion of the proximal LAD is termed the 'widow maker' due to massive anterior LV and septal infarction, predisposing to cardiogenic shock or lethal ventricular arrhythmias. Chronic pressure overload leads to concentric hypertrophy, while volume overload leads to eccentric ventricular dilation.",
+      "review_status": "reviewed"
+    },
+    "right_ventricle": {
+      "fma_id": "FMA:7098",
+      "name_en": "Right Ventricle",
+      "name_hi": "दायां निलय (वेंट्रिकल)",
+      "name_pa": "ਸੱਜਾ ਵੈਂਟ੍ਰੀਕਲ",
+      "latin": "Ventriculus dexter cordis",
+      "location": "Anterior sternocostal surface of the heart, immediately posterior to the lower sternum and 4th–5th left costal cartilages, anterior and medial to the left ventricle.",
+      "function": "Crescent-shaped low-pressure muscular chamber (wall thickness 3–5 mm) that ejects deoxygenated venous blood against low pulmonary vascular resistance (15–30 mmHg systolic) across the pulmonary valve into the pulmonary arterial trunk.",
+      "arterial_supply": "Right coronary artery (RCA) via acute marginal branches supplying the free anterior/lateral wall, and the posterior descending artery (PDA) supplying the posterior one-third of the interventricular septum.",
+      "venous_drainage": "Middle cardiac vein (running in posterior interventricular groove) and small cardiac vein draining into coronary sinus; anterior cardiac veins draining directly through the anterior RV wall into the right atrium.",
+      "nerve_supply": "Cardiac autonomic plexus: sympathetic input from T1–T4 sympathetic ganglia (increasing RV contractility); parasympathetic input via right vagus nerve (CN X); visceral sensory afferents conveying pain through upper thoracic spinal nerves.",
+      "common_conditions": [
+        "Right ventricular myocardial infarction (frequently accompanying inferior STEMI)",
+        "Cor pulmonale (right heart failure secondary to chronic pulmonary hypertension / COPD)",
+        "Arrhythmogenic right ventricular cardiomyopathy (ARVC / fibrofatty replacement)",
+        "Pulmonary embolism with acute RV strain"
+      ],
+      "related_symptoms": [
+        "Bilateral dependent peripheral edema (pitting swelling of ankles and lower legs)",
+        "Abdominal distension, right upper quadrant discomfort (hepatic congestion), and ascites",
+        "Prominent jugular venous distension (elevated JVP / hepatojugular reflux)",
+        "Exertional dyspnea and fatigue without pulmonary rales"
+      ],
+      "when_to_see_a_doctor": "Urgent medical evaluation is needed for progressive lower extremity swelling, painful liver enlargement, or marked exertional breathlessness, especially in individuals with known pulmonary or valvular conditions.",
+      "clinical_pearls": "StatPearls & TeachMeAnatomy note: In acute RV infarction, patients are exquisitely preload-dependent; nitrates and diuretics can precipitate severe refractory hypotension. Treatment prioritizes gentle intravenous fluid resuscitation.",
+      "review_status": "reviewed"
+    },
+    "left_atrium": {
+      "fma_id": "FMA:7097",
+      "name_en": "Left Atrium",
+      "name_hi": "बायां आलिंद (एट्रियम)",
+      "name_pa": "ਖੱਬਾ ਐਟਰੀਅਮ",
+      "latin": "Atrium sinistrum cordis",
+      "location": "Posterior base of the heart, lying immediately anterior to the mid-thoracic esophagus (T5–T8 levels), subcarinal lymph nodes, and descending thoracic aorta.",
+      "function": "Smooth-walled receiving reservoir (incorporating embryological pulmonary veins) and muscular pump that collects oxygenated pulmonary venous return at 8–10 mmHg and expels blood through the bicuspid mitral valve to prime the left ventricle.",
+      "arterial_supply": "Left circumflex artery (LCx) atrial branches and sinuatrial nodal branch (in ~40% of cases).",
+      "venous_drainage": "Oblique vein of left atrium (vein of Marshall) and great cardiac vein draining into the coronary sinus.",
+      "nerve_supply": "Cardiac plexus: vagal parasympathetic cholinergic fibers (prominent in atrial myocardium and ganglionic plexuses) and sympathetic adrenergic terminals from cervical/upper thoracic ganglia.",
+      "common_conditions": [
+        "Atrial fibrillation (Afib) and atrial flutter",
+        "Left atrial enlargement (secondary to mitral stenosis/regurgitation or diastolic dysfunction)",
+        "Thrombus formation in the trabeculated left atrial appendage (LAA, principal origin of cardioembolic stroke)",
+        "Atrial myxoma (benign intracardiac tumor)"
+      ],
+      "related_symptoms": [
+        "Rapid, irregular, fluttering heartbeats (palpitations)",
+        "Sudden lightheadedness, dizziness, or near-syncope",
+        "Orthopnea and exertional breathlessness from elevated pulmonary venous pressures",
+        "Transient ischemic attack (TIA) or stroke symptoms (facial droop, arm weakness, speech slurring)"
+      ],
+      "when_to_see_a_doctor": "EMERGENCY: Rapid irregular pulse accompanied by sudden neurological deficits (slurred speech, facial drooping, unilateral weakness) requires urgent emergency stroke code activation. Seek prompt medical care for persistent newly diagnosed palpitations.",
+      "clinical_pearls": "TeachMeAnatomy & StatPearls: Ectopic triggers for atrial fibrillation arise predominantly from sleeves of cardiac muscle extending into the pulmonary vein ostia. Furthermore, posterior enlargement of the left atrium can compress the adjacent esophagus causing dysphagia (dysphagia megalatriensis) or the recurrent laryngeal nerve causing hoarseness (Ortner syndrome).",
+      "review_status": "reviewed"
+    },
+    "right_atrium": {
+      "fma_id": "FMA:7096",
+      "name_en": "Right Atrium",
+      "name_hi": "दायां आलिंद (एट्रियम)",
+      "name_pa": "ਸੱਜਾ ਐਟਰੀਅਮ",
+      "latin": "Atrium dextrum cordis",
+      "location": "Right border of the cardiac silhouette, between the superior vena cava entering from above and inferior vena cava entering from below.",
+      "function": "Receives systemic venous return from SVC, IVC, and coronary sinus at central venous pressures of 2–6 mmHg; passes blood through the tricuspid valve into the right ventricle. Houses the sinoatrial (SA) node pacemaker and atrioventricular (AV) node.",
+      "arterial_supply": "Right coronary artery (RCA), including the sinuatrial nodal artery (arising from RCA in 60% of individuals) and right atrial branches.",
+      "venous_drainage": "Direct drainage into the right atrial lumen via small anterior cardiac veins and microscopic thebesian veins (venae cordis minimae).",
+      "nerve_supply": "Extensive autonomic innervation via cardiac plexus: dense right vagal parasympathetic innervation to the SA node and sympathetic cardiac postganglionic fibers modulating heart rate.",
+      "common_conditions": [
+        "Sick sinus syndrome (tachycardia-bradycardia syndrome)",
+        "Atrial septal defect (ASD - ostium secundum defect)",
+        "Right atrial dilatation and tricuspid regurgitation",
+        "Superior vena cava syndrome engorgement"
+      ],
+      "related_symptoms": [
+        "Episodic presyncope or lightheadedness from profound sinus bradycardia",
+        "Exertional dyspnea and exercise intolerance",
+        "Engorged cervical neck veins with prominent cannon 'a' waves",
+        "Peripheral lower extremity fluid retention"
+      ],
+      "when_to_see_a_doctor": "Seek prompt medical consultation for unexplained blackouts (syncope), severe pulse rate drops (<45 bpm with dizziness), or persistent jugular vein distension.",
+      "clinical_pearls": "StatPearls: The interior of the right atrium is divided into the smooth posterior sinus venarum and anterior pectinate ridges by the crista terminalis. The triangle of Koch (bounded by tendon of Todaro, tricuspid septal annulus, and coronary sinus orifice) is the key anatomical landmark for the AV node during electrophysiology catheter ablation.",
+      "review_status": "reviewed"
+    },
+    "aorta": {
+      "fma_id": "FMA:3734",
+      "name_en": "Ascending Aorta & Arch",
+      "name_hi": "आरोही महाधमनी एवं चाप (एओर्टा)",
+      "name_pa": "ਮਹਾਧਮਣੀ (ਐਓਰਟਾ)",
+      "latin": "Aorta ascendens et Arcus aortae",
+      "location": "Arises from the base of the left ventricle at the level of the 3rd left intercostal space, ascending obliquely upward and to the right into the superior mediastinum before curving posterior-leftward over the left pulmonary artery and bronchus.",
+      "function": "High-pressure, elastic conduit (internal diameter ~2.5–3.0 cm) delivering oxygenated blood to the entire body. Its elastic tunica media expands during systole to buffer pressure and recoils during diastole (Windkessel effect) to sustain continuous peripheral perfusion and coronary flow.",
+      "arterial_supply": "Supplies all systemic arterial trees via the right and left coronary arteries (from aortic root sinuses of Valsalva) and brachiocephalic trunk, left common carotid, and left subclavian artery (from aortic arch). Its own thick walls are nourished by the vasa vasorum.",
+      "venous_drainage": "Drained by tiny venulae vasa vasorum terminating into the brachiocephalic and azygos venous systems.",
+      "nerve_supply": "Aortic baroreceptors located in the aortic arch innervated by the aortic nerve (depressor nerve of Cyon), a sensory branch of the vagus nerve (CN X), transmitting arterial blood pressure signals to the medulla oblongata; autonomic vasomotor plexus.",
+      "common_conditions": [
+        "Acute thoracic aortic dissection (Stanford Type A / Type B)",
+        "Ascending and arch thoracic aortic aneurysm (TAA)",
+        "Coarctation of the aorta",
+        "Atherosclerotic ulceration and calcification",
+        "Aortitis (Takayasu arteritis / giant cell arteritis)"
+      ],
+      "related_symptoms": [
+        "Sudden severe, tearing or ripping chest pain radiating through to the interscapular mid-back",
+        "Pulse or blood pressure asymmetry between right and left arms (>20 mmHg difference)",
+        "Syncope, hoarseness (recurrent laryngeal nerve compression), or stridor",
+        "Hypotension or cardiogenic shock from acute aortic regurgitation / cardiac tamponade"
+      ],
+      "when_to_see_a_doctor": "CRITICAL SURGICAL EMERGENCY: Sudden onset of severe 'tearing' chest or back pain with asymmetrical radial pulses requires immediate 911 activation and emergency cardiothoracic surgical intervention.",
+      "clinical_pearls": "TeachMeAnatomy & StatPearls: Stanford Type A aortic dissection involves the ascending aorta and represents a catastrophic surgical emergency with a mortality rate increasing by ~1-2% per hour if untreated due to imminent aortic rupture, hemopericardium, or coronary ostial malperfusion.",
+      "review_status": "reviewed"
+    },
+    "pulmonary_trunk": {
+      "fma_id": "FMA:8988",
+      "name_en": "Pulmonary Trunk & Main Arteries",
+      "name_hi": "फुफ्फुसीय धमनी तना (पल्मोनरी ट्रंक)",
+      "name_pa": "ਪਲਮੋਨਰੀ ਟਰੰਕ",
+      "latin": "Truncus pulmonalis",
+      "location": "Arises from the infundibulum (conus arteriosus) of the right ventricle anterior to the ascending aorta, ascending posteriorly and to the left for ~5 cm before bifurcating beneath the aortic arch into the left and right pulmonary arteries.",
+      "function": "Carries high-volume deoxygenated venous blood from the right ventricle into the low-resistance pulmonary microvasculature for alveolar gas exchange (re-oxygenation and CO2 elimination).",
+      "arterial_supply": "Originates directly from the right ventricle. Tunica media and adventitia are supplied by tiny bronchial artery branches and vasa vasorum.",
+      "venous_drainage": "Tributaries of the bronchial and mediastinal veins.",
+      "nerve_supply": "Pulmonary and superficial cardiac plexuses; vagal parasympathetic and sympathetic vasomotor fibers; pulmonary arterial baroreceptors and stretch receptors.",
+      "common_conditions": [
+        "Acute pulmonary embolism (PE) / Saddle pulmonary embolus",
+        "Pulmonary arterial hypertension (PAH / WHO Group 1–5)",
+        "Pulmonary valve stenosis and infundibular stenosis (Tetralogy of Fallot)",
+        "Patent ductus arteriosus (PDA, persistence of ligamentum arteriosum)"
+      ],
+      "related_symptoms": [
+        "Sudden-onset pleuritic chest pain and unexplained acute dyspnea",
+        "Tachypnea, tachycardia, and blood-streaked sputum (hemoptysis)",
+        "Sudden syncope or circulatory collapse (indicative of massive obstructive saddle embolism)",
+        "Hypoxemia and cyanosis"
+      ],
+      "when_to_see_a_doctor": "EMERGENCY: Sudden unexplained shortness of breath, sharp stabbing chest pain worsened by deep inspiration, or coughing up blood requires immediate emergency room evaluation for suspected pulmonary embolism.",
+      "clinical_pearls": "TeachMeAnatomy: The pulmonary trunk is connected to the inferior concavity of the aortic arch by the ligamentum arteriosum, the fibrous remnant of the embryonic ductus arteriosus. The left recurrent laryngeal nerve hooks around the aortic arch immediately lateral to this ligament.",
+      "review_status": "reviewed"
+    },
+    "pulmonary_veins": {
+      "fma_id": "FMA:49915",
+      "name_en": "Pulmonary Veins (Left & Right Pairs)",
+      "name_hi": "फुफ्फुसीय नसें (पल्मोनरी वेन्स)",
+      "name_pa": "ਪਲਮੋਨਰੀ ਨਾੜੀਆਂ",
+      "latin": "Venae pulmonales",
+      "location": "Four terminal venous trunks (right superior/inferior, left superior/inferior) extending from the hila of both lungs through the posterior pericardium to insert directly into the posterior wall of the left atrium.",
+      "function": "Conveys freshly oxygenated, arterialized blood (high PO2 ~95–100 mmHg) from the alveolar-capillary networks of both lungs into the left atrium under low hydrostatic pressure.",
+      "arterial_supply": "Adventitia supplied by bronchial artery branches.",
+      "venous_drainage": "Blood carried internally is oxygenated and passes into the left atrium.",
+      "nerve_supply": "Rich intrinsic autonomic neural ganglionated plexuses at the veno-atrial junctions, targeted in catheter ablation for cardiac rhythm management.",
+      "common_conditions": [
+        "Ectopic electrical triggers initiating atrial fibrillation (atrial myocardial sleeves)",
+        "Total or Partial Anomalous Pulmonary Venous Return (TAPVR / PAPVR)",
+        "Pulmonary vein stenosis (congenital or post-catheter ablation)",
+        "Pulmonary venous hypertension (elevated LA pressure in left heart failure)"
+      ],
+      "related_symptoms": [
+        "Episodic rapid, irregular palpitations",
+        "Pulmonary congestion symptoms: orthopnea, nocturnal coughing, frothy pink sputum",
+        "Exertional shortness of breath and wheezing ('cardiac asthma')",
+        "Fatigue"
+      ],
+      "when_to_see_a_doctor": "Consult a cardiologist for frequent irregular palpitations, or seek emergency medical care for acute breathlessness accompanied by pink frothy cough.",
+      "clinical_pearls": "StatPearls & TeachMeAnatomy: Pulmonary vein isolation (PVI) using radiofrequency or cryoballoon ablation is the gold standard interventional treatment for paroxysmal atrial fibrillation, electrically isolating the arrhythmogenic sleeves of cardiac muscle surrounding the pulmonary venous ostia.",
+      "review_status": "reviewed"
+    },
+    "superior_vena_cava": {
+      "fma_id": "FMA:4720",
+      "name_en": "Superior Vena Cava",
+      "name_hi": "ऊपरी महाशिरा (सुपीरियर वेना कावा)",
+      "name_pa": "ਸੁਪੀਰੀਅਰ ਵੇਨਾ ਕਾਵਾ",
+      "latin": "Vena cava superior",
+      "location": "Originates behind the 1st right costal cartilage by junction of right and left brachiocephalic veins, descending vertically for ~7 cm in the right anterior superior mediastinum to enter the posterosuperior aspect of the right atrium.",
+      "function": "Large-caliber, valveless systemic venous conduit that drains deoxygenated venous return from the head, neck, upper extremities, and thoracic wall (via azygos vein) into the right atrium.",
+      "arterial_supply": "Supplied by small branches of the internal thoracic and ascending phrenic vessels (vasa vasorum).",
+      "venous_drainage": "Venous blood flows internally into the right atrium.",
+      "nerve_supply": "Cardiopulmonary autonomic branches from sympathetic trunk and right vagus nerve.",
+      "common_conditions": [
+        "Superior Vena Cava (SVC) Syndrome (external compression by bronchogenic carcinoma, lymphoma, or mediastinal goiter)",
+        "Central venous catheter-related thrombosis",
+        "Anomalous persistent left SVC",
+        "SVC stenosis"
+      ],
+      "related_symptoms": [
+        "Facial, periorbital, and neck edema with ruddy facial plethoric flushing",
+        "Engorgement and dilation of superficial veins across upper chest and neck (Pemberton sign)",
+        "Headache, dizziness, and feeling of head fullness worsened by bending forward",
+        "Dyspnea and stridor from laryngeal and upper airway edema"
+      ],
+      "when_to_see_a_doctor": "URGENT ONCOLOGIC/MEDICAL CONSULT: Progressive facial puffiness, dilated chest veins, head fullness, or shortness of breath requires urgent diagnostic imaging to rule out mediastinal mass or venous thrombosis.",
+      "clinical_pearls": "TeachMeAnatomy: The SVC is valveless; therefore, central venous pressure (CVP) can be estimated clinically by assessing the height of the internal jugular venous pulsation (JVP) at a 45-degree bed tilt.",
+      "review_status": "reviewed"
+    },
+    "inferior_vena_cava": {
+      "fma_id": "FMA:4721",
+      "name_en": "Inferior Vena Cava (Thoracic Segment)",
+      "name_hi": "निचली महाशिरा (इन्फीरियर वेना कावा)",
+      "name_pa": "ਇਨਫੀਰੀਅਰ ਵੇਨਾ ਕਾਵਾ",
+      "latin": "Vena cava inferior (pars thoracica)",
+      "location": "Pierces the central tendon of the diaphragm at the level of T8 (caval hiatus), traverses a short intrathoracic course (~1.5–2 cm) within the fibrous pericardium to empty into the inferoposterior right atrium.",
+      "function": "Largest systemic vein in the body, collecting deoxygenated blood from the abdomen, pelvis, and lower extremities and directing it into the right atrium. In the fetus, the Eustachian valve directs IVC flow across the foramen ovale into the left atrium.",
+      "arterial_supply": "Nourished by branches of the inferior phrenic and pericardiophrenic arteries (vasa vasorum).",
+      "venous_drainage": "Direct caval conduit draining into right atrium.",
+      "nerve_supply": "Right phrenic nerve branches (traversing the caval aperture of the diaphragm) and autonomic vasomotor filaments.",
+      "common_conditions": [
+        "Inferior vena cava thrombosis / occlusion",
+        "Budd-Chiari syndrome (hepatic vein / suprahepatic IVC obstruction)",
+        "Hemodynamic IVC collapse (hypovolemic shock) or plethora (right ventricular failure/tamponade)",
+        "Tumor thrombus extension (renal cell carcinoma)"
+      ],
+      "related_symptoms": [
+        "Bilateral severe lower extremity edema and deep venous stasis changes",
+        "Prominent collateral subcutaneous veins across the anterior abdominal wall (caput medusae / thoracoepigastric collateral flow)",
+        "Ascites and tender hepatomegaly",
+        "Hypotension and tachycardia in hypovolemia"
+      ],
+      "when_to_see_a_doctor": "Consult a physician for rapidly worsening bilateral leg swelling accompanied by abdominal swelling, jaundice, or sudden shortness of breath.",
+      "clinical_pearls": "StatPearls: Bedside ultrasound assessment of IVC diameter and respiratory collapsibility index is a cornerstone of critical care medicine for non-invasive fluid status and volume responsiveness estimation.",
+      "review_status": "reviewed"
+    },
+    "coronary_arteries": {
+      "fma_id": "FMA:3956",
+      "name_en": "Coronary Arteries (Myocardial Circulation)",
+      "name_hi": "कोरोनरी धमनियां (हृदय की रक्त वाहिकाएं)",
+      "name_pa": "ਕੋਰੋਨਰੀ ਧਮਣੀਆਂ",
+      "latin": "Arteriae coronariae cordis",
+      "location": "Right coronary artery (RCA) and left main coronary artery (LMCA) arise from the right and left aortic sinuses of Valsalva just superior to the aortic valve, branching through the atrioventricular and anterior/posterior interventricular sulci.",
+      "function": "Delivers vital oxygenated blood, glucose, and fatty acids to the tirelessly beating myocardium. Uniquely, ~80% of coronary blood flow occurs during DIASTOLE, when the aortic valve closes and contracting ventricular myocardium relaxes.",
+      "arterial_supply": "Arise directly from the aortic root: LMCA bifurcates into LAD (supplies 45–55% of LV myocardium) and LCx (supplies 15–25%); RCA supplies the right ventricle, SA/AV nodes, and inferior LV wall (via PDA in 85% right-dominant hearts).",
+      "venous_drainage": "Capillary networks drain into cardiac veins (great, middle, and small cardiac veins), collecting in the coronary sinus.",
+      "nerve_supply": "Rich sympathetic innervation (alpha-1 vasoconstriction, beta-2 vasodilation) and parasympathetic cholinergic fibers; coronary blood flow is predominantly regulated by local metabolic autoregulation (adenosine, nitric oxide, hypoxia).",
+      "common_conditions": [
+        "Coronary artery disease (atherosclerosis / stable angina / acute coronary syndromes)",
+        "Acute ST-elevation myocardial infarction (STEMI) and non-STEMI",
+        "Coronary vasospasm (Prinzmetal / variant angina)",
+        "Spontaneous coronary artery dissection (SCAD)",
+        "Coronary artery anomaly / myocardial bridging"
+      ],
+      "related_symptoms": [
+        "Angina pectoris: substernal heaviness, tight squeezing, band-like pressure",
+        "Pain radiation to the inner left arm, both arms, throat, neck, or lower jaw",
+        "Exertional onset relieved by rest or sublingual nitroglycerin",
+        "Diaphoresis, dyspnea, nausea, and impending sense of doom"
+      ],
+      "when_to_see_a_doctor": "MEDICAL EMERGENCY: Any new, accelerating, or rest-associated chest pressure, especially lasting >10 minutes or accompanied by shortness of breath and sweating, warrants immediate emergency activation (911).",
+      "clinical_pearls": "TeachMeAnatomy & StatPearls: Because coronary perfusion occurs during diastole, severe tachycardia (which disproportionately shortens diastolic filling time) or severe aortic regurgitation (which decreases diastolic arterial pressure) precipitously compromises myocardial perfusion.",
+      "review_status": "reviewed"
+    },
+    "coronary_veins": {
+      "fma_id": "FMA:4709",
+      "name_en": "Coronary Sinus & Cardiac Veins",
+      "name_hi": "कोरोनरी साइनस एवं कार्डियक नसें",
+      "name_pa": "ਕੋਰੋਨਰੀ ਸਾਈਨਸ ਅਤੇ ਨਾੜੀਆਂ",
+      "latin": "Sinus coronarius et Venae cordis",
+      "location": "Occupies the posterior portion of the atrioventricular coronary sulcus between the left atrium and left ventricle, opening directly into the right atrium between the IVC orifice and tricuspid valve.",
+      "function": "Main venous drainage collector for the myocardium, gathering ~75% of total coronary venous outflow (via great, middle, small, and posterior left ventricular cardiac veins) and returning deoxygenated blood to the right atrium.",
+      "arterial_supply": "Epicardial adventitia supplied by tiny atrial and ventricular coronary branches.",
+      "venous_drainage": "Empties through the coronary sinus ostium (guarded by the semicircular Thebesian valve) directly into the right atrium.",
+      "nerve_supply": "Autonomic fibers from the posterior cardiac nerve plexuses.",
+      "common_conditions": [
+        "Coronary sinus thrombosis (rare septic or catheter-induced complication)",
+        "Coronary sinus enlargement (secondary to persistent left SVC or pulmonary hypertension)",
+        "Coronary venous dissection or perforation during cardiac resynchronization therapy (CRT) lead placement"
+      ],
+      "related_symptoms": [
+        "Non-specific chest discomfort and arrhythmias",
+        "Refractory heart failure symptoms when cardiac resynchronization lead cannot be seated",
+        "Signs of acute pericardial effusion or cardiac tamponade if perforated"
+      ],
+      "when_to_see_a_doctor": "Sudden chest pain, marked hypotension, or syncope following an invasive cardiac pacing procedure requires immediate emergency echocardiographic assessment.",
+      "clinical_pearls": "TeachMeAnatomy: The coronary sinus is the anatomical conduit utilized by electrophysiologists to access the epicardial surface of the left ventricle for placing the left ventricular lead in biventricular pacing / cardiac resynchronization therapy (CRT).",
+      "review_status": "reviewed"
+    },
+    "cardiac_valves": {
+      "fma_id": "FMA:7245",
+      "name_en": "Cardiac Valves (Atrioventricular & Semilunar Complex)",
+      "name_hi": "हृदय के वाल्व (माइट्रल, ट्राइकस्पिड, महाधमनी व फुफ्फुसीय वाल्व)",
+      "name_pa": "ਦਿਲ ਦੇ ਵਾਲਵ",
+      "latin": "Valvae cordis",
+      "location": "Arranged within the fibrous cardiac skeleton at the base of the ventricles: Tricuspid valve (right AV), Mitral/bicuspid valve (left AV), Aortic valve (left outflow), and Pulmonary valve (right outflow).",
+      "function": "Fibrous, flexible leaflets (cusps) anchored to fibrous rings (annuli) that open and snap closed in response to transvalvular pressure gradients, enforcing strict unidirectional forward blood flow and preventing pathological regurgitation.",
+      "arterial_supply": "Mostly avascular fibrous tissue nourished by direct diffusion from passing chamber blood; base of the cusps is nourished by microvessels from the fibrous cardiac skeleton and coronary rings.",
+      "venous_drainage": "Diffusion into intracardiac chambers; microvessels drain into coronary veins.",
+      "nerve_supply": "Free sensory nerve endings and autonomic terminals located primarily at the valve annuli.",
+      "common_conditions": [
+        "Aortic valve stenosis (calcific degenerative or bicuspid aortic valve)",
+        "Mitral valve prolapse (MVP / myxomatous degeneration) and mitral regurgitation",
+        "Infective endocarditis (bacterial vegetative growths on leaflets)",
+        "Rheumatic heart disease (post-streptococcal commissural fusion)",
+        "Tricuspid regurgitation"
+      ],
+      "related_symptoms": [
+        "Heart murmurs (systolic ejection murmur, holosystolic regurgitant murmur, diastolic rumble)",
+        "Exertional dyspnea, orthopnea, and paroxysmal nocturnal dyspnea",
+        "Angina pectoris and exertional syncope (classic triad of severe aortic stenosis)",
+        "Fatigue and progressive lower extremity edema"
+      ],
+      "when_to_see_a_doctor": "URGENT: Exertional fainting (syncope), progressive breathlessness, or persistent high fevers with a newly detected heart murmur (suspected infective endocarditis) warrants immediate echocardiographic and medical evaluation.",
+      "clinical_pearls": "TeachMeAnatomy & StatPearls: Severe calcific aortic stenosis presents with the classic cardinal triad: Angina, Syncope, and Dyspnea (mnemonic: ASD). Once symptoms appear, average survival without surgical or transcatheter aortic valve replacement (TAVR) is approximately 2–3 years.",
+      "review_status": "reviewed"
+    },
+    "papillary_muscles": {
+      "fma_id": "FMA:7133",
+      "name_en": "Papillary Muscles & Chordae Tendineae",
+      "name_hi": "पैपिलरी मांसपेशियां एवं कॉर्डा टेंडिनी",
+      "name_pa": "ਪੈਪਿਲਰੀ ਮਾਸਪੇਸ਼ੀਆਂ",
+      "latin": "Musculi papillares",
+      "location": "Protrude from the inner myocardial walls of both ventricles: anterolateral and posteromedial papillary muscles in the left ventricle; anterior, posterior, and septal papillary muscles in the right ventricle.",
+      "function": "Muscular anchors connected to valve cusps via tough collagenous fibrous cords (chordae tendineae / 'heart strings'). They contract synchronously during ventricular systole to pull chordae taut, counteracting intracavitary pressure and preventing AV valve leaflets from billowing or prolapsing backward into the atria.",
+      "arterial_supply": "Anterolateral LV papillary muscle has dual blood supply (LAD and LCx); Posteromedial LV papillary muscle has solitary blood supply from PDA (branch of RCA or LCx), rendering it highly vulnerable to ischemic rupture.",
+      "venous_drainage": "Deep myocardial capillary plexuses draining into great and middle cardiac veins.",
+      "nerve_supply": "Innervated by Purkinje conduction fibers and sympathetic/parasympathetic terminal nerve endings.",
+      "common_conditions": [
+        "Ischemic papillary muscle dysfunction",
+        "Acute papillary muscle rupture (catastrophic complication 2–7 days post-myocardial infarction)",
+        "Chordae tendineae rupture (spontaneous or post-endocarditis)",
+        "Fibrotic scarring and mitral regurgitation"
+      ],
+      "related_symptoms": [
+        "Sudden-onset severe pulmonary edema and breathlessness",
+        "Acute, loud holosystolic murmur radiating to the axilla",
+        "Cardiogenic shock (profound hypotension, cool clammy extremities, confusion)",
+        "Hemoptysis (pink frothy sputum)"
+      ],
+      "when_to_see_a_doctor": "LIFE-THREATENING EMERGENCY: Sudden severe breathlessness, collapse, or coughing up pink frothy sputum following a recent heart attack requires emergency 911 activation and urgent emergency cardiac surgery.",
+      "clinical_pearls": "StatPearls & TeachMeAnatomy: The posteromedial papillary muscle of the left ventricle receives single arterial perfusion from the posterior descending artery (PDA). Acute inferior myocardial infarction can cause complete transection/rupture of this single-supplied muscle, causing catastrophic acute mitral regurgitation, pulmonary edema, and cardiogenic shock.",
+      "review_status": "reviewed"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Female Demographic Anatomical Surface Shell",
+  "latin_name": "Corpus Femininum",
+  "size_cm": 166.6,
+  "location": "systemic full-body external integumentary surface envelope with gynoid phenotypic dimorphism",
+  "function": "baseline demographic surface twin providing topological landmark registration, cutaneous protective barrier against pathogens/UV/mechanical trauma, thermoregulation via sudoriferous perspiration and vascular shunts, neurosensory exteroception, and spatial alignment anchors for internal female visceral organs",
+  "common_diseases": [
+    "dermatological lesions (malignant melanoma, basal cell carcinoma)",
+    "generalized burn injury (Rule of Nines surface assessment)",
+    "systemic sclerosis & scleroderma cutaneous induration",
+    "atopic dermatitis & widespread psoriasis vulgaris",
+    "lymphedema & lipedema bilateral lower extremity disfigurement",
+    "surgical landmark misalignment & anatomical variant trauma"
+  ],
+  "mesh_names": [
+    "female_body_sculpt_mesh",
+    "female_uv_surface_textures",
+    "female_topological_landmarks",
+    "female_internal_anchor_points"
+  ],
+  "structures": {
+    "female_body_sculpt_mesh": {
+      "fma_id": "FMA:20394",
+      "label": "Full-Body Female Integumentary Shell",
+      "label_hi": "महिला शरीर की बाहरी त्वचा और संरचना",
+      "label_pa": "ਮਹਿਲਾ ਸਰੀਰ ਦਾ ਬਾਹਰੀ ਢਾਂਚਾ (ਚਮੜੀ)",
+      "description": "Complete watertight 3D digital surface envelope of the adult female human body derived from the National Library of Medicine Visible Human Female dataset, exhibiting authentic gynoid phenotypic contours, pelvic girdle breadth, 12-ray BVH ambient occlusion, and natural epidermal micro-texture.",
+      "clinical_significance": "Essential baseline anatomical surface envelope for full-body symptom localization, burn surface area triage (Lund-Browder / Wallace Rule of Nines), and cosmetic reconstructive planning.",
+      "review_status": "reviewed"
+    },
+    "female_uv_surface_textures": {
+      "fma_id": "FMA:7164",
+      "label": "Epidermal Surface Texture & Pigmentation",
+      "label_hi": "एपिडर्मल सतह और रंगत",
+      "label_pa": "ਚਮੜੀ ਦੀ ਉੱਪਰਲੀ ਪਰਤ ਅਤੇ ਰੰਗਤ",
+      "description": "Anatomical epidermal pigmentation and mucocutaneous relief structures conformed directly onto the female body shell (bilateral mammary areola-papilla complexes, vermilion lip border, and supraorbital brow arches), paired with seamless dermal micro-relief shading.",
+      "clinical_significance": "Primary physical barrier protecting internal homeostasis; clinical assessment site for pallor (anemia), jaundice (hyperbilirubinemia), cyanosis (hypoxia), mammary changes, and erythema.",
+      "review_status": "reviewed"
+    },
+    "female_topological_landmarks": {
+      "fma_id": "FMA:24137",
+      "label": "Surgical & Clinical Surface Landmarks",
+      "label_hi": "नैदानिक और शल्य चिकित्सा सतह स्थल",
+      "label_pa": "ਡਾਕਟਰੀ ਜਾਂਚ ਅਤੇ ਸਰਜਰੀ ਦੇ ਨਿਸ਼ਾਨ (ਲੈਂਡਮਾਰਕਸ)",
+      "description": "Standardized osteocutaneous fiducial markers BVH-projected flush onto palpation landmarks: jugular notch, sternal angle of Louis (rib 2 articulation), xiphoid process, umbilicus (T10 dermatome), pubic symphysis, anterior superior iliac spines, greater trochanters, patellae, and malleoli.",
+      "clinical_significance": "Critical surface references for thoracic emergency thoracostomy (safe triangle), abdominal quadrant division, bone marrow biopsy (posterior iliac crest), and surgical incision placement.",
+      "review_status": "reviewed"
+    },
+    "female_internal_anchor_points": {
+      "fma_id": "FMA:7155",
+      "label": "Visceral Internal Registration Anchors",
+      "label_hi": "आंतरिक अंग पंजीकरण नोड्स",
+      "label_pa": "ਅੰਦਰੂਨੀ ਅੰਗਾਂ ਦੇ ਟਿਕਾਣੇ (ਐਂਕਰ ਪੁਆਇੰਟ)",
+      "description": "Spatial reference coordinates mapping the anatomical mass centroids of internal organs (brain, heart, lungs, liver, stomach, kidneys, uterus, and ovaries) with verified L/R laterality inside the female demographic framework.",
+      "clinical_significance": "Enables seamless multi-organ digital twin co-registration, volumetric spatial navigation, and ultrasound / CT / MRI multi-planar image reconstruction.",
+      "review_status": "reviewed"
+    }
+  },
+  "keywords": {
+    "en": [
+      "female body",
+      "woman",
+      "skin",
+      "body surface",
+      "landmarks",
+      "digital twin",
+      "integumentary",
+      "gynoid",
+      "full body",
+      "dermatology"
+    ],
+    "hi": [
+      "महिला शरीर",
+      "स्त्री",
+      "त्वचा",
+      "सतह",
+      "शरीर रचना",
+      "डिजिटल ट्विन",
+      "त्वचा रोग",
+      "पूरा शरीर"
+    ],
+    "pa": [
+      "ਮਹਿਲਾ ਸਰੀਰ",
+      "ਇਸਤਰੀ",
+      "ਚਮੜੀ",
+      "ਸਰੀਰਕ ਬਣਤਰ",
+      "ਪੂਰਾ ਸਰੀਰ",
+      "ਡਿਜੀਟਲ ਟਵਿਨ",
+      "ਚਮੜੀ ਦੀ ਜਾਂਚ"
+    ]
+  },
+  "body_region": "full_body",
+  "camera": {
+    "position": [
+      0.0,
+      -1.95,
+      0.0
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clinical_triage": "Green",
+  "review_status": "reviewed"
+}

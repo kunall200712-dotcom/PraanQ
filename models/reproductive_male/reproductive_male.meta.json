@@ -1,0 +1,130 @@
+{
+  "name": "Male Reproductive Genitourinary Suite",
+  "latin_name": "Systema Genitale Masculinum",
+  "size_cm": 16.5,
+  "location": "perineum and pelvis: testes and epididymides in scrotal sac, spermatic cord in inguinal canal, seminal vesicles postero-inferior to bladder, and penis suspended from pubic symphysis",
+  "function": "spermatogenesis in seminiferous tubules (stimulated by FSH), testosterone biosynthesis by Leydig cells (stimulated by LH), post-testicular sperm maturation and storage in epididymis, rapid muscular propulsion of spermatozoa through ductus deferens during ejaculation, emission of seminal alkaline fluid rich in fructose from seminal vesicles, and penile tumescence and copulatory ejaculation via autonomic neurovascular cavernous sinuses",
+  "common_diseases": [
+    "testicular torsion (emergency — twisting of spermatic cord cutting off testicular blood supply, acute necrosis within 6 hours)",
+    "Fournier gangrene (emergency — necrotizing fasciitis of perineum and external genitalia)",
+    "testicular cancer (seminoma and non-seminomatous germ cell tumors — painless firm scrotal mass)",
+    "acute epididymitis and orchitis (severe tender scrotal swelling, fever, urinary symptoms)",
+    "varicocele (pampiniform venous plexus dilation, 'bag of worms', scrotal ache, male infertility)",
+    "hydrocele and spermatocele (fluid collection within tunica vaginalis or cystic dilation of epididymis)",
+    "erectile dysfunction (ED — vascular insufficiency, cavernosal venous leak, neurogenic deficit)",
+    "priapism (ischemic low-flow prolonged painful erection exceeding 4 hours requiring emergent intracavernosal aspiration)",
+    "Peyronie's disease (fibrous plaque in tunica albuginea causing painful penile curvature)"
+  ],
+  "mesh_names": [
+    "corpus_cavernosum_spongiosum",
+    "ductus_deferens",
+    "epididymides",
+    "glans_penis",
+    "seminal_vesicles",
+    "testes_bilateral"
+  ],
+  "keywords": {
+    "en": [
+      "male reproductive",
+      "testis",
+      "testicle",
+      "testicular torsion",
+      "epididymis",
+      "vas deferens",
+      "ductus deferens",
+      "seminal vesicles",
+      "penis",
+      "scrotal pain",
+      "spermatogenesis",
+      "testosterone",
+      "erectile dysfunction"
+    ],
+    "hi": [
+      "पुरुष प्रजनन प्रणाली",
+      "अंडकोष",
+      "वृषण",
+      "टेस्टिकुलर टॉर्शन",
+      "शुक्राणु वाहिनी",
+      "वीर्य पुटिका",
+      "अंडकोष में तेज दर्द"
+    ],
+    "pa": [
+      "ਮਰਦ ਪ੍ਰਜਨਨ ਪ੍ਰਣਾਲੀ",
+      "ਅੰਡਕੋਸ਼",
+      "ਟੈਸਟੀਕੁਲਰ ਟੋਰਸ਼ਨ",
+      "ਸ਼ੁਕਰਾਣੂ ਨਾੜੀ",
+      "ਅੰਡਕੋਸ਼ ਦਾ ਤੇਜ਼ ਦਰਦ",
+      "ਮਰਦਾਨਾ ਕਮਜ਼ੋਰੀ",
+      "ਟੈਸਟਿਸ"
+    ]
+  },
+  "body_region": "pelvis",
+  "camera": {
+    "position": [
+      0.0,
+      0.78,
+      0.45
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "testes_bilateral": {
+      "fma_id": "FMA:7210",
+      "label": "Bilateral Testes (Gonads)",
+      "label_hi": "द्विपक्षीय वृषण (अंडकोष)",
+      "label_pa": "ਦੋਵੇਂ ਅੰਡਕੋਸ਼ (ਟੈਸਟਿਸ)",
+      "description": "Paired ovoid endocrine and reproductive organs suspended in the scrotum, surrounded by a thick, inelastic fibrous capsule (tunica albuginea).",
+      "clinical_significance": "Testicular torsion: rotation of testis on spermatic cord compromises venous return then arterial inflow; Doppler ultrasound shows absent flow; surgical detorsion and bilateral orchiopexy needed within 6 hours.",
+      "review_status": "reviewed"
+    },
+    "epididymides": {
+      "fma_id": "FMA:7213",
+      "label": "Bilateral Epididymides",
+      "label_hi": "द्विपक्षीय एपिडिडिमिस",
+      "label_pa": "ਐਪੀਡੀਡੀਮਾਈਸਿਸ",
+      "description": "C-shaped tubular structures closely applied to the postero-lateral aspect of each testis, divided into caput (head), corpus (body), and cauda (tail).",
+      "clinical_significance": "Acute epididymitis (most common cause of acute scrotal pain in post-pubertal men, often sexually transmitted Chlamydia/Gonorrhea or enteric E. coli); Prehn sign positive.",
+      "review_status": "reviewed"
+    },
+    "ductus_deferens": {
+      "fma_id": "FMA:19672",
+      "label": "Ductus (Vas) Deferens",
+      "label_hi": "शुक्रवाहक नलिका (वास डिफेरेंस)",
+      "label_pa": "ਸ਼ੁਕਰਾਣੂ ਵਾਹਿਕਾ (ਵਾਸ ਡਿਫਰੈਂਸ)",
+      "description": "Firm muscular tubes traversing the spermatic cord through the superficial inguinal ring, inguinal canal, and deep ring into the pelvic cavity to join the seminal vesicle duct.",
+      "clinical_significance": "Target of elective surgical vasectomy for permanent male contraception; congenital bilateral absence of vas deferens (CBAVD) is pathognomonic for CFTR mutations in cystic fibrosis.",
+      "review_status": "reviewed"
+    },
+    "seminal_vesicles": {
+      "fma_id": "FMA:19675",
+      "label": "Seminal Vesicles (Glands)",
+      "label_hi": "वीर्य पुटिकाएं",
+      "label_pa": "ਸੈਮੀਨਲ ਵੈਸੀਕਲਜ਼",
+      "description": "Paired lobulated saccular glands situated postero-inferior to the urinary bladder and lateral to the ampullae of the ductus deferens.",
+      "clinical_significance": "Secretes fructose, prostaglandins, and semenogelin promoting sperm motility and clotting; seminal vesiculitis presents with hematospermia (blood in semen) and perineal ache.",
+      "review_status": "reviewed"
+    },
+    "corpus_cavernosum_spongiosum": {
+      "fma_id": "FMA:19614",
+      "label": "Corpora Cavernosa & Spongiosum",
+      "label_hi": "कॉर्पोरा कैवर्नोसा व स्पोंजियोसम",
+      "label_pa": "ਕਾਰਪੋਰਾ ਕੈਵਰਨੋਸਾ ਤੇ ਸਪੋਂਜੀਓਸਮ",
+      "description": "Three parallel cylindrical erectile bodies: paired dorsal corpora cavernosa filled with cavernous vascular sinusoids, and ventral midline corpus spongiosum transmitting the spongy urethra.",
+      "clinical_significance": "Ischemic priapism involves trapped deoxygenated blood in corpora cavernosa leading to irreversible trabecular fibrosis if untreated >12 hours; traumatic penile fracture tears the tunica albuginea.",
+      "review_status": "reviewed"
+    },
+    "glans_penis": {
+      "fma_id": "FMA:19619",
+      "label": "Glans Penis & Corona",
+      "label_hi": "ग्लांस पेनिस (मुंड)",
+      "label_pa": "ਗਲੈਂਸ ਪੈਨਿਸ",
+      "description": "Smooth, sensitive conical expansion formed by the distal termination of the corpus spongiosum, capped by the corona glandis and opening at the external urethral orifice.",
+      "clinical_significance": "Balanitis and balanoposthitis (inflammation of glans and prepuce, frequent in uncircumcised diabetics); carcinoma of penis typically arises as an indurated lesion on glans.",
+      "review_status": "reviewed"
+    }
+  }
+}

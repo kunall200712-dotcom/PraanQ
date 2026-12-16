@@ -1,0 +1,132 @@
+{
+  "name": "Human Liver & Hepatic Architecture",
+  "latin_name": "Hepar",
+  "size_cm": 23.5,
+  "location": "right hypochondrium and epigastrium of peritoneal abdominal cavity directly beneath right diaphragmatic dome",
+  "function": "metabolic synthesis of plasma proteins (albumin, coagulation factors), bile acid production and excretion, glycogen storage and glucose homeostasis, xenobiotic detoxification via cytochrome P450 enzymes, and portal blood filtration",
+  "common_diseases": [
+    "acute liver failure and hepatic encephalopathy (emergency)",
+    "liver cirrhosis and portal hypertension (esophageal varices / ascites)",
+    "hepatocellular carcinoma (HCC)",
+    "viral hepatitis (HBV, HCV)",
+    "metabolic dysfunction-associated steatohepatitis (MASH / NAFLD)",
+    "acute cholangitis and cholecystitis with choledocholithiasis",
+    "Budd-Chiari syndrome (hepatic vein thrombosis)",
+    "hepatic laceration / subcapsular hematoma from blunt trauma"
+  ],
+  "mesh_names": [
+    "liver_lobe_right",
+    "liver_lobe_left",
+    "gallbladder",
+    "hepatic_portal_vein",
+    "proper_hepatic_artery",
+    "inferior_vena_cava"
+  ],
+  "keywords": {
+    "en": [
+      "liver",
+      "jaundice",
+      "yellow eyes",
+      "hepatitis",
+      "cirrhosis",
+      "portal hypertension",
+      "gallbladder",
+      "bile",
+      "ascites",
+      "hepatic",
+      "right upper quadrant pain",
+      "pale stools",
+      "dark urine"
+    ],
+    "hi": [
+      "लिवर",
+      "यकृत",
+      "जिगर",
+      "पीलिया",
+      "हेपेटाइटिस",
+      "सिरोसिस",
+      "पित्ताशय",
+      "पेट के ऊपरी हिस्से में दर्द",
+      "पीली आंखें"
+    ],
+    "pa": [
+      "ਜਿਗਰ",
+      "ਲਿਵਰ",
+      "ਪੀਲੀਆ",
+      "ਹੈਪੇਟਾਈਟਸ",
+      "ਸਿਰੋਸਿਸ",
+      "ਪਿੱਤਾ",
+      "ਢਿੱਡ ਦਾ ਦਰਦ",
+      "ਪੀਲੀਆਂ ਅੱਖਾਂ"
+    ]
+  },
+  "body_region": "abdomen",
+  "camera": {
+    "position": [
+      -0.05,
+      1.15,
+      0.55
+    ],
+    "target": [
+      -0.05,
+      1.15,
+      0.0
+    ]
+  },
+  "structures": {
+    "liver_lobe_right": {
+      "fma_id": "FMA:7198",
+      "label": "Right Hepatic Lobe",
+      "label_hi": "दायां लिवर लोब",
+      "label_pa": "ਸੱਜਾ ਜਿਗਰ ਲੋਬ",
+      "description": "Dominant parenchymal lobe comprising functional Couinaud segments V, VI, VII, and VIII, housing renal and colic impressions.",
+      "clinical_significance": "Most frequent site of blunt abdominal trauma laceration, solitary metastasis, and amebic abscess.",
+      "review_status": "reviewed"
+    },
+    "liver_lobe_left": {
+      "fma_id": "FMA:7199",
+      "label": "Left Hepatic Lobe",
+      "label_hi": "बायां लिवर लोब",
+      "label_pa": "ਖੱਬਾ ਜਿਗਰ ਲੋਬ",
+      "description": "Anterolateral flattened lobe comprising Couinaud segments II and III, separated from right lobe by falciform ligament.",
+      "clinical_significance": "Left hepatectomy for focal neoplasms, living-donor adult-to-pediatric liver transplantation segment.",
+      "review_status": "reviewed"
+    },
+    "gallbladder": {
+      "fma_id": "FMA:7202",
+      "label": "Gallbladder & Cystic Duct",
+      "label_hi": "पित्ताशय व सिस्टिक डक्ट",
+      "label_pa": "ਪਿੱਤਾ ਅਤੇ ਸਿਸਟਿਕ ਡਕਟ",
+      "description": "Fibromuscular sac in gallbladder fossa on inferior visceral liver surface concentrating and storing hepatic bile.",
+      "clinical_significance": "Cholelithiasis (gallstones), acute calculous cholecystitis (positive Murphy's sign), biliary colic, and gallbladder carcinoma.",
+      "review_status": "reviewed"
+    },
+    "hepatic_portal_vein": {
+      "fma_id": "FMA:14327",
+      "label": "Hepatic Portal Vein Tree",
+      "label_hi": "पोर्टल शिरा",
+      "label_pa": "ਪੋਰਟਲ ਨਾੜੀ",
+      "description": "Massive afferent vessel formed by union of splenic and superior mesenteric veins delivering nutrient-rich blood from GI tract.",
+      "clinical_significance": "Portal hypertension causing splenomegaly, portosystemic shunts, caput medusae, and life-threatening bleeding esophageal varices.",
+      "review_status": "reviewed"
+    },
+    "proper_hepatic_artery": {
+      "fma_id": "FMA:14771",
+      "label": "Proper Hepatic Artery",
+      "label_hi": "हेपेटिक धमनी",
+      "label_pa": "ਹੈਪੇਟਿਕ ਧਮਣੀ",
+      "description": "Branch of common hepatic artery ascending in hepatoduodenal ligament to provide oxygenated perfusion to hepatocytes and biliary tree.",
+      "clinical_significance": "Hepatic artery thrombosis in post-transplant patients causing rapid biliary ischemia and necrosis; transarterial chemoembolization (TACE) target.",
+      "review_status": "reviewed"
+    },
+    "inferior_vena_cava": {
+      "fma_id": "FMA:4721",
+      "label": "Retrohepatic Inferior Vena Cava",
+      "label_hi": "इन्फीरियर वेना कावा",
+      "label_pa": "ਇਨਫੀਰੀਅਰ ਵੇਨਾ ਕਾਵਾ",
+      "description": "Large venous trunk embedded in deep dorsal groove of liver receiving right, middle, and left hepatic vein outflow.",
+      "clinical_significance": "Budd-Chiari syndrome (hepatic venous outflow obstruction), cavoatrial tumor thrombus extension in renal cell carcinoma.",
+      "review_status": "reviewed"
+    }
+  }
+}

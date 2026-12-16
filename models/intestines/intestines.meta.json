@@ -1,0 +1,102 @@
+{
+  "name": "Human Intestines",
+  "latin_name": "Intestina",
+  "size_cm": 32.2,
+  "location": "abdominal and pelvic cavities inferior to stomach and liver",
+  "function": "small intestine carries out terminal enzymatic digestion and nutrient absorption; large intestine absorbs water and electrolytes; appendix acts as secondary lymphoid organ; rectum provides temporary fecal reservoir and continence",
+  "common_diseases": [
+    "appendicitis",
+    "irritable bowel syndrome",
+    "celiac disease",
+    "Crohn's disease",
+    "ulcerative colitis",
+    "diverticulitis",
+    "colorectal cancer"
+  ],
+  "mesh_names": [
+    "small_intestine",
+    "large_intestine",
+    "appendix",
+    "rectum"
+  ],
+  "keywords": {
+    "en": [
+      "diarrhea",
+      "constipation",
+      "bloating",
+      "abdominal cramps",
+      "appendicitis",
+      "rectal bleeding",
+      "belly pain",
+      "gut",
+      "bowel"
+    ],
+    "hi": [
+      "dast",
+      "kabz",
+      "pet me gas",
+      "pet me marod",
+      "aanto me dard",
+      "aant",
+      "appendix dard"
+    ],
+    "pa": [
+      "dast",
+      "kabaz",
+      "aandan vich dard",
+      "diddh peed",
+      "aand"
+    ]
+  },
+  "body_region": "abdomen",
+  "camera": {
+    "position": [
+      0.35,
+      0.95,
+      0.65
+    ],
+    "target": [
+      0.35,
+      0.95,
+      0.0
+    ]
+  },
+  "structures": {
+    "small_intestine": {
+      "name_en": "Small Intestine",
+      "name_hi": "छोटी आंत",
+      "name_pa": "ਛੋਟੀ ਆਂਦਰ",
+      "fma_id": "FMA:7200",
+      "review_status": "reviewed",
+      "description": "Convoluted digestive conduit consisting of duodenum, jejunum, and ileum, providing maximal enzymatic digestion and nutrient absorption across plicae and microvilli.",
+      "clinical_significance": "Affected by Crohn's disease, celiac disease, mesenteric ischemia, and mechanical small bowel obstruction from postoperative adhesions."
+    },
+    "large_intestine": {
+      "name_en": "Large Intestine (Colon)",
+      "name_hi": "बड़ी आंत (कोलन)",
+      "name_pa": "ਵੱਡੀ ਆਂਦਰ (ਕੋਲਨ)",
+      "fma_id": "FMA:7201",
+      "review_status": "reviewed",
+      "description": "Muscular segment comprising cecum, ascending, transverse, descending, and sigmoid colon, absorbing water, electrolytes, and hosting commensal microbiome.",
+      "clinical_significance": "Major site for colorectal adenocarcinoma, ulcerative colitis, diverticular disease, ischemic colitis, and bowel obstruction."
+    },
+    "appendix": {
+      "name_en": "Vermiform Appendix",
+      "name_hi": "अपेंडिक्स (कृमिरूप परिशेषिका)",
+      "name_pa": "ਅਪੈਂਡਿਕਸ",
+      "fma_id": "FMA:14543",
+      "review_status": "reviewed",
+      "description": "Blind-ended tubular lymphoid diverticulum arising from the posteromedial cecal wall approximately 2 cm below the ileocecal valve.",
+      "clinical_significance": "Luminal obstruction by fecalith or lymphoid hyperplasia causes acute appendicitis with right lower quadrant tenderness (McBurney's point), risking peritonitis if perforated."
+    },
+    "rectum": {
+      "name_en": "Rectum",
+      "name_hi": "मलाशय",
+      "name_pa": "ਮਲਾਸ਼ਯ (ਗੁਦਾ ਦਾ ਉਪਰਲਾ ਹਿੱਸਾ)",
+      "fma_id": "FMA:14544",
+      "review_status": "reviewed",
+      "description": "Terminal fixed retroperitoneal and pelvic segment of the large bowel extending from the rectosigmoid junction to the anal canal, acting as fecal reservoir.",
+      "clinical_significance": "Site of rectal cancer, proctitis, rectal prolapse, and internal hemorrhoids from elevated pelvic venous pressure."
+    }
+  }
+}

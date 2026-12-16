@@ -1,0 +1,179 @@
+{
+  "name": "Rib Cage, Sternum & Intercostals",
+  "latin_name": "Cavea Thoracis",
+  "size_cm": 34.0,
+  "location": "thoracic region, enclosing the thoracic cavity between neck and abdomen",
+  "function": "cardiopulmonary mechanical protection, respiratory ventilatory bellows mechanics (pump-handle and bucket-handle motions), and muscular origin/insertion anchoring",
+  "common_diseases": [
+    "rib fracture and flail chest (emergency)",
+    "costochondritis and Tietze syndrome",
+    "sternal fracture",
+    "thoracic outlet syndrome (cervical/first rib compression)",
+    "pectus excavatum and pectus carinatum",
+    "intercostal neuralgia",
+    "intercostal lung herniation"
+  ],
+  "mesh_names": [
+    "costal_cartilages",
+    "intercostal_muscles_external",
+    "intercostal_neurovascular_bundle",
+    "ribs_false_8_10",
+    "ribs_floating_11_12",
+    "ribs_true_1_7",
+    "sternum_body",
+    "sternum_manubrium",
+    "sternum_xiphoid"
+  ],
+  "keywords": {
+    "en": [
+      "ribs",
+      "rib cage",
+      "sternum",
+      "breastbone",
+      "chest",
+      "chest pain",
+      "flail chest",
+      "costochondritis",
+      "cartilage",
+      "xiphoid",
+      "manubrium",
+      "intercostal",
+      "pleuritic pain",
+      "thorax"
+    ],
+    "hi": [
+      "पसलियां",
+      "छाती का पिंजरा",
+      "सीने की हड्डी",
+      "स्टर्नम",
+      "पसली में दर्द",
+      "सीने में चुभन",
+      "कॉस्टोकॉन्ड्राइटिस",
+      "हड्डी"
+    ],
+    "pa": [
+      "ਪਸਲੀਆਂ",
+      "ਛਾਤੀ ਦਾ ਪਿੰਜਰਾ",
+      "ਛਾਤੀ ਦੀ ਹੱਡੀ",
+      "ਸਟਰਨਮ",
+      "ਪਸਲੀ ਦਾ ਦਰਦ",
+      "ਛਾਤੀ ਵਿਚ ਚੋਭ",
+      "ਕਾਸਟੋਕੌਨਡ੍ਰਾਈਟਿਸ",
+      "ਹੱਡੀ"
+    ]
+  },
+  "body_region": "thorax",
+  "camera": {
+    "position": [
+      0.0,
+      0.08,
+      0.56
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "ribs_true_1_7": {
+      "fma_id": "FMA:7574",
+      "name_en": "True Ribs (Vertebrosternal Ribs 1-7)",
+      "name_hi": "True Ribs (वास्तविक पसलियां 1-7)",
+      "name_pa": "True Ribs (ਅਸਲ ਪਸਲੀਆਂ 1-7)",
+      "review_status": "reviewed",
+      "description": "Bilateral curved elastic bony arches (pairs 1 through 7) articulating posteriorly with thoracic vertebrae and anteriorly connecting directly to the sternum through individual hyaline costal cartilages, protecting the heart and great vessels.",
+      "arterial_supply": "Posterior intercostal arteries (from thoracic aorta) and anterior intercostal arteries (from internal thoracic artery)",
+      "nerve_supply": "Intercostal nerves (anterior rami of T1-T7 thoracic spinal nerves)",
+      "clinical_significance": "Multiple segmental fractures of consecutive true ribs result in flail chest with paradoxical breathing and respiratory insufficiency."
+    },
+    "ribs_false_8_10": {
+      "fma_id": "FMA:7575",
+      "name_en": "False Ribs (Vertebrochondral Ribs 8-10)",
+      "name_hi": "False Ribs (मिथ्या पसलियां 8-10)",
+      "name_pa": "False Ribs (ਝੂਠੀਆਂ ਪਸਲੀਆਂ 8-10)",
+      "review_status": "reviewed",
+      "description": "Bilateral ribs 8, 9, and 10 whose anterior cartilaginous ends fuse sequentially with the costal cartilage of the rib immediately above, together forming the smooth, sloping anterior costal margin (infrasternal angle).",
+      "arterial_supply": "Posterior intercostal arteries (8th-10th) and musculophrenic artery terminal branches",
+      "nerve_supply": "Intercostal nerves T8-T10",
+      "clinical_significance": "Slipping rib syndrome (hypermobility of false rib cartilages causing intercostal nerve impingement and sharp subcostal pain)."
+    },
+    "ribs_floating_11_12": {
+      "fma_id": "FMA:7576",
+      "name_en": "Floating Ribs (Vertebral Ribs 11-12)",
+      "name_hi": "Floating Ribs (तैरती पसलियां 11-12)",
+      "name_pa": "Floating Ribs (ਤੈਰਦੀਆਂ ਪਸਲੀਆਂ 11-12)",
+      "review_status": "reviewed",
+      "description": "Short, delicate posterior ribs 11 and 12 that articulate exclusively with vertebrae T11 and T12 and terminate freely within the lateral abdominal wall musculature without any anterior connection to the sternum or costal margin.",
+      "arterial_supply": "11th posterior intercostal and subcostal arteries",
+      "nerve_supply": "11th intercostal and subcostal (T12) nerves",
+      "clinical_significance": "Fractures can lacerate adjacent visceral organs (spleen on the left, liver on the right, or kidneys posteriorly)."
+    },
+    "costal_cartilages": {
+      "fma_id": "FMA:7578",
+      "name_en": "Costal Cartilages (Hyaline Bars 1-10)",
+      "name_hi": "Costal Cartilages (पसलियों की लचीली कार्टिलेज)",
+      "name_pa": "Costal Cartilages (ਪਸਲੀਆਂ ਦੀ ਲਚੀਲੀ ਕਾਰਟੀਲੇਜ)",
+      "review_status": "reviewed",
+      "description": "Bilateral bars of hyaline cartilage extending the anterior ends of ribs 1 through 10, imparting critical biomechanical elasticity to the thoracic cage to permit elastic recoil and volumetric expansion during respiration.",
+      "arterial_supply": "Anterior intercostal branches of internal thoracic and musculophrenic arteries",
+      "nerve_supply": "Adjacent intercostal nerves",
+      "clinical_significance": "Site of costochondritis and Tietze syndrome (benign painful inflammation of costochondral junctions mimicking cardiac angina)."
+    },
+    "sternum_manubrium": {
+      "fma_id": "FMA:7485",
+      "name_en": "Manubrium Sterni (Handle of Sternum)",
+      "name_hi": "Manubrium Sterni (स्टर्नम का ऊपरी हिस्सा)",
+      "name_pa": "Manubrium Sterni (ਸਟਰਨਮ ਦਾ ਉੱਪਰਲਾ ਹਿੱਸਾ)",
+      "review_status": "reviewed",
+      "description": "Thick quadrangular superior bone of the sternum presenting the superior suprasternal (jugular) notch, bilateral clavicular notches forming the sternoclavicular joints, and articulating with the sternal body at the prominent sternal angle of Louis (T4/T5 disc level).",
+      "arterial_supply": "Sternal branches of internal thoracic arteries",
+      "nerve_supply": "Intercostal nerves T1-T2",
+      "clinical_significance": "Sternal angle of Louis is the crucial clinical landmark for identifying the 2nd costal cartilage, tracheal bifurcation, and aortic arch level."
+    },
+    "sternum_body": {
+      "fma_id": "FMA:7486",
+      "name_en": "Body of Sternum (Gladiolus)",
+      "name_hi": "Body of Sternum (स्टर्नम का मध्य भाग)",
+      "name_pa": "Body of Sternum (ਸਟਰਨਮ ਦਾ ਵਿਚਕਾਰਲਾ ਹਿੱਸਾ)",
+      "review_status": "reviewed",
+      "description": "Long, flat anterior midline bone composed of four fused sternebrae, presenting lateral articular demifacets for costal cartilages 2 through 7, protecting the anterior mediastinum and pericardial sac.",
+      "arterial_supply": "Perforating sternal branches of internal thoracic (mammary) arteries",
+      "nerve_supply": "Intercostal nerves T2-T6",
+      "clinical_significance": "Sternal fracture from high-velocity deceleration steering-wheel trauma; high risk of underlying myocardial contusion."
+    },
+    "sternum_xiphoid": {
+      "fma_id": "FMA:7487",
+      "name_en": "Xiphoid Process (Ensiform Cartilage)",
+      "name_hi": "Xiphoid Process (स्टर्नम का निचला सिरा)",
+      "name_pa": "Xiphoid Process (ਸਟਰਨਮ ਦਾ ਹੇਠਲਾ ਸਿਰਾ)",
+      "review_status": "reviewed",
+      "description": "Smallest, most variable inferior element of the sternum, cartilaginous in youth and ossifying in late adulthood; serves as an attachment anchor for the rectus abdominis aponeurosis, linea alba, and diaphragm central tendon.",
+      "arterial_supply": "Branches of internal thoracic and superior epigastric arteries",
+      "nerve_supply": "7th intercostal nerve",
+      "clinical_significance": "Improper hand placement during cardiopulmonary resuscitation (CPR) can fracture the xiphoid process, causing hepatic laceration or diaphragmatic tear."
+    },
+    "intercostal_muscles_external": {
+      "fma_id": "FMA:9629",
+      "name_en": "External Intercostal Muscles",
+      "name_hi": "External Intercostal Muscles (पसलियों के बीच की मांसपेशियां)",
+      "name_pa": "External Intercostal Muscles (ਪਸਲੀਆਂ ਵਿਚਕਾਰਲੀਆਂ ਮਾਸਪੇਸ਼ੀਆਂ)",
+      "review_status": "reviewed",
+      "description": "Eleven pairs of oblique muscular sheets occupying the intercostal spaces from the tubercles of the ribs posteriorly to the costochondral junctions anteriorly; fiber direction passes inferomedially ('hands in pockets') to elevate ribs during inspiration.",
+      "arterial_supply": "Intercostal arteries",
+      "nerve_supply": "Intercostal nerves of corresponding intercostal spaces",
+      "clinical_significance": "Intercostal muscle strain or tear causing exquisite focal chest wall pain worsened by deep inspiration and torso twisting."
+    },
+    "intercostal_neurovascular_bundle": {
+      "fma_id": "FMA:7579",
+      "name_en": "Intercostal Neurovascular Bundle (VAN)",
+      "name_hi": "Intercostal Neurovascular Bundle (शिरा, धमनी और तंत्रिका)",
+      "name_pa": "Intercostal Neurovascular Bundle (ਨਾੜੀਆਂ ਤੇ ਖੂਨ ਦੀਆਂ ਧਮਣੀਆਂ)",
+      "review_status": "reviewed",
+      "description": "Anatomical neurovascular triad sheltered in the subcostal groove along the inferior border of each rib, arranged in superior-to-inferior order: Vein, Artery, Nerve (VAN), protected by the internal and innermost intercostal muscle layers.",
+      "arterial_supply": "Posterior intercostal arteries anastomosing with anterior intercostal arteries",
+      "nerve_supply": "Intercostal spinal nerves giving off lateral cutaneous and anterior cutaneous sensory branches",
+      "clinical_significance": "Thoracocentesis (chest tube insertion) must always be performed immediately above the superior border of the lower rib to avoid lacerating the subcostal neurovascular bundle."
+    }
+  }
+}

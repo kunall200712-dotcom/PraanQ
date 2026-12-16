@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Export Procedural Models to GLB</title>
+  <script src="/libs/three_bundle.js"></script>
+  <script src="/libs/BufferGeometryUtils.js"></script>
+  <script src="/libs/GLTFExporter.js"></script>
+</head>
+<body>
+<div id="status">Loading...</div>
+<script>
+const V3 = (a) => new THREE.Vector3(a[0], a[1], a[2]);
+const V2 = (a, b) => new THREE.Vector2(a, b);
+
+const M = (c, o, name) => {
+  const mat = new THREE.MeshStandardMaterial(Object.assign({color: c, roughness: 0.55, side: THREE.DoubleSide}, o || {}));
+  if (name) mat.name = name;
+  return mat;
+};
+const T = (c, op, o, name) => M(c, Object.assign({transparent: true, opacity: op, depthWrite: false}, o || {}), name);
+const sph = (m, p, s) => {
+  const geom = new THREE.SphereGeometry(1, 32, 24);
+  geom.scale(s[0], s[1], s[2]);
+  geom.translate(p[0], p[1], p[2]);
+  return new THREE.Mesh(geom, m);
+};
+
+const KIN = {
+  skin: 0xd9b79b,
+  bone: 0xe6dcc8,
+  cart: 0xe8e0d0,
+  muc: 0xc77d78,
+  nerve: 0xe7d98a,
+  musc: 0xa94b4b
+};
+
+function vtube(pts, rf, seg) {
+  seg = seg || 48;
+  const c = new THREE.CatmullRomCurve3(pts.map(V3));
+  const fr = c.computeFrenetFrames(seg, false);
+  const P = [], I = [], rad = 16;
+  for (let i = 0; i <= seg; i++) {
+    const p = c.getPoint(i / seg);
+    const r = rf(i / seg);
+    for (let j = 0; j < rad; j++) {
+      const a = (j / rad) * Math.PI * 2;
+      const n = fr.normals[i].clone().multiplyScalar(Math.cos(a)).addScaledVector(fr.binormals[i], Math.sin(a));
+      P.push(p.x + n.x * r, p.y + n.y * r, p.z + n.z * r);
+    }
+  }
+  for (let i = 0; i < seg; i++) {
+    for (let j = 0; j < rad; j++) {
+      const a = i * rad + j, b = i * rad + (j + 1) % rad;
+      I.push(a, b, a + rad, b, b + rad, a + rad);
+    }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.Float32BufferAttribute(P, 3));
+  g.setIndex(I);
+  g.computeVertexNormals();
+  return g;
+}
+
+const tube = (pts, rf, m, seg) => new THREE.Mesh(vtube(pts, rf, seg), m);
+
+function shell(r, th, t1) {
+  const a = [];
+  const t0 = -Math.PI / 2 + 0.05; // 0.6mm posterior opening for optic disc/nerve passage
+  for (let k = 0; k <= 24; k++) {
+    const t = t0 + (t1 - t0) * k / 24;
+    a.push(V2(r * Math.cos(t), r * Math.sin(t)));
+  }
+  const pts = a.concat(a.map(p => p.clone().multiplyScalar((r - th) / r)).reverse());
+  return new THREE.LatheGeometry(pts, 56);
+}
+
+function createIrisTexture() {
+  const c = document.createElement("canvas");
+  c.width = 256;
+  c.height = 64;
+  const ctx = c.getContext("2d");
+  for (let i = 0; i < 256; i++) {
+    ctx.fillStyle = "hsl(" + (24 + Math.random() * 14) + "," + (45 + Math.random() * 20) + "%," + (22 + Math.random() * 22) + "%)";
+    ctx.fillRect(i, 0, 1, 64);
+  }
+  const gr = ctx.createLinearGradient(0, 0, 0, 64);
+  gr.addColorStop(0, "rgba(0,0,0,0.4)");
+  gr.addColorStop(0.5, "rgba(0,0,0,0)");
+  gr.addColorStop(1, "rgba(0,0,0,0.5)");
+  ctx.fillStyle = gr;
+  ctx.fillRect(0, 0, 256, 64);
+  const tex = new THREE.CanvasTexture(c);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.ClampToEdgeWrapping;
+  return tex;
+}
+
+/* ---------------- BUILD EYE ---------------- */
+function buildEyeModel() {
+  const group = new THREE.Group();
+  group.name = "eyes_root";
+
+  function addMesh(name, geom, mat) {
+    geom.computeVertexNormals();
+    const mesh = new THREE.Mesh(geom, mat);
+    mesh.name = name;
+    group.add(mesh);
+    return mesh;
+  }
+
+  // 1. Sclera
+  addMesh("sclera", shell(12, 0.9, 1.049), M(0xefe9e1, { roughness: 0.6 }, "mat_sclera"));
+
+  // 2. Choroid
+  addMesh("choroid", shell(11, 0.3, 0.75), M(0x4d2a24, { roughness: 0.55 }, "mat_choroid"));
+
+  // 3. Retina
+  addMesh("retina", shell(10.65, 0.3, 0.55), M(0xc0574d, { roughness: 0.5 }, "mat_retina"));
+
+  // 4. Macula lutea
+  const maculaGeom = new THREE.CircleGeometry(2.2, 32);
+  const pMacula = V3([0, -1, 0]).normalize().multiplyScalar(10.33);
+  maculaGeom.lookAt(new THREE.Vector3(0, 1, 0));
+  maculaGeom.translate(pMacula.x, pMacula.y, pMacula.z);
+  addMesh("macula_lutea", maculaGeom, M(0xa34236, { polygonOffset: true, polygonOffsetFactor: -2 }, "mat_macula"));
+
+  // 5. Fovea centralis
+  const foveaGeom = new THREE.CircleGeometry(0.7, 24);
+  const pFovea = V3([0, -1, 0]).normalize().multiplyScalar(10.31);
+  foveaGeom.lookAt(new THREE.Vector3(0, 1, 0));
+  foveaGeom.translate(pFovea.x, pFovea.y, pFovea.z);
+  addMesh("fovea_centralis", foveaGeom, M(0xe0b24a, { polygonOffset: true, polygonOffsetFactor: -4 }, "mat_fovea"));
+
+  // 6. Optic disc
+  const discGeom = new THREE.CircleGeometry(1.5, 32);
+  const pDisc = V3([0.38, -0.925, 0]).normalize().multiplyScalar(10.33);
+  discGeom.lookAt(new THREE.Vector3(-pDisc.x, -pDisc.y, -pDisc.z));
+  discGeom.translate(pDisc.x, pDisc.y, pDisc.z);
+  addMesh("optic_disc", discGeom, M(0xf0c78a, { polygonOffset: true, polygonOffsetFactor: -2 }, "mat_optic_disc"));
+
+  // 7. Cornea
+  const corneaGeom = new THREE.SphereGeometry(8, 48, 24, 0, Math.PI * 2, 0, 0.846);
+  corneaGeom.translate(0, 5.09, 0);
+  addMesh("cornea", corneaGeom, T(0xcfe8f0, 0.28, { roughness: 0.05 }, "mat_cornea"));
+
+  // 8. Limbus
+  const limbusGeom = new THREE.TorusGeometry(5.98, 0.55, 16, 48);
+  limbusGeom.rotateX(Math.PI / 2);
+  limbusGeom.translate(0, 10.4, 0);
+  addMesh("limbus", limbusGeom, M(0xd9d2c8, { roughness: 0.4 }, "mat_limbus"));
+
+  // 9. Iris and pupil
+  const irisGeom = new THREE.LatheGeometry([V2(8, 7.5), V2(2.4, 8.1)], 64);
+  addMesh("iris_pupil", irisGeom, M(0xffffff, { map: createIrisTexture(), roughness: 0.4 }, "mat_iris_pupil"));
+
+  // 10. Crystalline Lens
+  const lensGeom = new THREE.SphereGeometry(1, 32, 24);
+  lensGeom.scale(4.6, 2.1, 4.6);
+  lensGeom.translate(0, 6.0, 0);
+  addMesh("crystalline_lens", lensGeom, T(0xf3e7b8, 0.65, { roughness: 0.15 }, "mat_lens"));
+
+  // 11. Ciliary body
+  const cbGeom = new THREE.TorusGeometry(8.1, 0.9, 16, 48);
+  cbGeom.rotateX(Math.PI / 2);
+  cbGeom.translate(0, 6.6, 0);
+  addMesh("ciliary_body", cbGeom, M(0x8a6a58, { roughness: 0.6 }, "mat_ciliary_body"));
+
+  // 12. Zonules
+  const zonGeom = new THREE.LatheGeometry([V2(7.4, 6.3), V2(4.5, 6.0)], 48);
+  addMesh("zonules", zonGeom, T(0xdddddd, 0.35, {}, "mat_zonules"));
+
+  // 13. Trabecular meshwork
+  const tmGeom = new THREE.TorusGeometry(6.8, 0.35, 12, 48);
+  tmGeom.rotateX(Math.PI / 2);
+  tmGeom.translate(0, 8.7, 0);
+  addMesh("trabecular_meshwork", tmGeom, M(0x7fa3a8, { roughness: 0.4 }, "mat_trabecular_meshwork"));
+
+  // 14. Vitreous body
+  const vitGeom = new THREE.SphereGeometry(10.3, 36, 24, 0, Math.PI * 2, 1.22, Math.PI - 1.22);
+  addMesh("vitreous_body", vitGeom, T(0xcfe8ff, 0.2, {}, "mat_vitreous_body"));
+
+  // 15. Optic nerve
+  const nervePts = [[3.9, -9.6, 0], [4.5, -15, 0.6], [6.0, -24, 1.2], [8.0, -34, 1.6]];
+  const nerveMesh = tube(nervePts, t => 1.7 + 0.2 * t, M(KIN.nerve, { roughness: 0.5 }, "mat_optic_nerve"), 48);
+  nerveMesh.name = "optic_nerve";
+  group.add(nerveMesh);
+
+  // 16-19. Rectus muscles
+  const matMusc = M(KIN.musc, { roughness: 0.65 }, "mat_rectus_muscles");
+  const muscles = [
+    ["lateral_rectus", 0],
+    ["inferior_rectus", Math.PI / 2],
+    ["medial_rectus", Math.PI],
+    ["superior_rectus", Math.PI * 1.5]
+  ];
+  muscles.forEach(([name, angle]) => {
+    const d = [Math.cos(angle), 0, Math.sin(angle)];
+    const f = (k, y) => [d[0] * k, y, d[2] * k];
+    const mPts = [f(11.6, 3.5), f(12.2, -6), f(9.0, -18), f(5.0, -30)];
+    const mMesh = tube(mPts, t => 0.6 + 0.9 * Math.sin(Math.PI * t), matMusc, 40);
+    mMesh.name = name;
+    group.add(mMesh);
+  });
+
+  // Rotate group so anterior (cornea) faces forward (+Z), optic nerve extends backward (-Z)
+  group.rotation.x = Math.PI / 2;
+  group.updateMatrixWorld(true);
+
+  // Bake rotation into geometries so meshes are world-aligned
+  group.children.forEach(child => {
+    if (child.isMesh) {
+      child.geometry.applyMatrix4(group.matrix);
+      child.position.set(0, 0, 0);
+      child.rotation.set(0, 0, 0);
+      child.scale.set(1, 1, 1);
+      child.updateMatrix();
+    }
+  });
+  group.rotation.set(0, 0, 0);
+  group.updateMatrixWorld(true);
+
+  // Center around bounding box
+  const box = new THREE.Box3().setFromObject(group);
+  const center = new THREE.Vector3();
+  box.getCenter(center);
+  
+  // Center all geometries and scale from mm to meters (0.001)
+  const scale = 0.001;
+  group.children.forEach(child => {
+    if (child.isMesh) {
+      child.geometry.translate(-center.x, -center.y, -center.z);
+      child.geometry.scale(scale, scale, scale);
+      child.geometry.computeBoundingBox();
+      child.geometry.computeVertexNormals();
+    }
+  });
+
+  return group;
+}
+
+/* ---------------- BUILD EAR ---------------- */
+function buildEarModel() {
+  const group = new THREE.Group();
+  group.name = "ears_root";
+
+  function addMesh(name, geom, mat) {
+    geom.computeVertexNormals();
+    const mesh = new THREE.Mesh(geom, mat);
+    mesh.name = name;
+    group.add(mesh);
+    return mesh;
+  }
+
+  const skin = () => M(KIN.skin, { roughness: 0.6 }, "mat_skin");
+  const bm = () => M(0xe9dfc8, { roughness: 0.45 }, "mat_ossicle_bone");
+  const bl = () => T(0xdcb7a4, 0.85, { roughness: 0.3 }, "mat_membranous_labyrinth");
+  const hx = a => a.map(p => [-33.4, p[1], p[0]]);
+
+  // 1. Auricle (pinna)
+  const P = [
+    [0, 28], [8, 25], [13, 16], [13, 6], [10, -4], [8, -13], [6, -20],
+    [0, -25], [-5, -21], [-6, -12], [-8, -2], [-10, 10], [-7, 22]
+  ].map(p => V2(p[0], p[1]));
+
+  const splinePts = new THREE.SplineCurve(P.concat([P[0]])).getPoints(80);
+  const shape = new THREE.Shape(splinePts);
+  const eg = new THREE.ExtrudeGeometry(shape, {
+    depth: 2,
+    bevelEnabled: true,
+    bevelThickness: 1,
+    bevelSize: 1,
+    bevelSegments: 3,
+    curveSegments: 1
+  });
+  eg.rotateY(-Math.PI / 2);
+  eg.translate(-30, 0, 0);
+  addMesh("auricle", eg, skin());
+
+  // 2. Helix
+  const helixMesh = tube(hx([[-5, -18], [-8, -4], [-9.5, 10], [-6.5, 21], [0, 26.5], [7.5, 23.7], [12, 15.5], [12, 6], [8, -3]]), () => 1.15, M(0xcfa88a, { roughness: 0.6 }, "mat_helix"));
+  helixMesh.name = "helix";
+  group.add(helixMesh);
+
+  // 3. Antihelix
+  const antihelixMesh = tube(hx([[6, 12], [3, 7], [1, 0], [-1, -7], [-3, -12]]), () => 0.9, M(0xcfa88a, { roughness: 0.6 }, "mat_antihelix"));
+  antihelixMesh.name = "antihelix";
+  group.add(antihelixMesh);
+
+  // 4. Concha
+  const conchaGeom = new THREE.SphereGeometry(1, 28, 20);
+  conchaGeom.scale(0.5, 5.0, 3.8);
+  conchaGeom.translate(-33.3, -3, 1.5);
+  addMesh("concha", conchaGeom, M(0xb98c74, { roughness: 0.6 }, "mat_concha"));
+
+  // 5. Tragus
+  const tragusGeom = new THREE.SphereGeometry(1, 24, 16);
+  tragusGeom.scale(0.9, 2.6, 2.0);
+  tragusGeom.translate(-33.2, -5, 6.5);
+  addMesh("tragus", tragusGeom, skin());
+
+  // 6. Antitragus
+  const antitragusGeom = new THREE.SphereGeometry(1, 24, 16);
+  antitragusGeom.scale(0.9, 1.8, 1.6);
+  antitragusGeom.translate(-33.2, -11, -2.5);
+  addMesh("antitragus", antitragusGeom, skin());
+
+  // 7. Lobule
+  const lobuleGeom = new THREE.SphereGeometry(1, 28, 20);
+  lobuleGeom.scale(1.3, 4.2, 3.2);
+  lobuleGeom.translate(-31, -21, 0);
+  addMesh("lobule", lobuleGeom, skin());
+
+  // 8. External auditory canal
+  const canalPts = [[-30, -3, 1], [-22, -3.5, 0.5], [-13, -2.5, 0.3], [-5, -1, 0]];
+  const canalMesh = tube(canalPts, () => 3.4, T(0xe3a99a, 0.4, {}, "mat_canal"), 40);
+  canalMesh.name = "external_auditory_canal";
+  group.add(canalMesh);
+
+  // 9. Tympanic membrane (eardrum)
+  const dg = new THREE.ConeGeometry(3.6, 1.2, 32, 1, true);
+  dg.rotateZ(-Math.PI / 2);
+  dg.translate(-4.4, -1, 0);
+  addMesh("tympanic_membrane", dg, M(0xcfc9bf, { transparent: true, opacity: 0.85, roughness: 0.3 }, "mat_tympanic_membrane"));
+
+  // 10. Tympanic cavity
+  const tcGeom = new THREE.SphereGeometry(1, 28, 20);
+  tcGeom.scale(5.5, 6.5, 4.5);
+  tcGeom.translate(1, 2, 0);
+  addMesh("tympanic_cavity", tcGeom, T(0xf0c0b8, 0.16, {}, "mat_tympanic_cavity"));
+
+  // Helper for cylindrical bones
+  const cylGeom = (pts, r) => vtube(pts, () => r, 24);
+
+  const unifyGeoms = (geoms) => {
+    geoms.forEach(g => {
+      if (g.attributes.uv) g.deleteAttribute('uv');
+    });
+    return THREE.BufferGeometryUtils.mergeBufferGeometries(geoms);
+  };
+
+  // 11. Malleus (hammer) - merged
+  const malGeom1 = cylGeom([[-3.8, -0.5, 0], [-2.5, 2.0, 0], [-1.0, 4.2, 0]], 0.45);
+  const malGeom2 = new THREE.SphereGeometry(1, 16, 12);
+  malGeom2.scale(1.15, 1.15, 1.15);
+  malGeom2.translate(-0.3, 5.0, 0);
+  const malleusGeom = unifyGeoms([malGeom1, malGeom2]);
+  addMesh("malleus", malleusGeom, bm());
+
+  // 12. Incus (anvil) - merged
+  const incGeom1 = new THREE.SphereGeometry(1, 16, 12);
+  incGeom1.scale(1.2, 1.2, 1.2);
+  incGeom1.translate(1.6, 5.0, 0);
+  const incGeom2 = cylGeom([[2.0, 4.5, 0], [3.0, 2.5, 0], [3.8, 0.8, 0]], 0.35);
+  const incGeom3 = new THREE.SphereGeometry(1, 12, 10);
+  incGeom3.scale(0.45, 0.45, 0.45);
+  incGeom3.translate(3.9, 0.6, 0);
+  const incusGeom = unifyGeoms([incGeom1, incGeom2, incGeom3]);
+  addMesh("incus", incusGeom, bm());
+
+  // 13. Stapes (stirrup) - merged
+  const stpGeom1 = new THREE.SphereGeometry(1, 12, 10);
+  stpGeom1.scale(0.5, 0.5, 0.5);
+  stpGeom1.translate(4.5, 0.2, 0);
+  const stpGeom2 = cylGeom([[4.5, 0.2, 0], [5.6, -0.2, 0.9], [6.4, -1.0, 0.7]], 0.22);
+  const stpGeom3 = cylGeom([[4.5, 0.2, 0], [5.6, -0.2, -0.9], [6.4, -1.0, -0.7]], 0.22);
+  const stpGeom4 = new THREE.SphereGeometry(1, 12, 10);
+  stpGeom4.scale(0.35, 1.1, 0.8);
+  stpGeom4.translate(6.6, -1.1, 0);
+  const stapesGeom = unifyGeoms([stpGeom1, stpGeom2, stpGeom3, stpGeom4]);
+  addMesh("stapes", stapesGeom, bm());
+
+  // 14. Eustachian tube
+  const etPts = [[1, -6, 1], [6, -14, 3], [12, -24, 6], [16, -32, 8]];
+  const etMesh = tube(etPts, t => 1.1 + 0.5 * t, T(0xd89a94, 0.5, {}, "mat_eustachian_tube"), 40);
+  etMesh.name = "eustachian_tube";
+  group.add(etMesh);
+
+  // 15. Vestibule
+  const vestGeom = new THREE.SphereGeometry(1, 24, 16);
+  vestGeom.scale(2.4, 2.6, 2.2);
+  vestGeom.translate(9.5, 0, 0);
+  addMesh("vestibule", vestGeom, bl());
+
+  // 16-18. Semicircular canals
+  const canals = [
+    ["lateral_semicircular_canal", [11.5, 4.2, 0], [Math.PI / 2, 0, 0]],
+    ["anterior_semicircular_canal", [11.0, 8.0, 1.5], [0, Math.PI / 4, 0]],
+    ["posterior_semicircular_canal", [12.0, 8.0, -1.5], [0, -Math.PI / 4, 0]]
+  ];
+  canals.forEach(([name, pos, rot]) => {
+    const tGeom = new THREE.TorusGeometry(4.4, 0.55, 14, 48, 5.2);
+    tGeom.rotateX(rot[0]);
+    tGeom.rotateY(rot[1]);
+    tGeom.rotateZ(rot[2]);
+    tGeom.translate(pos[0], pos[1], pos[2]);
+    addMesh(name, tGeom, bl());
+  });
+
+  // 19. Cochlea (spiral)
+  const sp = [];
+  for (let i = 0; i <= 60; i++) {
+    const t = i / 60, a = t * 2.75 * Math.PI * 2, r = 4.8 * Math.pow(0.22, t);
+    sp.push([16 + r * Math.cos(a), -8 + r * Math.sin(a), -2.5 + t * 5.5]);
+  }
+  const cochleaMesh = tube(sp, t => 1.15 * (1 - 0.6 * t) + 0.1, bl(), 90);
+  cochleaMesh.name = "cochlea";
+  group.add(cochleaMesh);
+
+  // 20. Vestibulocochlear nerve (CN VIII)
+  const vcnPts = [[13, -3, 0], [19, -1, 0], [26, 1, 0.5], [33, 2, 1.0]];
+  const vcnMesh = tube(vcnPts, t => 0.9 + 0.1 * t, M(KIN.nerve, { roughness: 0.5 }, "mat_vestibulocochlear_nerve"), 40);
+  vcnMesh.name = "vestibulocochlear_nerve";
+  group.add(vcnMesh);
+
+  // Center around bounding box
+  const box = new THREE.Box3().setFromObject(group);
+  const center = new THREE.Vector3();
+  box.getCenter(center);
+
+  // Center all geometries and scale from mm to meters (0.001)
+  const scale = 0.001;
+  group.children.forEach(child => {
+    if (child.isMesh) {
+      child.geometry.translate(-center.x, -center.y, -center.z);
+      child.geometry.scale(scale, scale, scale);
+      child.geometry.computeBoundingBox();
+      child.geometry.computeVertexNormals();
+    }
+  });
+
+  return group;
+}
+
+const ext = (sh, d, b) => {
+  const g = new THREE.ExtrudeGeometry(sh, {
+    depth: d,
+    bevelEnabled: true,
+    bevelThickness: b,
+    bevelSize: b,
+    bevelSegments: 2,
+    curveSegments: 8
+  });
+  g.translate(0, 0, -d / 2);
+  return g;
+};
+
+/* ---------------- BUILD NOSE ---------------- */
+function buildNoseModel() {
+  const group = new THREE.Group();
+  group.name = "nose_root";
+
+  function addMesh(name, geom, mat) {
+    geom.computeVertexNormals();
+    const mesh = new THREE.Mesh(geom, mat);
+    mesh.name = name;
+    group.add(mesh);
+    return mesh;
+  }
+
+  const B = t => V2(-2 - 25 * t, 34 - 33 * t);
+  const band = (a, b) => new THREE.Shape([B(a), B(b), V2(B(b).x + 7, B(b).y), V2(B(a).x + 7, B(a).y)]);
+
+  // 1. Skin envelope
+  const skinShape = new THREE.Shape([V2(-2, 34), V2(-27, 1), V2(-22, -5), V2(2, -5), V2(4, 10), V2(4, 34)]);
+  addMesh("skin_envelope", ext(skinShape, 18, 0.5), T(KIN.skin, 0.22, { roughness: 0.5 }, "mat_skin"));
+
+  // 2. Nasal bone
+  addMesh("nasal_bone", ext(band(0, 0.38), 8, 0.6), M(KIN.bone, { roughness: 0.4 }, "mat_bone"));
+
+  // 3. Upper lateral cartilage
+  addMesh("upper_lateral_cartilage", ext(band(0.38, 0.7), 12, 0.6), M(KIN.cart, { roughness: 0.3 }, "mat_cartilage"));
+
+  // 4. Lower lateral cartilage
+  addMesh("lower_lateral_cartilage", ext(band(0.7, 1), 14, 0.6), M(KIN.cart, { roughness: 0.3 }, "mat_cartilage"));
+
+  // 5. Nasal septum
+  const septumShape = new THREE.Shape([[-17, -2], [-12, 10], [-3, 26], [4, 30], [10, 28], [12, 16], [12, 2], [-8, -1]].map(p => V2(p[0], p[1])));
+  addMesh("nasal_septum", ext(septumShape, 0.8, 0.2), T(0xe8e0d0, 0.35, { roughness: 0.35 }, "mat_septum"));
+
+  // 6-8. Turbinates
+  [["inferior_turbinate", -2, 6, 9, 1.9], ["middle_turbinate", 0, 14.5, 7.5, 1.6], ["superior_turbinate", 3, 21, 5.5, 1.4]].forEach(([n, x, y, sx, sy]) => {
+    const geom = new THREE.SphereGeometry(1, 28, 20);
+    geom.scale(sx, sy, 3.2);
+    geom.rotateZ(0.12);
+    geom.translate(x, y, -5);
+    addMesh(n, geom, M(KIN.muc, { roughness: 0.35 }, "mat_turbinate_mucosa"));
+  });
+
+  // 9. Hard palate
+  const palGeom = new THREE.BoxGeometry(22, 1.6, 14);
+  palGeom.translate(1, -2.2, 0);
+  addMesh("hard_palate", palGeom, M(KIN.bone, { roughness: 0.4 }, "mat_bone"));
+
+  // 10. Nasopharynx airway
+  const npGeom = vtube([[9, 6, 0], [12, 0, 0], [14, -12, 0], [14, -28, 0]], () => 4.5, 36);
+  addMesh("nasopharynx", npGeom, T(0xd89a94, 0.45, { roughness: 0.3 }, "mat_airway"));
+
+  // 11. Eustachian tube opening
+  const eoGeom = new THREE.TorusGeometry(1.3, 0.35, 10, 24);
+  eoGeom.translate(11.5, -3, -4);
+  addMesh("eustachian_tube_opening", eoGeom, M(0x9c5a55, { roughness: 0.35 }, "mat_mucosa"));
+
+  // 12-15. 4 Sinus cavities
+  const sinuses = [
+    ["frontal_sinus", [-3, 39, 0], [6, 5, 9]],
+    ["ethmoid_sinus", [3, 28, -6], [5, 4, 5]],
+    ["sphenoid_sinus", [14, 20, 0], [5, 6, 6]],
+    ["maxillary_sinus", [5, 9, -14], [9, 8, 6]]
+  ];
+  sinuses.forEach(([name, pos, scale]) => {
+    const sGeom = new THREE.SphereGeometry(1, 28, 20);
+    sGeom.scale(scale[0], scale[1], scale[2]);
+    sGeom.translate(pos[0], pos[1], pos[2]);
+    addMesh(name, sGeom, T(0x9cc7e6, 0.45, { roughness: 0.25 }, "mat_sinus"));
+  });
+
+  // 16. Cribriform plate
+  const crGeom = new THREE.BoxGeometry(11, 0.8, 7);
+  crGeom.translate(2, 31, 0);
+  addMesh("cribriform_plate", crGeom, M(KIN.bone, { roughness: 0.4 }, "mat_bone"));
+
+  // 17. Olfactory bulb
+  const obGeom = new THREE.SphereGeometry(1, 24, 16);
+  obGeom.scale(3, 1.8, 2.2);
+  obGeom.translate(6, 33.5, 0);
+  addMesh("olfactory_bulb", obGeom, M(0xe3c26a, { roughness: 0.4 }, "mat_nerve"));
+
+  // 18. Olfactory tract
+  const otGeom = vtube([[8, 33.5, 0], [12, 35, 0], [17, 36, 0]], () => 0.7, 24);
+  addMesh("olfactory_tract", otGeom, M(0xe3c26a, { roughness: 0.4 }, "mat_nerve"));
+
+  // 19. Olfactory epithelium
+  const oeGeom = new THREE.SphereGeometry(1, 24, 16);
+  oeGeom.scale(3, 2, 0.3);
+  oeGeom.translate(3, 27.5, -5.8);
+  addMesh("olfactory_epithelium", oeGeom, M(0xe8b34f, { roughness: 0.4 }, "mat_smell_receptors"));
+
+  // Center around bounding box
+  const box = new THREE.Box3().setFromObject(group);
+  const center = new THREE.Vector3();
+  box.getCenter(center);
+  const size = new THREE.Vector3();
+  box.getSize(size);
+  const longest = Math.max(size.x, size.y, size.z);
+  
+  // Scale so longest dimension is exactly 0.115 m (11.5 cm)
+  const targetLongest = 0.115;
+  const scale = targetLongest / longest;
+
+  group.children.forEach(child => {
+    if (child.isMesh) {
+      child.geometry.translate(-center.x, -center.y, -center.z);
+      child.geometry.scale(scale, scale, scale);
+      child.geometry.computeBoundingBox();
+      child.geometry.computeVertexNormals();
+    }
+  });
+
+  return group;
+}
+
+window.exportOrgan = function(type) {
+  return new Promise((resolve, reject) => {
+    let rootGroup;
+    if (type === 'eyes') rootGroup = buildEyeModel();
+    else if (type === 'ears') rootGroup = buildEarModel();
+    else if (type === 'nose') rootGroup = buildNoseModel();
+    else return reject(new Error('Unknown organ type: ' + type));
+
+    const box = new THREE.Box3().setFromObject(rootGroup);
+    const size = new THREE.Vector3();
+    box.getSize(size);
+    const longest_cm = Math.max(size.x, size.y, size.z) * 100;
+    const meshNames = [];
+    let triCount = 0;
+
+    rootGroup.traverse(child => {
+      if (child.isMesh) {
+        meshNames.push(child.name);
+        if (child.geometry && child.geometry.index) {
+          triCount += child.geometry.index.count / 3;
+        } else if (child.geometry && child.geometry.attributes.position) {
+          triCount += child.geometry.attributes.position.count / 3;
+        }
+      }
+    });
+
+    const exporter = new THREE.GLTFExporter();
+    exporter.parse(rootGroup, function(glbBuffer) {
+      resolve({
+        organ: type,
+        meshNames: meshNames,
+        triangles: triCount,
+        dimensions_cm: [size.x * 100, size.y * 100, size.z * 100],
+        longest_cm: longest_cm,
+        glbBytes: Array.from(new Uint8Array(glbBuffer))
+      });
+    }, { binary: true });
+  });
+};
+
+document.getElementById("status").textContent = "Ready for export";
+window.ready = true;
+</script>
+</body>
+</html>

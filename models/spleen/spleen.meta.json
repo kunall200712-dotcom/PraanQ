@@ -1,0 +1,128 @@
+{
+  "name": "Spleen & Reticuloendothelial Unit",
+  "latin_name": "Lien / Splen",
+  "size_cm": 10.2,
+  "location": "left hypochondrium of peritoneal abdominal cavity directly beneath left hemidiaphragm, posterolateral to stomach fundus (ribs 9 to 11)",
+  "function": "erythrocyte and platelet mechanical quality control (culling senescent RBCs and pitting intraerythrocytic inclusions like Howell-Jolly bodies), blood reservoir filtration, humoral IgM synthesis via marginal zone B-lymphocytes against encapsulated bacterial pathogens (Streptococcus pneumoniae, Neisseria meningitidis, Haemophilus influenzae), and extramedullary hematopoiesis",
+  "common_diseases": [
+    "splenic rupture and massive intraperitoneal hemorrhage (emergency — Kehr's sign)",
+    "splenomegaly and hypersplenism (thrombocytopenia, leukopenia, hemolytic anemia)",
+    "splenic infarction (sickle cell disease, infective endocarditis embolism)",
+    "overwhelming post-splenectomy infection (OPSI sepsis)",
+    "splenic artery aneurysm (rupture risk during pregnancy)",
+    "splenic abscess and cysts",
+    "splenic vein thrombosis causing isolated gastric varices"
+  ],
+  "mesh_names": [
+    "splenic_capsule",
+    "splenic_red_pulp",
+    "splenic_hilum",
+    "splenic_artery",
+    "splenic_vein",
+    "splenic_lymph_nodes"
+  ],
+  "keywords": {
+    "en": [
+      "spleen",
+      "splenic",
+      "left upper quadrant pain",
+      "splenomegaly",
+      "enlarged spleen",
+      "ruptured spleen",
+      "platelets",
+      "red pulp",
+      "white pulp",
+      "blood filter",
+      "kehr sign",
+      "immune defense",
+      "anemia"
+    ],
+    "hi": [
+      "प्लीहा",
+      "तिल्ली",
+      "स्प्लीन",
+      "तिल्ली बढ़ना",
+      "पेट के बाएं हिस्से में दर्द",
+      "खून की कमी",
+      "प्लेटलेट्स"
+    ],
+    "pa": [
+      "ਤਿੱਲੀ",
+      "ਸਪਲੀਨ",
+      "ਤਿੱਲੀ ਵਧਣਾ",
+      "ਖੱਬੇ ਪਾਸੇ ਢਿੱਡ ਪੀੜ",
+      "ਖੂਨ ਦੀ ਕਮੀ",
+      "ਪਲੇਟਲੈਟਸ",
+      "ਇਮਿਊਨਿਟੀ"
+    ]
+  },
+  "body_region": "abdomen",
+  "camera": {
+    "position": [
+      0.14,
+      0.08,
+      0.22
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "splenic_capsule": {
+      "fma_id": "FMA:15848",
+      "label": "Splenic Fibro-elastic Capsule",
+      "label_hi": "प्लीहा कैप्सूल",
+      "label_pa": "ਸਪਲੀਨ ਕੈਪਸੂਲ",
+      "description": "Thin, delicate fibrous and smooth muscular tunic covering the splenic surface beneath visceral peritoneum.",
+      "clinical_significance": "Splenic rupture: blunt abdominal trauma tearing capsule causes rapid life-threatening hemoperitoneum; delayed rupture from expanding subcapsular hematoma.",
+      "review_status": "reviewed"
+    },
+    "splenic_red_pulp": {
+      "fma_id": "FMA:15852",
+      "label": "Splenic Red Pulp & Sinusoids",
+      "label_hi": "रेड पल्प",
+      "label_pa": "ਰੈੱਡ ਪਲਪ",
+      "description": "Reticulovascular meshwork formed by splenic cords of Billroth and open venous sinusoids lining macrophage filters.",
+      "clinical_significance": "Senescent RBC phagocytosis, sequestration in hypersplenism causing severe pancytopenia, acute splenic sequestration crisis in pediatric sickle cell anemia.",
+      "review_status": "reviewed"
+    },
+    "splenic_hilum": {
+      "fma_id": "FMA:15844",
+      "label": "Splenic Hilum & Ligamentous Roots",
+      "label_hi": "प्लीहा हाइलम",
+      "label_pa": "ਸਪਲੀਨ ਹਾਈਲਮ",
+      "description": "Longitudinal fissure on medial visceral surface transmitting splenic vessels and anchoring gastrosplenic and splenorenal ligaments.",
+      "clinical_significance": "Accessory spleens (splenunculi) located in 10-15% of patients at hilum; hilar vascular clamping during emergency splenectomy.",
+      "review_status": "reviewed"
+    },
+    "splenic_artery": {
+      "fma_id": "FMA:14774",
+      "label": "Splenic Artery (Tortuous Tree)",
+      "label_hi": "स्प्लेनिक धमनी",
+      "label_pa": "ਸਪਲੈਨਿਕ ਧਮਣੀ",
+      "description": "Large, remarkably tortuous branch of celiac trunk running along superior border of pancreas to enter splenic hilum.",
+      "clinical_significance": "Splenic artery aneurysm (third most common intra-abdominal aneurysm, high rupture mortality in third trimester of pregnancy).",
+      "review_status": "reviewed"
+    },
+    "splenic_vein": {
+      "fma_id": "FMA:14332",
+      "label": "Splenic Vein Trunk",
+      "label_hi": "स्प्लेनिक शिरा",
+      "label_pa": "ਸਪਲੈਨਿਕ ਨਾੜੀ",
+      "description": "Large horizontal venous conduit traversing retroperitoneum posterior to pancreatic body and tail to join SMV forming portal vein.",
+      "clinical_significance": "Splenic vein thrombosis (often secondary to pancreatitis or pancreatic cancer) leading to left-sided portal hypertension and isolated bleeding gastric fundic varices.",
+      "review_status": "reviewed"
+    },
+    "splenic_lymph_nodes": {
+      "fma_id": "FMA:12781",
+      "label": "Splenic Hilar Lymph Nodes",
+      "label_hi": "स्प्लेनिक लिम्फ नोड्स",
+      "label_pa": "ਸਪਲੈਨਿਕ ਲਿੰਫ ਨੋਡਸ",
+      "description": "Cluster of 4-8 secondary lymphatic filter stations located along splenic vessels at hilum.",
+      "clinical_significance": "Lymphadenopathy in Hodgkin and non-Hodgkin splenic lymphomas, systemic mononucleosis (EBV), and metastatic visceral carcinomas.",
+      "review_status": "reviewed"
+    }
+  }
+}

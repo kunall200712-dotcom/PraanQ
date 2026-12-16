@@ -1,0 +1,153 @@
+{
+  "name": "Human Thyroid & Parathyroid Glands",
+  "latin_name": "Glandula Thyreoidea et Glandulae Parathyroideae",
+  "size_cm": 7.5,
+  "location": "anterior cervical neck, wrapping around the cricoid cartilage and upper trachea directly beneath the thyroid cartilage",
+  "function": "endocrine regulation of basal metabolic rate, energy homeostasis, thermogenesis (via triiodothyronine T3 and thyroxine T4) and serum calcium balance (via parathyroid hormone PTH and calcitonin)",
+  "common_diseases": [
+    "hypothyroidism",
+    "hyperthyroidism",
+    "Hashimoto thyroiditis",
+    "Graves disease",
+    "goiter",
+    "thyroid nodules",
+    "hyperparathyroidism"
+  ],
+  "mesh_names": [
+    "cricoid_cartilage",
+    "parathyroid_glands",
+    "thyroid_cartilage",
+    "thyroid_isthmus",
+    "thyroid_lobe_left",
+    "thyroid_lobe_right",
+    "thyroid_vasculature",
+    "trachea"
+  ],
+  "keywords": {
+    "en": [
+      "thyroid",
+      "goiter",
+      "neck swelling",
+      "neck lump",
+      "fatigue",
+      "heat intolerance",
+      "cold intolerance",
+      "weight loss",
+      "weight gain",
+      "parathyroid",
+      "calcium",
+      "hoarseness",
+      "hypothyroidism",
+      "hyperthyroidism",
+      "tremors"
+    ],
+    "hi": [
+      "gala soojna",
+      "thyroid",
+      "gala phoolna",
+      "vajan badhna",
+      "thakaan",
+      "sardi lagna",
+      "garmi lagna",
+      "ghoongha rog",
+      "gale mein gaanth"
+    ],
+    "pa": [
+      "gal sujna",
+      "thyroid",
+      "vazan vadhna",
+      "kamzori",
+      "thand lagna",
+      "garmi lagna",
+      "gal da rog",
+      "gal vich rorhi"
+    ]
+  },
+  "body_region": "neck",
+  "camera": {
+    "position": [
+      0.0,
+      1.44,
+      0.42
+    ],
+    "target": [
+      0.0,
+      1.44,
+      0.0
+    ]
+  },
+  "structures": {
+    "cricoid_cartilage": {
+      "name_en": "Cricoid Cartilage",
+      "name_hi": "क्रिकॉइड उपास्थि (अंगूठी जैसी कंठ उपास्थि)",
+      "name_pa": "ਮੁੰਦਰੀ ਵਰਗੀ ਉਪਾਸਥੀ",
+      "fma_id": "FMA:55100",
+      "review_status": "reviewed",
+      "description": "Complete signet-ring cartilaginous band encircling the subglottic airway at C6 level below the thyroid cartilage.",
+      "clinical_significance": "Only complete circumferential ring in the human airway; compressed during rapid sequence induction (Sellick's maneuver) to prevent gastric regurgitation."
+    },
+    "parathyroid_glands": {
+      "name_en": "Parathyroid Glands (Superior and Inferior)",
+      "name_hi": "पैराथायराइड ग्रंथियां (कैल्शियम नियंत्रक)",
+      "name_pa": "ਪੈਰਾਥਾਇਰਾਇਡ ਗ੍ਰੰਥੀਆਂ",
+      "fma_id": "FMA:9606",
+      "review_status": "reviewed",
+      "description": "Four small lenticular endocrine glands located on the posterior capsule of the thyroid lobes, secreting parathyroid hormone (PTH) to regulate serum calcium and phosphate.",
+      "clinical_significance": "Accidental excision or devascularization during thyroidectomy produces symptomatic hypocalcemia (tetany, Trousseau's sign, Chvostek's sign); adenomas cause primary hyperparathyroidism."
+    },
+    "thyroid_cartilage": {
+      "name_en": "Thyroid Cartilage (Adam's Apple)",
+      "name_hi": "थायरॉइड उपास्थि (कंठमणि / टेटुआ)",
+      "name_pa": "ਥਾਇਰਾਇਡ ਉਪਾਸਥੀ (ਸੰਘ ਦਾ ਉਭਾਰ)",
+      "fma_id": "FMA:55099",
+      "review_status": "reviewed",
+      "description": "Largest hyaline laryngeal cartilage composed of two laminae joining at the anterior laryngeal prominence (Adam's apple).",
+      "clinical_significance": "Protects the vocal cords; landmarks the cricothyroid membrane inferiorly for emergency surgical cricothyroidotomy."
+    },
+    "thyroid_isthmus": {
+      "name_en": "Thyroid Isthmus",
+      "name_hi": "थायरॉइड इस्थमस (मध्य संयोजक पुल)",
+      "name_pa": "ਥਾਇਰਾਇਡ ਇਸਥਮਸ (ਜੋੜਨ ਵਾਲਾ ਹਿੱਸਾ)",
+      "fma_id": "FMA:9605",
+      "review_status": "reviewed",
+      "description": "Central parenchymal bridge connecting the lower halves of the right and left thyroid lobes anterior to the 2nd–4th tracheal rings.",
+      "clinical_significance": "Divided during open surgical tracheostomy; may give rise superiorly to a persistent pyramidal lobe from incomplete thyroglossal duct involution."
+    },
+    "thyroid_lobe_left": {
+      "name_en": "Left Thyroid Lobe",
+      "name_hi": "बायाँ थायरॉइड लोब (बायाँ भाग)",
+      "name_pa": "ਖੱਬਾ ਥਾਇਰਾਇਡ ਲੋਬ",
+      "fma_id": "FMA:9604",
+      "review_status": "reviewed",
+      "description": "Left lateral conical lobe of the thyroid gland embracing the left cricoid cartilage and upper trachea.",
+      "clinical_significance": "Site of multinodular goiter, Hashimoto's autoimmune thyroiditis, and papillary thyroid carcinoma, diagnosed via fine-needle aspiration (FNA)."
+    },
+    "thyroid_lobe_right": {
+      "name_en": "Right Thyroid Lobe",
+      "name_hi": "दायाँ थायरॉइड लोब (दायाँ भाग)",
+      "name_pa": "ਸੱਜਾ ਥਾਇਰਾਇਡ ਲੋਬ",
+      "fma_id": "FMA:9603",
+      "review_status": "reviewed",
+      "description": "Right lateral conical lobe of the thyroid gland, typically slightly larger and more vascular than the left lobe.",
+      "clinical_significance": "Vascular enlargement occurs in Graves' disease with audible thyroid bruit; recurrent laryngeal nerve courses immediately deep to the posterior capsule."
+    },
+    "thyroid_vasculature": {
+      "name_en": "Thyroid Vascular Network",
+      "name_hi": "थायरॉइड रक्त वाहिकाएं (धमनियां व शिराएं)",
+      "name_pa": "ਥਾਇਰਾਇਡ ਦੀਆਂ ਖੂਨ ਨਾੜੀਆਂ",
+      "fma_id": "FMA:14324",
+      "review_status": "reviewed",
+      "description": "Rich arterial network from superior thyroid arteries (external carotid) and inferior thyroid arteries (thyrocervical trunk) with superior, middle, and inferior thyroid veins.",
+      "clinical_significance": "One of the most richly vascularized organs per gram of tissue; inferior thyroid artery ligation must preserve the intimate recurrent laryngeal nerve."
+    },
+    "trachea": {
+      "name_en": "Cervical Trachea (Windpipe)",
+      "name_hi": "श्वासनली (विंडपाइप)",
+      "name_pa": "ਸਾਹ ਨਲੀ (ਵਿੰਡਪਾਈਪ)",
+      "fma_id": "FMA:7394",
+      "review_status": "reviewed",
+      "description": "Flexible cartilaginous tube composed of C-shaped hyaline cartilage rings and posterior trachealis muscle conveying air into thoracic bronchi.",
+      "clinical_significance": "Extrinsically compressed by invasive thyroid tumors or massive substernal goiters causing inspiratory stridor; site of tracheostomy."
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": "Thymus Gland (Mediastinal Immune Hub)",
+  "latin_name": "Thymus",
+  "size_cm": 6.8,
+  "location": "anterior superior mediastinum directly behind manubrium and upper body of sternum, overlying aortic arch and pericardium",
+  "function": "central primary lymphoid organ responsible for T-lymphocyte maturation, T-cell receptor (TCR) gene rearrangement, positive selection of MHC-restricted thymocytes in cortex, and AIRE-mediated negative selection against auto-reactive clones in medulla to enforce central self-tolerance",
+  "common_diseases": [
+    "thymoma and thymic carcinoma (anterior mediastinal mass, SVC syndrome)",
+    "myasthenia gravis (anti-acetylcholine receptor autoantibodies associated with thymic follicular hyperplasia in 65% and thymoma in 15%)",
+    "severe combined immunodeficiency (SCID with thymic dysgenesis)",
+    "DiGeorge syndrome (22q11.2 deletion causing thymic aplasia and profound T-cell deficiency)",
+    "thymic cysts (congenital branchial or thymopharyngeal duct remnants)",
+    "pure red cell aplasia and Good syndrome (immunodeficiency with thymoma)"
+  ],
+  "mesh_names": [
+    "thymus_lobe_left",
+    "thymus_lobe_right",
+    "thymic_capsule",
+    "thymic_cortex",
+    "thymic_medulla",
+    "thymic_blood_vessels"
+  ],
+  "keywords": {
+    "en": [
+      "thymus",
+      "thymic",
+      "chest pressure",
+      "myasthenia gravis",
+      "thymoma",
+      "t cells",
+      "immune system",
+      "mediastinum",
+      "t cell development",
+      "anterior mediastinal mass",
+      "central tolerance",
+      "autoimmunity"
+    ],
+    "hi": [
+      "थाइमस ग्रंथि",
+      "थाइमस",
+      "छाती में दबाव",
+      "मायस्थीनिया ग्रेविस",
+      "टी कोशिकाएं",
+      "प्रतिरक्षा प्रणाली",
+      "रोग प्रतिरोधक क्षमता"
+    ],
+    "pa": [
+      "ਥਾਈਮਸ ਗ੍ਰੰਥੀ",
+      "ਥਾਈਮਸ",
+      "ਛਾਤੀ ਵਿਚ ਦਬਾਅ",
+      "ਮਾਇਸਥੀਨੀਆ ਗ੍ਰੇਵਿਸ",
+      "ਟੀ ਸੈੱਲ",
+      "ਇਮਿਊਨ ਸਿਸਟਮ",
+      "ਰੋਗ ਪ੍ਰਤੀਰੋਧਕ ਸ਼ਕਤੀ"
+    ]
+  },
+  "body_region": "thorax",
+  "camera": {
+    "position": [
+      0.1,
+      0.06,
+      0.18
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "thymus_lobe_left": {
+      "fma_id": "FMA:71987",
+      "label": "Left Thymic Lobe",
+      "label_hi": "बायां थाइमस लोब",
+      "label_pa": "ਖੱਬਾ ਥਾਈਮਸ ਲੋਬ",
+      "description": "Larger pyramidal lateral lobe extending along left anterior pericardium and pulmonary trunk.",
+      "clinical_significance": "Thymoma predilection site; surgical mobilization during video-assisted thoracoscopic (VATS) thymectomy.",
+      "review_status": "reviewed"
+    },
+    "thymus_lobe_right": {
+      "fma_id": "FMA:71986",
+      "label": "Right Thymic Lobe",
+      "label_hi": "दायां थाइमस लोब",
+      "label_pa": "ਸੱਜਾ ਥਾਈਮਸ ਲੋਬ",
+      "description": "Pyramidal lateral lobe abutting anterior aspect of superior vena cava and ascending aorta.",
+      "clinical_significance": "Compression of superior vena cava in invasive thymic carcinomas resulting in SVC syndrome (facial plethora, venous distension).",
+      "review_status": "reviewed"
+    },
+    "thymic_capsule": {
+      "fma_id": "FMA:72197",
+      "label": "Thymic Connective Capsule",
+      "label_hi": "थाइमस कैप्सूल",
+      "label_pa": "ਥਾਈਮਸ ਕੈਪਸੂਲ",
+      "description": "Delicate fibrous envelope derived from pretracheal cervical fascia enclosing both lobes and sending internal connective septa.",
+      "clinical_significance": "Masaoka-Koga clinical staging of thymoma: Stage I defined by intact non-invasive capsule; Stage II indicates transcapsular invasion into mediastinal fat.",
+      "review_status": "reviewed"
+    },
+    "thymic_cortex": {
+      "fma_id": "FMA:72195",
+      "label": "Thymic Cortex (Positive Selection)",
+      "label_hi": "थाइमस कॉर्टेक्स",
+      "label_pa": "ਥਾਈਮਸ ਕਾਰਟੈਕਸ",
+      "description": "Densely packed peripheral parenchymal zone populated by immature CD4+CD8+ double-positive thymocytes and cortical epithelial cells (cTECs).",
+      "clinical_significance": "MHC-restriction positive selection checkpoint; defective signaling causes Severe Combined Immunodeficiency (SCID).",
+      "review_status": "reviewed"
+    },
+    "thymic_medulla": {
+      "fma_id": "FMA:72196",
+      "label": "Thymic Medulla & Hassall's Corpuscles",
+      "label_hi": "थाइमस मेडुला",
+      "label_pa": "ਥਾਈਮਸ ਮੈਡੁਲਾ",
+      "description": "Pale central zone containing mature single-positive T-cells, dendritic cells, mTECs expressing AIRE, and characteristic eosinophilic Hassall's corpuscles.",
+      "clinical_significance": "Negative selection eliminates autoreactive T-cell clones; failure of AIRE gene causes APECED autoimmune polyendocrinopathy syndrome.",
+      "review_status": "reviewed"
+    },
+    "thymic_blood_vessels": {
+      "fma_id": "FMA:13303",
+      "label": "Internal Thoracic Thymic Vessels",
+      "label_hi": "थाइमिक रक्त वाहिकाएं",
+      "label_pa": "ਥਾਈਮਿਕ ਖੂਨ ਦੀਆਂ ਨਾੜੀਆਂ",
+      "description": "Anterior mediastinal vascular branches from internal thoracic (internal mammary) arteries and draining into left brachiocephalic vein.",
+      "clinical_significance": "Ligation of prominent thymic veins draining into the innominate vein is the critical step in safe transsternal thymectomy.",
+      "review_status": "reviewed"
+    }
+  }
+}

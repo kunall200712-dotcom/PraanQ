@@ -1,0 +1,209 @@
+{
+  "name": "Major Salivary Glands & Ducts",
+  "latin_name": "Glandulae Salivariae Majores",
+  "size_cm": 13.0,
+  "location": "craniocervical region, preauricular, submandibular, and sublingual oral compartments",
+  "function": "production, modification, and secretion of saliva containing alpha-amylase, mucins, lysozyme, lingual lipase, and secretory IgA for oral lubrication, starch digestion, taste sensation, and antibacterial mucosal defense",
+  "common_diseases": [
+    "acute suppurative parotitis",
+    "sialolithiasis (salivary duct calculosis)",
+    "pleomorphic adenoma",
+    "Sjögren syndrome",
+    "ranula & oral mucocele",
+    "mumps epidemic parotitis"
+  ],
+  "mesh_names": [
+    "parotid_glands",
+    "stensen_parotid_duct",
+    "submandibular_glands",
+    "wharton_submandibular_duct",
+    "sublingual_glands",
+    "facial_nerve_parotid_plexus",
+    "salivary_vasculature"
+  ],
+  "structures": {
+    "parotid_glands": {
+      "fma_id": "FMA:59790",
+      "name_en": "Parotid Glands & Accessory Lobes",
+      "name_hi": "पैरोटिड लार ग्रंथियाँ",
+      "name_pa": "ਪੈਰੋਟਿਡ ਲਾਰ ਗ੍ਰੰਥੀਆਂ",
+      "layer": "Salivary Glands",
+      "label": "Bilateral Parotid Glands & Accessory Lobes",
+      "label_hi": "पैरोटिड ग्रंथि (द्विपक्षीय)",
+      "label_pa": "ਪੈਰੋਟਿਡ ਗ੍ਰੰਥੀਆਂ",
+      "function": "Largest salivary glands occupying the retromandibular fossa anterior to the ear, composed of serous acini producing watery amylase-rich saliva.",
+      "description": "Largest salivary glands occupying the retromandibular fossa anterior to the mastoid process, composed entirely of serous acini producing watery alpha-amylase-rich secretion.",
+      "common_conditions": [
+        "Mumps (Viral Parotitis)",
+        "Pleomorphic Adenoma",
+        "Acute Suppurative Parotitis",
+        "Sjögren Syndrome"
+      ],
+      "clinical_significance": "Mumps virus causes acute painful bilateral parotitis; pleomorphic adenoma is the most common benign salivary neoplasm requiring superficial parotidectomy with facial nerve preservation.",
+      "review_status": "reviewed"
+    },
+    "stensen_parotid_duct": {
+      "fma_id": "FMA:59795",
+      "name_en": "Stensen's Parotid Ducts",
+      "name_hi": "स्टेनसन की लार वाहिनी",
+      "name_pa": "ਸਟੈਨਸਨ ਪੈਰੋਟਿਡ ਨਾਲੀਆਂ",
+      "layer": "Excretory Ducts",
+      "label": "Stensen's Parotid Ducts",
+      "label_hi": "स्टेनसन की लार वाहिनी",
+      "label_pa": "ਸਟੈਨਸਨ ਪੈਰੋਟਿਡ ਨਾਲੀਆਂ",
+      "function": "Excretory ducts crossing the masseter muscle horizontally and piercing the buccinator to drain saliva opposite the upper second molar.",
+      "description": "Excretory conduits emerging from anterior parotid margin, coursing horizontally across masseter muscle and piercing buccinator to open opposite maxillary second molar.",
+      "common_conditions": [
+        "Parotid Sialolithiasis (Duct Stone)",
+        "Ductal Stricture",
+        "Postprandial Cheek Swelling"
+      ],
+      "clinical_significance": "Sialolithiasis can obstruct Stensen's duct causing postprandial preauricular swelling and acute painful glandular distension.",
+      "review_status": "reviewed"
+    },
+    "submandibular_glands": {
+      "fma_id": "FMA:59792",
+      "name_en": "Submandibular Glands",
+      "name_hi": "सबमांडिबुलर लार ग्रंथियाँ",
+      "name_pa": "ਸਬਮੈਂਡੀਬੂਲਰ ਗ੍ਰੰਥੀਆਂ",
+      "layer": "Salivary Glands",
+      "label": "Bilateral Submandibular Glands",
+      "label_hi": "सबमांडिबुलर लार ग्रंथि",
+      "label_pa": "ਸਬਮੈਂਡੀਬੂਲਰ ਗ੍ਰੰਥੀਆਂ",
+      "function": "Walnut-sized mixed seromucous glands beneath the jawbone producing roughly two-thirds of resting saliva.",
+      "description": "Mixed seromucous glands situated in the submandibular triangle wrapped around the posterior free margin of mylohyoid muscle, producing 65-70% of resting salivary output.",
+      "common_conditions": [
+        "Submandibular Sialolithiasis",
+        "Submandibular Sialadenitis",
+        "Adenoid Cystic Carcinoma"
+      ],
+      "clinical_significance": "Site of 80-90% of all salivary stones (sialoliths) due to thick alkaline secretion rich in calcium and viscous mucins traveling against gravity.",
+      "review_status": "reviewed"
+    },
+    "wharton_submandibular_duct": {
+      "fma_id": "FMA:59797",
+      "name_en": "Wharton's Submandibular Ducts",
+      "name_hi": "व्हार्टन की लार वाहिनी",
+      "name_pa": "ਵ੍ਹਾਰਟਨ ਸਬਮੈਂਡੀਬੂਲਰ ਨਾਲੀਆਂ",
+      "layer": "Excretory Ducts",
+      "label": "Wharton's Submandibular Ducts",
+      "label_hi": "व्हार्टन की वाहिनी",
+      "label_pa": "ਵ੍ਹਾਰਟਨ ਸਬਮੈਂਡੀਬੂਲਰ ਨਾਲੀਆਂ",
+      "function": "Ascending excretory conduits running along the floor of the mouth to open beside the tongue frenulum.",
+      "description": "Long excretory conduits ascending through sublingual space medial to hypoglossal and lingual nerves, terminating at sublingual caruncles at base of frenulum.",
+      "common_conditions": [
+        "Obstructive Sialolithiasis",
+        "Floor-of-Mouth Swelling",
+        "Ductal Stenosis"
+      ],
+      "clinical_significance": "Sialolith extraction via intraoral duct incision (sialodochoplasty) or transoral sialendoscopy relieves obstructive submandibular sialadenitis.",
+      "review_status": "reviewed"
+    },
+    "sublingual_glands": {
+      "fma_id": "FMA:59791",
+      "name_en": "Sublingual Glands",
+      "name_hi": "सबलिंगुअल लार ग्रंथियाँ",
+      "name_pa": "ਸਬਲਿੰਗੂਅਲ ਗ੍ਰੰਥੀਆਂ",
+      "layer": "Salivary Glands",
+      "label": "Bilateral Sublingual Glands",
+      "label_hi": "सबम्यूकोसल सबलिंगुअल ग्रंथि",
+      "label_pa": "ਸਬਲਿੰਗੂਅਲ ਗ੍ਰੰਥੀਆਂ",
+      "function": "Almond-shaped mucous glands resting beneath the floor of the mouth that keep oral mucosa lubricated.",
+      "description": "Smallest major salivary glands situated in the floor of the mouth beneath sublingual mucosal folds, comprised predominantly of mucous acini discharging via ducts of Rivinus.",
+      "common_conditions": [
+        "Oral Ranula / Mucocele",
+        "Plunging Ranula",
+        "Sublingual Gland Tumor"
+      ],
+      "clinical_significance": "Extravasation of mucous from damaged sublingual ducts forms an expansive bluish floor-of-mouth cyst known as a ranula; plunging ranulas extend through mylohyoid.",
+      "review_status": "reviewed"
+    },
+    "facial_nerve_parotid_plexus": {
+      "fma_id": "FMA:5286",
+      "name_en": "Facial Nerve (CN VII) Parotid Plexus",
+      "name_hi": "फेशियल नर्व (CN VII) प्लेक्सस",
+      "name_pa": "ਫੇਸ਼ੀਅਲ ਨਰਵ (CN VII) ਪਲੈਕਸਸ",
+      "layer": "Nerves",
+      "label": "Facial Nerve (CN VII) Parotid Plexus",
+      "label_hi": "फेशियल नर्व और कॉर्डा टिम्पैनी",
+      "label_pa": "ਫੇਸ਼ੀਅਲ ਨਰਵ ਅਤੇ ਕੋਰਡਾ ਟਿੰਪੈਨੀ",
+      "function": "Intraparotid branching plexus (pes anserinus) dividing into temporal, zygomatic, buccal, marginal mandibular, and cervical motor branches for facial expression.",
+      "description": "Cranial nerve VII traversing the parotid gland between superficial and deep lobes, branching into the pes anserinus to innervate facial expression muscles.",
+      "common_conditions": [
+        "Bell's Palsy",
+        "Parotid Tumor Nerve Compression",
+        "Frey Syndrome (Gustatory Sweating)"
+      ],
+      "clinical_significance": "Facial nerve injury during parotidectomy causes ipsilateral facial paralysis; Frey syndrome (gustatory sweating) occurs when parasympathetic secretomotor fibers misregenerate to sweat glands.",
+      "review_status": "reviewed"
+    },
+    "salivary_vasculature": {
+      "fma_id": "FMA:22105",
+      "name_en": "Facial & Retromandibular Vasculature",
+      "name_hi": "फेशियल एवं रेट्रोमांडिबुलर रक्त वाहिकाएँ",
+      "name_pa": "ਫੇਸ਼ੀਅਲ ਅਤੇ ਰੈਟਰੋਮੈਂਡੀਬੂਲਰ ਖੂਨ ਦੀਆਂ ਨਾੜੀਆਂ",
+      "layer": "Vasculature",
+      "label": "Facial Arterial & Venous Vascular Supply",
+      "label_hi": "फेशियल संवहनी तंत्र",
+      "label_pa": "ਫੇਸ਼ੀਅਲ ਖੂਨ ਦੀਆਂ ਨਾੜੀਆਂ",
+      "function": "External carotid and tortuous facial arteries supplying blood to the glands, paired with facial and retromandibular veins draining back to the jugular system.",
+      "description": "Tortuous facial artery and external carotid arterial branches supplying parotid and submandibular parenchyma, drained by facial and retromandibular veins.",
+      "common_conditions": [
+        "Periglandular Hematoma",
+        "Vascular Malformation",
+        "Carotid-Parotid Surgical Bleeding"
+      ],
+      "clinical_significance": "Vascular control of facial artery and retromandibular vein is paramount during parotid or submandibular gland excision.",
+      "review_status": "reviewed"
+    }
+  },
+  "keywords": {
+    "en": [
+      "salivary gland",
+      "saliva",
+      "parotid",
+      "submandibular",
+      "sublingual",
+      "stensen duct",
+      "wharton duct",
+      "drooling",
+      "dry mouth",
+      "mumps",
+      "salivary stone",
+      "sialolithiasis",
+      "facial nerve"
+    ],
+    "hi": [
+      "लार ग्रंथि",
+      "पैरोटिड",
+      "लार",
+      "सूखा मुंह",
+      "मुंह का सूखना",
+      "गलसुआ",
+      "लार की पथरी"
+    ],
+    "pa": [
+      "ਲਾਰ ਗ੍ਰੰਥੀ",
+      "ਪੈਰੋਟਿਡ",
+      "ਥੁੱਕ",
+      "ਮੂੰਹ ਦਾ ਸੁੱਕਣਾ",
+      "ਲਾਰ ਪੱਥਰੀ",
+      "ਗਲਸੂਏ"
+    ]
+  },
+  "body_region": "head_neck",
+  "camera": {
+    "position": [
+      0.0,
+      -0.22,
+      0.08
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clinical_triage": "Yellow",
+  "review_status": "reviewed"
+}

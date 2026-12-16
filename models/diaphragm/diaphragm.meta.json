@@ -1,0 +1,127 @@
+{
+  "name": "Thoracoabdominal Diaphragm",
+  "latin_name": "Diaphragma",
+  "size_cm": 25.3,
+  "location": "junction of thoracic and abdominal cavities, anchored to xiphoid process anteriorly, lower 6 costal cartilages anterolaterally, and lumbar vertebrae L1-L3 posteriorly",
+  "function": "primary muscle of respiration responsible for 75% of inspiratory tidal volume: contraction flattens the dome, expanding thoracic vertical dimension and creating negative intrapleural pressure that inflates lungs; simultaneously increases intra-abdominal pressure to assist in micturition, defecation, and parturition; and prevents gastroesophageal acid reflux via lower esophageal sphincter crural sling",
+  "common_diseases": [
+    "traumatic diaphragmatic rupture (blunt or penetrating injury causing massive herniation of stomach/colon into hemithorax with respiratory collapse)",
+    "hiatal hernia (sliding or paraesophageal herniation of stomach through esophageal hiatus, severe GERD)",
+    "phrenic nerve paralysis / eventration of diaphragm (hemidiaphragmatic elevation, orthopnea)",
+    "congenital diaphragmatic hernia (Bochdalek postero-lateral defect or Morgagni retrosternal defect with pulmonary hypoplasia)",
+    "hiccups (singultus — involuntary spasmodic diaphragmatic contractions followed by sudden glottic closure)",
+    "diaphragmatic flutter (respiratory myoclonus)"
+  ],
+  "mesh_names": [
+    "central_tendon",
+    "diaphragm_costal_part",
+    "diaphragm_crura_lumbar",
+    "diaphragm_sternal_part",
+    "diaphragmatic_apertures",
+    "phrenic_vasculature_innervation"
+  ],
+  "keywords": {
+    "en": [
+      "diaphragm",
+      "breathing muscle",
+      "central tendon",
+      "phrenic nerve",
+      "hiatus hernia",
+      "hiccups",
+      "respiration",
+      "inspiration",
+      "crura",
+      "caval opening",
+      "esophageal hiatus",
+      "aortic hiatus",
+      "chest wall pain"
+    ],
+    "hi": [
+      "डायाफ्राम",
+      "श्वसन पेशी",
+      "सांस लेने की मुख्य मांसपेशी",
+      "हर्निया",
+      "सांस फूलना",
+      "हिचकी",
+      "सीने व पेट का दर्द"
+    ],
+    "pa": [
+      "ਡਾਇਆਫ੍ਰਾਮ",
+      "ਸਾਹ ਲੈਣ ਵਾਲੀ ਮਾਸਪੇਸ਼ੀ",
+      "ਹਰਨੀਆ",
+      "ਹਿਚਕੀ",
+      "ਸਾਹ ਚੜ੍ਹਨਾ",
+      "ਛਾਤੀ ਤੇ ਢਿੱਡ ਵਿਚ ਪੀੜ",
+      "ਪ੍ਰਮੁੱਖ ਮਾਸਪੇਸ਼ੀ"
+    ]
+  },
+  "body_region": "thorax",
+  "camera": {
+    "position": [
+      0.0,
+      1.2,
+      0.45
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "central_tendon": {
+      "fma_id": "FMA:13299",
+      "label": "Central Aponeurotic Tendon",
+      "label_hi": "सेंट्रल एपोन्यूरोटिक टेंडन",
+      "label_pa": "ਕੇਂਦਰੀ ਟੈਂਡਨ",
+      "description": "Trefoil-shaped glistening collagenous aponeurosis composed of anterior, right, and left leaflets onto which all peripheral muscular fibers converge; fused superiorly with fibrous pericardium.",
+      "clinical_significance": "Provides rigid non-contractile central foundation pierced by the inferior vena cava; resistant to diaphragmatic descent during deep inspiration.",
+      "review_status": "reviewed"
+    },
+    "diaphragm_costal_part": {
+      "fma_id": "FMA:13297",
+      "label": "Costal Muscular Dome",
+      "label_hi": "कॉस्टल मस्कुलर डोम",
+      "label_pa": "ਪਸਲੀਆਂ ਵਾਲਾ ਮਾਸਪੇਸ਼ੀ ਹਿੱਸਾ",
+      "description": "Broad bilateral muscular sheets arising from the internal surfaces of the lower six ribs and costal cartilages (7-12) interdigitating with transversus abdominis.",
+      "clinical_significance": "Site of blunt traumatic rupture (85% on left side due to protective buffering of liver on right); paralysis leads to paradoxical breathing.",
+      "review_status": "reviewed"
+    },
+    "diaphragm_sternal_part": {
+      "fma_id": "FMA:13296",
+      "label": "Sternal Retroxiphoid Slips",
+      "label_hi": "स्टर्नल मस्कुलर स्लिप्स",
+      "label_pa": "ਸਟਰਨਲ ਮਾਸਪੇਸ਼ੀ ਸਲਿਪਸ",
+      "description": "Small paired muscular fasciculi arising from the posterior surface of the xiphoid process, separated from costal parts by the sternocostal triangle (foramen of Morgagni).",
+      "clinical_significance": "Foramen of Morgagni congenital hernia: herniation of liver or omentum through retrosternal defect into anterior mediastinum.",
+      "review_status": "reviewed"
+    },
+    "diaphragm_crura_lumbar": {
+      "fma_id": "FMA:13298",
+      "label": "Lumbar Crura & Arcuate Ligaments",
+      "label_hi": "काठ का क्रूरा व आर्कुएट लिगामेंट्स",
+      "label_pa": "ਕਮਰ ਦੇ ਕਰੂਰਾ",
+      "description": "Musculotendinous pillars arising from anterior surfaces of lumbar vertebral bodies (right crus L1-L3, left crus L1-L2), arched by median, medial, and lateral arcuate ligaments.",
+      "clinical_significance": "Right crus forms a muscular sling encircling the esophagus, acting as the external extrinsic lower esophageal sphincter; laxity causes sliding hiatal hernia and GERD.",
+      "review_status": "reviewed"
+    },
+    "diaphragmatic_apertures": {
+      "fma_id": "FMA:58339",
+      "label": "Diaphragmatic Hiatuses (T8, T10, T12)",
+      "label_hi": "डायाफ्रामैटिक छिद्र (T8, T10, T12)",
+      "label_pa": "ਡਾਇਆਫ੍ਰਾਮ ਦੇ ਛੇਕ",
+      "description": "Three major anatomical openings: Caval foramen at T8 (IVC, right phrenic nerve), Esophageal hiatus at T10 (esophagus, vagus nerves), and Aortic hiatus at T12 (aorta, thoracic duct, azygos vein).",
+      "clinical_significance": "Median Arcuate Ligament Syndrome (MALS / Dunbar syndrome): compression of the celiac artery by low-lying median arcuate ligament causing postprandial epigastric pain.",
+      "review_status": "reviewed"
+    },
+    "phrenic_vasculature_innervation": {
+      "fma_id": "FMA:14767",
+      "label": "Phrenic Neurovascular Conduits",
+      "label_hi": "फ्रेनिक रक्त वाहिकाएं व तंत्रिकाएं",
+      "label_pa": "ਫ੍ਰੈਨਿਕ ਖੂਨ ਦੀਆਂ ਨਾੜੀਆਂ",
+      "description": "Arterial supply from paired inferior phrenic arteries (first abdominal aortic branches) and musculophrenic arteries; motor innervation solely from phrenic nerves (C3, C4, C5).",
+      "clinical_significance": "Irritation of diaphragmatic peritoneum (blood, pus, peritonitis) refers pain to the C3-C5 dermatome at the tip of the ipsilateral shoulder (Kehr's sign).",
+      "review_status": "reviewed"
+    }
+  }
+}

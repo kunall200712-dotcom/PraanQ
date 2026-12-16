@@ -1,0 +1,68 @@
+{
+  "name": "Human Paranasal Sinuses",
+  "latin_name": "Sinus paranasales",
+  "size_cm": 12,
+  "location": "skull bones surrounding the nasal cavity \u2014 maxillary (cheek bones), frontal (forehead), ethmoid (between eyes), sphenoid (behind nose)",
+  "function": "Humidify and warm inhaled air; reduce skull weight; resonate voice; produce mucus that drains into nasal cavity; buffer skull from trauma.",
+  "common_diseases": [
+    "sinusitis (bacterial, viral, fungal)",
+    "allergic rhinosinusitis",
+    "chronic rhinosinusitis",
+    "nasal polyps",
+    "deviated septum",
+    "sinus headache",
+    "frontal sinusitis (toothache-like pain above eye)",
+    "maxillary sinusitis (cheekbone pressure)",
+    "sphenoid sinusitis (deep retro-orbital pain)"
+  ],
+  "mesh_names": [
+    "maxillary_sinus_left",
+    "maxillary_sinus_right",
+    "frontal_sinus_left",
+    "frontal_sinus_right",
+    "ethmoid_air_cells",
+    "sphenoid_sinus",
+    "nasal_cavity"
+  ],
+  "keywords": {
+    "en": [
+      "sinus",
+      "sinusitis",
+      "sinus pressure",
+      "facial pain",
+      "nasal congestion",
+      "runny nose",
+      "postnasal drip",
+      "sinus headache",
+      "cheekbone pain",
+      "forehead pain"
+    ],
+    "hi": [
+      "sinusitis",
+      "naak band",
+      "chehra dard",
+      "sinus",
+      "balgam",
+      "naak behna"
+    ],
+    "pa": [
+      "sinusitis",
+      "nak band",
+      "chehra dard",
+      "sinus"
+    ]
+  },
+  "body_region": "head",
+  "camera": {
+    "position": [
+      0.0,
+      0.08,
+      0.35
+    ],
+    "target": [
+      0.0,
+      0.08,
+      0.0
+    ]
+  }
+}

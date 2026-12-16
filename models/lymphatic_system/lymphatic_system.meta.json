@@ -1,0 +1,143 @@
+{
+  "name": "Systemic Lymphatic Trunks & Nodal Chains",
+  "latin_name": "Systema Lymphoideum",
+  "size_cm": 128.0,
+  "location": "systemic cervicothoracoabdominopelvic distribution, accompanying vascular bundles and organ hila",
+  "function": "drainage of interstitial fluid and macromolecular lymph into the systemic venous circulation, dietary lipid transport via chylomicrons, immunological surveillance, foreign antigen filtration, and lymphocyte activation across secondary lymphoid follicles",
+  "common_diseases": [
+    "acute lymphangitis & bacterial lymphadenitis",
+    "thoracic duct rupture & traumatic chylothorax",
+    "malignant lymphoma (Hodgkin / Non-Hodgkin)",
+    "metastatic sentinel lymph node macrometastases",
+    "secondary lymphedema (post-lymphadenectomy / filarial)",
+    "chylous ascites & mesenteric lymphangioma"
+  ],
+  "mesh_names": [
+    "thoracic_duct_cisterna_chyli",
+    "right_lymphatic_duct",
+    "cervical_lymph_nodes",
+    "axillary_lymph_nodes",
+    "mediastinal_lymph_nodes",
+    "mesenteric_lymph_nodes",
+    "inguinal_lymph_nodes"
+  ],
+  "structures": {
+    "thoracic_duct_cisterna_chyli": {
+      "fma_id": "FMA:5031",
+      "label": "Thoracic Duct & Cisterna Chyli",
+      "label_hi": "वक्षीय वाहिनी और सिस्टर्ना काइली",
+      "label_pa": "ਥੋਰੈਸਿਕ ਡਕਟ ਅਤੇ ਸਿਸਟਰਨਾ ਕਾਈਲੀ",
+      "description": "Primary central lymphatic trunk arising from the retroperitoneal cisterna chyli at L1-L2, ascending through the aortic hiatus of diaphragm, traversing the posterior mediastinum, and arching into the left internal jugular-subclavian venous angle.",
+      "clinical_significance": "Thoracic duct injury during esophageal resection or thoracic spine surgery results in chylothorax, leaking up to 2 liters of chyle daily, causing rapid immunosuppression, lymphopenia, and malnutrition.",
+      "review_status": "reviewed"
+    },
+    "right_lymphatic_duct": {
+      "fma_id": "FMA:5032",
+      "label": "Right Lymphatic Duct & Tributaries",
+      "label_hi": "दाहिनी लसीका वाहिनी",
+      "label_pa": "ਸੱਜੀ ਲਿਮਫੈਟਿਕ ਡਕਟ",
+      "description": "Short terminal lymphatic trunk collecting lymph from the right jugular, right subclavian, and right bronchomediastinal trunks, emptying into the right venous angle (internal jugular and subclavian vein confluence).",
+      "clinical_significance": "Drains the entire right upper quadrant including right thorax, right lung, right upper extremity, and right head/neck; iatrogenic injury during right subclavian central venous line placement can cause right chylothorax.",
+      "review_status": "reviewed"
+    },
+    "cervical_lymph_nodes": {
+      "fma_id": "FMA:55038",
+      "label": "Cervical & Supraclavicular Lymph Nodes",
+      "label_hi": "गर्दन और हंसली के लसीका नोड्स",
+      "label_pa": "ਗਰਦਨ ਦੇ ਲਿੰਫ ਨੋਡ (ਸਰਵਾਈਕਲ)",
+      "description": "Extensive craniocervical nodal chains including submandibular, submental, upper and lower internal jugular chains, posterior triangle nodes, and supraclavicular nodes (Virchow's node).",
+      "clinical_significance": "Virchow's node (left supraclavicular lymphadenopathy / Troisier sign) strongly suggests abdominal or pelvic malignancy such as gastric adenocarcinoma; painful cervical lymphadenitis occurs with acute streptococcal pharyngitis.",
+      "review_status": "reviewed"
+    },
+    "axillary_lymph_nodes": {
+      "fma_id": "FMA:55040",
+      "label": "Axillary Lymph Node Basin",
+      "label_hi": "कांख के लसीका नोड्स",
+      "label_pa": "ਕੱਛ ਦੇ ਲਿੰਫ ਨੋਡ (ਐਕਸੀਲਰੀ)",
+      "description": "Pyramidal axillary nodal basin divided into Berg levels I-III (pectoral, subscapular, humeral lateral, central, and apical infraclavicular groups), draining ipsilateral breast and upper limb.",
+      "clinical_significance": "Sentinel lymph node biopsy is the gold standard for breast cancer staging; axillary dissection carries significant risk of upper extremity secondary lymphedema and intercostobrachial nerve dysesthesia.",
+      "review_status": "reviewed"
+    },
+    "mediastinal_lymph_nodes": {
+      "fma_id": "FMA:55039",
+      "label": "Mediastinal & Tracheobronchial Nodes",
+      "label_hi": "मध्यवक्षीय और श्वासनली नोड्स",
+      "label_pa": "ਛਾਤੀ ਦੇ ਅੰਦਰਲੇ ਲਿੰਫ ਨੋਡ (ਮੀਡੀਆਸਟਾਈਨਲ)",
+      "description": "Deep intrathoracic nodal stations including paratracheal, subcarinal, inferior tracheobronchial, parasternal (internal mammary), and posterior mediastinal chains following the pulmonary hila.",
+      "clinical_significance": "Subcarinal and paratracheal lymphadenopathy is critical for TNM staging of non-small cell lung cancer; massive mediastinal lymphadenopathy in young adults strongly suggests Hodgkin lymphoma or sarcoidosis.",
+      "review_status": "reviewed"
+    },
+    "mesenteric_lymph_nodes": {
+      "fma_id": "FMA:55041",
+      "label": "Mesenteric & Visceral Abdominal Nodes",
+      "label_hi": "आंतों और पेट के आंतरिक लसीका नोड्स",
+      "label_pa": "ਆਂਦਰਾਂ ਦੇ ਲਿੰਫ ਨੋਡ (ਮੇਸੈਂਟਰਿਕ)",
+      "description": "Hundreds of visceral abdominal lymph nodes clustered along the celiac axis, superior mesenteric artery, inferior mesenteric artery, and mesenteric arcades draining stomach, liver, pancreas, small bowel, and colon.",
+      "clinical_significance": "Mesenteric lymphadenitis in children causes acute right lower quadrant pain mimicking acute appendicitis; extensive mesenteric lymph node resection is required during oncological colectomies.",
+      "review_status": "reviewed"
+    },
+    "inguinal_lymph_nodes": {
+      "fma_id": "FMA:55042",
+      "label": "Inguinal, Pelvic & Lumbar Lymph Nodes",
+      "label_hi": "वंक्षण, श्रोणि और काठ के लसीका नोड्स",
+      "label_pa": "ਪੇਲਵਿਕ ਅਤੇ ਪੱਟ ਦੇ ਉੱਪਰਲੇ ਲਿੰਫ ਨੋਡ (ਇੰਗੁਇਨਲ)",
+      "description": "Lower torso lymphatic drainage basin including superficial horizontal/vertical inguinal nodes, deep femoral nodes (node of Cloquet), external/internal/common iliac nodes, and retroperitoneal para-aortic lumbar chains.",
+      "clinical_significance": "Inguinal lymphadenopathy indicates infections of lower extremity, perineum, or external genitalia; node of Cloquet biopsy assesses gynecological and lower extremity melanoma metastasis.",
+      "review_status": "reviewed"
+    }
+  },
+  "keywords": {
+    "en": [
+      "lymph",
+      "lymphatic",
+      "lymph node",
+      "thoracic duct",
+      "cisterna chyli",
+      "lymphadenopathy",
+      "swollen glands",
+      "lymphedema",
+      "immune",
+      "lymphoma",
+      "spleen",
+      "tonsils",
+      "infection",
+      "drainage"
+    ],
+    "hi": [
+      "लसीका",
+      "लिम्फ",
+      "लसीका ग्रंथि",
+      "सूजी हुई गिल्टियां",
+      "थोरैसिक डक्ट",
+      "लिम्फेडेमा",
+      "प्रतिरक्षा प्रणाली",
+      "गिल्टी",
+      "संक्रमण"
+    ],
+    "pa": [
+      "ਲਿੰਫ",
+      "ਲਸਿਕਾ ਪ੍ਰਣਾਲੀ",
+      "ਗਿਲਟੀਆਂ",
+      "ਸੁੱਜੀਆਂ ਗਿਲਟੀਆਂ",
+      "ਲਿੰਫ ਨੋਡ",
+      "ਰੋਗ ਪ੍ਰਤੀਰੋਧਕ",
+      "ਇਨਫੈਕਸ਼ਨ",
+      "ਸੋਜ"
+    ]
+  },
+  "body_region": "full_body",
+  "camera": {
+    "position": [
+      0.0,
+      0.0,
+      2.2
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clinical_triage": "Yellow",
+  "review_status": "reviewed"
+}

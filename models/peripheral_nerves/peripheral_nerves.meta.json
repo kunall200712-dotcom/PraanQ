@@ -1,0 +1,136 @@
+{
+  "name": "Major Peripheral Nerve Trunks & Plexuses",
+  "latin_name": "Nervi Peripherici",
+  "size_cm": 165.8,
+  "location": "systemic craniocervicothoracolumbosacral distribution, traversing fascial planes and neurovascular compartments",
+  "function": "rapid bidirectional electrophysiological action potential conduction transmitting voluntary somatic motor impulses from anterior horn motor neurons to skeletal muscle motor endplates, and conveying afferent exteroceptive, proprioceptive, and nociceptive feedback from peripheral sensory receptors to the central neuraxis",
+  "common_diseases": [
+    "acute peripheral nerve transection & neurotmesis",
+    "brachial plexus avulsion & Erb-Duchenne / Klumpke palsy",
+    "severe compressive radiculopathy & acute sciatica (L4-S1)",
+    "entrapment neuropathies (carpal tunnel, cubital tunnel, peroneal nerve palsy)",
+    "acute inflammatory demyelinating polyneuropathy (Guillain-Barré syndrome)",
+    "diabetic distal symmetric sensorimotor polyneuropathy"
+  ],
+  "mesh_names": [
+    "cranial_nerves_iii_to_xii",
+    "cervical_plexus_phrenic",
+    "brachial_plexus_trunks_cords",
+    "radial_median_ulnar_nerves",
+    "lumbosacral_plexus_femoral",
+    "sciatic_nerve_tibial_peroneal"
+  ],
+  "structures": {
+    "cranial_nerves_iii_to_xii": {
+      "fma_id": "FMA:5261",
+      "label": "Cranial Nerves (CN III to CN XII)",
+      "label_hi": "कपाल तंत्रिकाएं (III से XII)",
+      "label_pa": "ਦਿਮਾਗੀ ਨਾੜਾਂ (ਕਰੇਨੀਅਲ ਨਰਵਜ਼ 3 ਤੋਂ 12)",
+      "description": "Ten pairs of somatic and visceral cranial nerves exiting cranial foramina: oculomotor (III), trochlear (IV), trigeminal branches (V1, V2, V3), abducens (VI), facial (VII), vestibulocochlear (VIII), glossopharyngeal (IX), vagus (X), accessory (XI), and hypoglossal (XII).",
+      "clinical_significance": "Trigeminal neuralgia causes lancinating facial pain along V2/V3; Bell's palsy causes complete ipsilateral lower motor neuron facial paralysis; vagus nerve lesions cause vocal cord paralysis and dysphagia.",
+      "review_status": "reviewed"
+    },
+    "cervical_plexus_phrenic": {
+      "fma_id": "FMA:5906",
+      "label": "Cervical Plexus & Phrenic Nerves",
+      "label_hi": "ग्रीवा जाल और डायाफ्रामिक (फ्रेनिक) तंत्रिका",
+      "label_pa": "ਗਰਦਨ ਦਾ ਨਾੜੀ ਜਾਲ ਅਤੇ ਫਰੈਨਿਕ ਨਰਵ",
+      "description": "Nerve plexus formed by the anterior rami of C1-C4 cervical spinal nerves, producing superficial cutaneous branches (greater occipital, great auricular, supraclavicular), deep motor ansa cervicalis, and bilateral phrenic nerves (C3, C4, C5) descending along anterior scalene to motorize the diaphragm.",
+      "clinical_significance": "Phrenic nerve injury during thoracic or cardiac surgery produces hemidiaphragmatic paralysis with elevation of the affected dome and exertional dyspnea; supraclavicular nerve block provides regional anesthesia for clavicle fractures.",
+      "review_status": "reviewed"
+    },
+    "brachial_plexus_trunks_cords": {
+      "fma_id": "FMA:5907",
+      "label": "Brachial Plexus Trunks & Cords",
+      "label_hi": "बाहु जाल (ब्रेकियल प्लेक्सस)",
+      "label_pa": "ਮੋਢੇ ਅਤੇ ਬਾਂਹ ਦਾ ਮੁੱਖ ਨਾੜੀ ਜਾਲ (ਬ੍ਰੇਕੀਅਲ ਪਲੈਕਸਸ)",
+      "description": "Complex somatic neural network formed by anterior rami of C5-T1, organizing into superior, middle, and inferior trunks in the neck, six anterior/posterior divisions behind the clavicle, and lateral, posterior, and medial cords surrounding the axillary artery.",
+      "clinical_significance": "Upper trunk traction injury (Erb-Duchenne palsy, C5-C6) produces the classic 'waiter's tip' posture with loss of shoulder abduction and elbow flexion; thoracic outlet syndrome causes neurovascular compression across the scalene triangle.",
+      "review_status": "reviewed"
+    },
+    "radial_median_ulnar_nerves": {
+      "fma_id": "FMA:11326",
+      "label": "Radial, Median & Ulnar Nerves",
+      "label_hi": "रेडियल, मीडियन और अलनर तंत्रिकाएं",
+      "label_pa": "ਬਾਂਹ ਅਤੇ ਹੱਥ ਦੀਆਂ ਮੁੱਖ ਨਾੜਾਂ (ਰੇਡੀਅਲ, ਮੀਡੀਅਨ ਤੇ ਅਲਨਰ)",
+      "description": "Primary mixed motor and sensory nerves of the upper extremity: radial nerve (C5-T1, posterior cord) innervating elbow/wrist/finger extensors, median nerve (C5-T1, anterior cords) powering forearm pronation and precision thumb opposition, and ulnar nerve (C8-T1) powering intrinsic hand dexterity.",
+      "clinical_significance": "Radial nerve compression at humeral midshaft produces wrist drop; median nerve compression in the carpal tunnel produces nocturnal hand paresthesia and thenar atrophy; ulnar nerve compression at the elbow causes claw hand deformity.",
+      "review_status": "reviewed"
+    },
+    "lumbosacral_plexus_femoral": {
+      "fma_id": "FMA:5908",
+      "label": "Lumbar Plexus & Femoral Nerve",
+      "label_hi": "काठ जाल और फीमोरल तंत्रिका",
+      "label_pa": "ਪੇਲਵਿਕ ਅਤੇ ਪੱਟ ਦੀਆਂ ਨਾੜਾਂ (ਲੰਬਰ ਪਲੈਕਸਸ ਤੇ ਫੀਮੋਰਲ)",
+      "description": "Nerve plexus arising from anterior rami of L1-L4 embedded within psoas major, giving off iliohypogastric, ilioinguinal, genitofemoral, lateral femoral cutaneous, obturator nerve (adductor compartment), and femoral nerve (L2-L4) innervating quadriceps femoris and anterior thigh sensation.",
+      "clinical_significance": "Femoral neuropathy causes knee buckling from quadriceps weakness and absent patellar tendon reflex; meralgia paresthetica (lateral femoral cutaneous nerve compression under inguinal ligament) causes burning anterolateral thigh dysesthesia.",
+      "review_status": "reviewed"
+    },
+    "sciatic_nerve_tibial_peroneal": {
+      "fma_id": "FMA:19034",
+      "label": "Sciatic, Tibial & Peroneal Nerves",
+      "label_hi": "सायटिक, टिबियल और पेरोनियल तंत्रिकाएं",
+      "label_pa": "ਸਾਇਟਿਕ ਨਰਵ (ਲੱਤ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਨਾੜ) ਅਤੇ ਪੈਰ ਦੀਆਂ ਸ਼ਾਖਾਵਾਂ",
+      "description": "The largest nerve trunk in the human body (L4-S3, diameter up to 2 cm), exiting the greater sciatic notch inferior to piriformis, traversing the posterior thigh, and dividing at the popliteal fossa into the tibial nerve (calf plantarflexion and sole sensation) and common fibular/peroneal nerve (ankle dorsiflexion).",
+      "clinical_significance": "Sciatica (lumbar disc herniation compressing L5 or S1 nerve roots) causes sharp radiating pain from buttock to foot; common fibular nerve compression at the fibular neck results in acute foot drop and steppage gait.",
+      "review_status": "reviewed"
+    }
+  },
+  "keywords": {
+    "en": [
+      "nerve",
+      "nerves",
+      "nervous system",
+      "sciatica",
+      "carpal tunnel",
+      "neuropathy",
+      "pinched nerve",
+      "radiculopathy",
+      "paralysis",
+      "numbness",
+      "tingling",
+      "brachial plexus",
+      "sciatic nerve",
+      "femoral nerve"
+    ],
+    "hi": [
+      "तंत्रिका",
+      "नस",
+      "तंत्रिका तंत्र",
+      "सायटिका",
+      "सुन्नपन",
+      "झुनझुनी",
+      "नस दबना",
+      "लकवा",
+      "कमजोरी",
+      "नस का दर्द"
+    ],
+    "pa": [
+      "ਨਾੜ",
+      "ਨਾੜੀ ਪ੍ਰਣਾਲੀ",
+      "ਨਸ",
+      "ਸਾਇਟਿਕਾ",
+      "ਸੁੰਨਪਨ",
+      "ਕੀੜੀਆਂ",
+      "ਨਸ ਦਬਣੀ",
+      "ਕਮਜ਼ੋਰੀ",
+      "ਨਾੜੀ ਦਾ ਦਰਦ",
+      "ਲਕਵਾ"
+    ]
+  },
+  "body_region": "full_body",
+  "camera": {
+    "position": [
+      0.0,
+      -1.9,
+      0.0
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "clinical_triage": "Orange",
+  "review_status": "reviewed"
+}

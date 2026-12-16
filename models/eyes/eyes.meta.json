@@ -1,0 +1,564 @@
+{
+  "name": "Human Eye & Visual Apparatus",
+  "latin_name": "Organum Visus (Bulbus Oculi)",
+  "size_cm": 4.7,
+  "location": "bony orbit of the craniofacial skull, resting in retrobulbar adipose tissue",
+  "function": "photoreception and image formation via corneal and crystalline lens refraction, pupillary aperture regulation, sensory phototransduction across retinal photoreceptors, and visual field transmission via the optic nerve (CN II)",
+  "common_diseases": [
+    "cataracts",
+    "glaucoma",
+    "age-related macular degeneration",
+    "diabetic retinopathy",
+    "retinal detachment",
+    "uveitis",
+    "strabismus",
+    "optic neuritis",
+    "corneal ulcer",
+    "floaters"
+  ],
+  "mesh_names": [
+    "sclera",
+    "choroid",
+    "retina",
+    "macula_lutea",
+    "fovea_centralis",
+    "optic_disc",
+    "cornea",
+    "limbus",
+    "iris_pupil",
+    "crystalline_lens",
+    "ciliary_body",
+    "zonules",
+    "trabecular_meshwork",
+    "vitreous_body",
+    "optic_nerve",
+    "lateral_rectus",
+    "inferior_rectus",
+    "medial_rectus",
+    "superior_rectus",
+    "superior_oblique",
+    "inferior_oblique"
+  ],
+  "keywords": {
+    "en": [
+      "eye",
+      "eyes",
+      "vision",
+      "cornea",
+      "iris",
+      "pupil",
+      "lens",
+      "cataract",
+      "glaucoma",
+      "macular degeneration",
+      "retina",
+      "retinal detachment",
+      "fovea",
+      "optic nerve",
+      "blurred vision",
+      "vision loss",
+      "double vision",
+      "diplopia",
+      "strabismus",
+      "eye pain",
+      "red eye",
+      "conjunctivitis",
+      "floaters",
+      "tunnel vision",
+      "uveitis",
+      "scleritis"
+    ],
+    "hi": [
+      "aankh",
+      "aankhein",
+      "drishti",
+      "nazar",
+      "motiyabind",
+      "kala motia",
+      "glaucoma",
+      "aankh ka dard",
+      "dhundhla dikhna",
+      "nazar kamzor hona",
+      "aankh lal hona",
+      "retina ka rog",
+      "palak jhukna",
+      "do-do dikhna",
+      "aankh ki roshni"
+    ],
+    "pa": [
+      "akh",
+      "akhan",
+      "nazar",
+      "motiyabind",
+      "akh dard",
+      "dhundhla dikhna",
+      "nazar ghattna",
+      "akh lal honi",
+      "dohra dikhna",
+      "palak diggna",
+      "akh di roshni"
+    ]
+  },
+  "body_region": "head",
+  "camera": {
+    "position": [
+      0.0,
+      0.02,
+      0.14
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "cornea": {
+      "name_en": "Cornea",
+      "name_hi": "कॉर्निया (स्वच्छ पटल)",
+      "name_pa": "ਕੌਰਨੀਆ (ਅੱਖ ਦਾ ਸਾਹਮਣਲਾ ਪਰਦਾ)",
+      "latin": "Cornea",
+      "location": "anterior surface of the eye globe, anterior chamber window",
+      "function": "transparent optical dome focusing ~65-75% of incoming light rays onto the crystalline lens and retina",
+      "common_conditions": [
+        "keratoconus",
+        "corneal abrasion",
+        "corneal ulcer",
+        "astigmatism",
+        "infectious keratitis"
+      ],
+      "related_symptoms": [
+        "blurred vision",
+        "eye pain",
+        "photophobia",
+        "foreign body sensation"
+      ],
+      "when_to_see_a_doctor": "Seek emergency eye care immediately if you have sudden severe eye pain, corneal clouding, injury from chemicals or foreign objects, or rapid vision loss.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "limbus": {
+      "name_en": "Corneal limbus",
+      "name_hi": "कॉर्नियल लिम्बस",
+      "name_pa": "ਕੌਰਨੀਅਲ ਲਿੰਬਸ",
+      "latin": "Limbus corneae",
+      "location": "junctional border between transparent cornea and opaque white sclera",
+      "function": "houses limbal epithelial stem cells that continuously regenerate the transparent corneal epithelium",
+      "common_conditions": [
+        "limbal stem cell deficiency",
+        "pterygium",
+        "pinguecula"
+      ],
+      "related_symptoms": [
+        "chronic redness",
+        "ocular irritation",
+        "surface irregular astigmatism"
+      ],
+      "when_to_see_a_doctor": "Consult an ophthalmologist if fleshy growth encroaches toward the pupil or causes vision changes.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "iris_pupil": {
+      "name_en": "Iris and pupil",
+      "name_hi": "आइरिस और पुतली",
+      "name_pa": "ਆਇਰਿਸ ਅਤੇ ਪੁਤਲੀ",
+      "latin": "Iris et pupilla",
+      "location": "anterior uvea behind cornea, floating in aqueous humor anterior to lens",
+      "function": "pigmented muscular diaphragm with sphincter and dilator pupillae controlling optical aperture and retinal luminance",
+      "common_conditions": [
+        "iritis / anterior uveitis",
+        "anisocoria",
+        "mydriasis",
+        "Horner syndrome"
+      ],
+      "related_symptoms": [
+        "deep aching eye pain",
+        "pupil asymmetry",
+        "intense photophobia"
+      ],
+      "when_to_see_a_doctor": "See a doctor immediately for uneven pupils with sudden headache, ptosis, or painful red eye.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "crystalline_lens": {
+      "name_en": "Crystalline lens",
+      "name_hi": "क्रिस्टलीय लेंस",
+      "name_pa": "ਕ੍ਰਿਸਟਲੀਅਨ ਲੈਂਜ਼",
+      "latin": "Lens crystallina",
+      "location": "posterior to iris and anterior to vitreous body, suspended by zonular fibers",
+      "function": "transparent biconvex refractive structure providing dynamic variable accommodation from distant to near focus",
+      "common_conditions": [
+        "cataract",
+        "presbyopia",
+        "ectopia lentis",
+        "nuclear sclerosis"
+      ],
+      "related_symptoms": [
+        "cloudy vision",
+        "glare and halos around headlights",
+        "frequent prescription changes"
+      ],
+      "when_to_see_a_doctor": "Schedule an eye evaluation when cloudy vision impairs driving, reading, or daily activities.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "ciliary_body": {
+      "name_en": "Ciliary body",
+      "name_hi": "सिलियरी बॉडी",
+      "name_pa": "ਸਿਲੀਅਰੀ ਬਾਡੀ",
+      "latin": "Corpus ciliare",
+      "location": "ring-shaped middle uveal tissue connecting iris anteriorly to choroid posteriorly",
+      "function": "secretes aqueous humor fluid into the posterior chamber and contracts to relax zonules for optical accommodation",
+      "common_conditions": [
+        "open-angle glaucoma",
+        "acute angle-closure glaucoma",
+        "cyclitis",
+        "ciliary spasm"
+      ],
+      "related_symptoms": [
+        "severe periorbital headache",
+        "halos around lights",
+        "nausea",
+        "fluctuating focus"
+      ],
+      "when_to_see_a_doctor": "Sudden severe eye pain with nausea and rainbow halos is an acute glaucoma emergency requiring immediate hospital care.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "zonules": {
+      "name_en": "Zonular fibers",
+      "name_hi": "जोन्यूलर फाइबर्स",
+      "name_pa": "ਜ਼ੋਨਿਊਲਰ ਤੰਦਾਂ",
+      "latin": "Zonula ciliaris",
+      "location": "circumferential fibrillar suspensory web bridging ciliary processes to lens capsule",
+      "function": "transmits ciliary muscle tension to alter lens curvature during focus accommodation",
+      "common_conditions": [
+        "pseudoexfoliation syndrome",
+        "lens subluxation",
+        "Marfan syndrome zonular laxity"
+      ],
+      "related_symptoms": [
+        "monocular diplopia",
+        "progressive refractive shifts",
+        "tremulous iris (iridodonesis)"
+      ],
+      "when_to_see_a_doctor": "Consult a specialist if you experience double vision in one eye or fluctuating focal depth.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "trabecular_meshwork": {
+      "name_en": "Trabecular meshwork",
+      "name_hi": "ट्रेबेक्युलर मेशवर्क",
+      "name_pa": "ਟ੍ਰੈਬੀਕਿਊਲਰ ਜਾਲੀ",
+      "latin": "Reticulum trabeculare",
+      "location": "iridocorneal drainage angle surrounding the circumference of the anterior chamber",
+      "function": "primary aqueous humor drainage filter regulating outflow resistance into Schlemm's canal to maintain intraocular pressure (10-21 mmHg)",
+      "common_conditions": [
+        "primary open-angle glaucoma",
+        "pigmentary glaucoma",
+        "steroid-induced ocular hypertension"
+      ],
+      "related_symptoms": [
+        "gradual peripheral vision loss",
+        "tunnel vision",
+        "asymptomatic elevated pressure"
+      ],
+      "when_to_see_a_doctor": "Have routine dilated eye exams annually; elevated pressure causes silent permanent optic nerve damage.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "vitreous_body": {
+      "name_en": "Vitreous body",
+      "name_hi": "कांचभ द्रव (विट्रियस बॉडी)",
+      "name_pa": "ਵਿਟਰੀਅਸ ਬੌਡੀ",
+      "latin": "Corpus vitreum",
+      "location": "posterior segment cavity between crystalline lens and retina",
+      "function": "transparent 99% water and type II collagen hydrophilic hydrogel maintaining spherical ocular structural integrity and retinal apposition",
+      "common_conditions": [
+        "posterior vitreous detachment",
+        "vitreous hemorrhage",
+        "vitritis",
+        "asteroid hyalosis"
+      ],
+      "related_symptoms": [
+        "sudden shower of black floaters",
+        "flashes of light (photopsia)",
+        "cobweb shadows"
+      ],
+      "when_to_see_a_doctor": "A sudden burst of floaters or lightning flashes requires same-day dilated retinal examination to rule out retinal tear.",
+      "layer": "Optics & Clear Media",
+      "review_status": "draft"
+    },
+    "sclera": {
+      "name_en": "Sclera",
+      "name_hi": "श्वेतपटल (स्क्लेरा)",
+      "name_pa": "ਚਿੱਟਾ ਪਰਦਾ (ਸਕਲੇਰਾ)",
+      "latin": "Sclera",
+      "location": "outer fibrous tunic covering the posterior 5/6 of the globe",
+      "function": "dense collagenous protective shell withstanding intraocular pressure and anchoring extraocular muscle tendons",
+      "common_conditions": [
+        "scleritis",
+        "episcleritis",
+        "scleral thinning / ectasia"
+      ],
+      "related_symptoms": [
+        "deep boring nocturnal ocular pain",
+        "violaceous redness",
+        "globe tenderness to touch"
+      ],
+      "when_to_see_a_doctor": "Deep boring eye pain that awakens you from sleep indicates necrotizing scleritis and requires urgent rheumatologic/ophthalmic care.",
+      "layer": "Structural & Vascular Shell",
+      "review_status": "draft"
+    },
+    "choroid": {
+      "name_en": "Choroid",
+      "name_hi": "रक्तक पटल (कोरॉइड)",
+      "name_pa": "ਖੂਨ ਪਰਦਾ (ਕੋਰੋਇਡ)",
+      "latin": "Choroidea",
+      "location": "middle vascular coat of uvea between sclera and retina",
+      "function": "dense anastomotic capillary bed (choriocapillaris) delivering metabolic perfusion and oxygenation to outer retinal photoreceptors and retinal pigment epithelium",
+      "common_conditions": [
+        "choroidal neovascularization",
+        "choroiditis / posterior uveitis",
+        "choroidal melanoma",
+        "central serous chorioretinopathy"
+      ],
+      "related_symptoms": [
+        "metamorphopsia (straight lines look wavy)",
+        "central scotoma",
+        "micropsia"
+      ],
+      "when_to_see_a_doctor": "Noticeable distortion in grid lines or straight doorways demands emergency evaluation for wet macular degeneration.",
+      "layer": "Structural & Vascular Shell",
+      "review_status": "draft"
+    },
+    "retina": {
+      "name_en": "Retina",
+      "name_hi": "दृष्टिपटल (रेटिना)",
+      "name_pa": "ਦ੍ਰਿਸ਼ਟੀ ਪਟਲ (ਰੈਟੀਨਾ)",
+      "latin": "Retina",
+      "location": "innermost neural tunic lining the posterior segment of the ocular fundus",
+      "function": "neurosensory light-transducing layer converting photons into electrical action potentials via ~120M rods and ~6M cones",
+      "common_conditions": [
+        "rhegmatogenous retinal detachment",
+        "diabetic retinopathy",
+        "retinal vein occlusion",
+        "retinitis pigmentosa"
+      ],
+      "related_symptoms": [
+        "dark curtain descending over visual field",
+        "scotoma",
+        "peripheral vision drop"
+      ],
+      "when_to_see_a_doctor": "A dark shadow or curtain falling across your vision is a surgical emergency: seek immediate hospital eye trauma care.",
+      "layer": "Neurosensory Retina",
+      "review_status": "draft"
+    },
+    "macula_lutea": {
+      "name_en": "Macula lutea",
+      "name_hi": "मैक्यूला ल्यूटिया (पीत बिंदु)",
+      "name_pa": "ਮੈਕਿਊਲਾ ਲੂਟੀਆ (ਪੀਲਾ ਬਿੰਦੂ)",
+      "latin": "Macula lutea",
+      "location": "central posterior retina lateral to optic disc, 5.5 mm diameter",
+      "function": "specialized high-density carotenoid pigmented area responsible for high-resolution daylight visual acuity and color processing",
+      "common_conditions": [
+        "dry age-related macular degeneration",
+        "wet macular degeneration",
+        "macular edema",
+        "macular hole"
+      ],
+      "related_symptoms": [
+        "loss of fine central reading vision",
+        "facial recognition difficulty",
+        "central gray blind spot"
+      ],
+      "when_to_see_a_doctor": "Sudden smudge or missing patch in central vision requires prompt retinal imaging (OCT).",
+      "layer": "Neurosensory Retina",
+      "review_status": "draft"
+    },
+    "fovea_centralis": {
+      "name_en": "Fovea centralis",
+      "name_hi": "फोविया सेंट्रैलिस (केंद्रीय गर्तिका)",
+      "name_pa": "ਫੋਵੀਆ ਸੈਂਟਰੇਲਿਸ",
+      "latin": "Fovea centralis",
+      "location": "center depression of macula lutea, 1.5 mm diameter",
+      "function": "region of sharpest visual acuity composed entirely of densely packed, slender cone photoreceptors without overlying inner retinal layers",
+      "common_conditions": [
+        "foveal hypoplasia",
+        "full-thickness macular hole",
+        "solar retinopathy / photic burn"
+      ],
+      "related_symptoms": [
+        "profound drop in reading acuity",
+        "central micro-scotoma"
+      ],
+      "when_to_see_a_doctor": "Never look directly at solar eclipses or laser pointers; seek care if central sharp focus is suddenly impaired.",
+      "layer": "Neurosensory Retina",
+      "review_status": "draft"
+    },
+    "optic_disc": {
+      "name_en": "Optic disc",
+      "name_hi": "ऑप्टिक डिस्क (अंध बिंदु)",
+      "name_pa": "ਆਪਟਿਕ ਡਿਸਕ (ਅੰਨਾ ਬਿੰਦੂ)",
+      "latin": "Discus nervi optici",
+      "location": "nasal posterior retina where unmyelinated retinal ganglion axons converge",
+      "function": "anatomical exit hub of 1.2 million optic nerve fibers and entry point for central retinal artery and vein; natural physiological blind spot",
+      "common_conditions": [
+        "papilledema (raised intracranial pressure)",
+        "glaucomatous cupping",
+        "optic disc drusen",
+        "anterior ischemic optic neuropathy"
+      ],
+      "related_symptoms": [
+        "transient visual obscurations",
+        "enlarged blind spot",
+        "altitudinal visual field defect"
+      ],
+      "when_to_see_a_doctor": "Swollen optic discs with severe morning headache or pulsatile tinnitus indicate raised brain pressure and need emergency neurology workup.",
+      "layer": "Neurosensory Retina",
+      "review_status": "draft"
+    },
+    "optic_nerve": {
+      "name_en": "Optic nerve",
+      "name_hi": "ऑप्टिक तंत्रिका (दृष्टि तंत्रिका)",
+      "name_pa": "ਆਪਟਿਕ ਨਸ (ਅੱਖ ਦੀ ਨਸ)",
+      "latin": "Nervus opticus (CN II)",
+      "location": "extends posteriorly through orbit and optic canal to optic chiasm",
+      "function": "cranial nerve II transmitting visual sensory impulses from retinal ganglion cells to lateral geniculate nucleus and visual cortex",
+      "common_conditions": [
+        "optic neuritis (associated with multiple sclerosis)",
+        "ischemic optic neuropathy",
+        "optic nerve glioma",
+        "toxic-nutritional amblyopia"
+      ],
+      "related_symptoms": [
+        "pain with eye movement",
+        "dyschromatopsia (washed out red color)",
+        "rapid unilateral vision loss"
+      ],
+      "when_to_see_a_doctor": "Pain when moving your eye accompanied by dimming colors or vision loss requires urgent neurologic evaluation.",
+      "layer": "Neurosensory Retina",
+      "review_status": "draft"
+    },
+    "lateral_rectus": {
+      "name_en": "Lateral rectus muscle",
+      "name_hi": "लेटरल रेक्टस मांसपेशी",
+      "name_pa": "ਲੈਟਰਲ ਰੈਕਟਸ ਪੱਠਾ",
+      "latin": "Musculus rectus lateralis",
+      "location": "lateral extraocular orbital muscle cone innervated by CN VI (abducens)",
+      "function": "abducts the eyeball laterally (turning eye outward)",
+      "common_conditions": [
+        "sixth nerve (abducens) palsy",
+        "strabismus (esotropia)",
+        "Graves orbitopathy / thyroid eye disease"
+      ],
+      "related_symptoms": [
+        "horizontal double vision worse looking to affected side",
+        "inward turned eye"
+      ],
+      "when_to_see_a_doctor": "Sudden onset of side-by-side double vision warrants urgent medical evaluation for microvascular or intracranial pathology.",
+      "layer": "Extraocular Muscles",
+      "review_status": "draft"
+    },
+    "medial_rectus": {
+      "name_en": "Medial rectus muscle",
+      "name_hi": "मेडियल रेक्टस मांसपेशी",
+      "name_pa": "ਮੀਡੀਅਲ ਰੈਕਟਸ ਪੱਠਾ",
+      "latin": "Musculus rectus medialis",
+      "location": "medial extraocular orbital muscle cone innervated by CN III (oculomotor)",
+      "function": "adducts the eyeball medially (turning eye inward toward nose) and converges for near viewing",
+      "common_conditions": [
+        "convergence insufficiency",
+        "third nerve palsy",
+        "internuclear ophthalmoplegia",
+        "strabismus (exotropia)"
+      ],
+      "related_symptoms": [
+        "eyestrain during reading",
+        "horizontal double vision at near focus",
+        "outward drifted eye"
+      ],
+      "when_to_see_a_doctor": "See a strabismus specialist if reading causes severe headaches, drifting eye, or double text.",
+      "layer": "Extraocular Muscles",
+      "review_status": "draft"
+    },
+    "superior_rectus": {
+      "name_en": "Superior rectus muscle",
+      "name_hi": "सुपीरियर रेक्टस मांसपेशी",
+      "name_pa": "ਸੁਪੀਰੀਅਰ ਰੈਕਟਸ ਪੱਠਾ",
+      "latin": "Musculus rectus superior",
+      "location": "superior extraocular orbital muscle cone beneath levator palpebrae, innervated by CN III",
+      "function": "elevates eyeball in abduction; secondary intorsion and adduction",
+      "common_conditions": [
+        "thyroid eye disease restrictive myopathy",
+        "superior rectus paresis",
+        "blowout fracture entrapment"
+      ],
+      "related_symptoms": [
+        "vertical double vision looking up",
+        "chin-up compensatory head posture"
+      ],
+      "when_to_see_a_doctor": "Double vision worse when looking upward or after orbital trauma requires urgent CT evaluation.",
+      "layer": "Extraocular Muscles",
+      "review_status": "draft"
+    },
+    "inferior_rectus": {
+      "name_en": "Inferior rectus muscle",
+      "name_hi": "इनफीरियर रेक्टस मांसपेशी",
+      "name_pa": "ਇਨਫੀਰੀਅਰ ਰੈਕਟਸ ਪੱਠਾ",
+      "latin": "Musculus rectus inferior",
+      "location": "inferior orbital floor extraocular muscle cone innervated by CN III",
+      "function": "depresses eyeball in abduction; secondary extorsion and adduction",
+      "common_conditions": [
+        "orbital blowout fracture with muscle entrapment",
+        "thyroid eye disease restriction (most commonly involved extraocular muscle)"
+      ],
+      "related_symptoms": [
+        "vertical diplopia looking down at stairs or book",
+        "inability to look upward due to tethering"
+      ],
+      "when_to_see_a_doctor": "Inability to look upward after facial trauma indicates trapped orbital tissue requiring urgent surgical consultation.",
+      "layer": "Extraocular Muscles",
+      "review_status": "draft"
+    },
+    "superior_oblique": {
+      "name_en": "Superior oblique muscle",
+      "name_hi": "सुपीरियर ऑब्लिक मांसपेशी",
+      "name_pa": "ਸੁਪੀਰੀਅਰ ਆਬਲੀਕ ਪੱਠਾ",
+      "latin": "Musculus obliquus superior",
+      "location": "originates at orbital apex, passes through fibrocartilaginous trochlea pulley, inserts superolaterally; innervated by CN IV (trochlear)",
+      "function": "primary intorsion (inward torsional rotation) and depression in adduction",
+      "common_conditions": [
+        "fourth nerve (trochlear) palsy",
+        "Brown syndrome",
+        "acquired traumatic trochlear damage"
+      ],
+      "related_symptoms": [
+        "vertical and torsional double vision looking down and inward",
+        "head tilt to opposite shoulder to align vision"
+      ],
+      "when_to_see_a_doctor": "Double vision when walking down stairs accompanied by a habit of tilting your head requires ophthalmologic evaluation.",
+      "layer": "Extraocular Muscles",
+      "review_status": "draft"
+    },
+    "inferior_oblique": {
+      "name_en": "Inferior oblique muscle",
+      "name_hi": "इनफीरियर ऑब्लिक मांसपेशी",
+      "name_pa": "ਇਨਫੀਰੀਅਰ ਆਬਲੀਕ ਪੱਠਾ",
+      "latin": "Musculus obliquus inferior",
+      "location": "originates from anteromedial orbital floor, inserts inferolaterally; innervated by CN III",
+      "function": "primary extorsion (outward torsional rotation) and elevation in adduction",
+      "common_conditions": [
+        "inferior oblique overaction (strabismus)",
+        "paralytic extorsion deficits"
+      ],
+      "related_symptoms": [
+        "hypertropia on contralateral gaze",
+        "torsional diplopia"
+      ],
+      "when_to_see_a_doctor": "Consult a pediatric or strabismus ophthalmologist if eyes shoot upward when looking toward the opposite side.",
+      "layer": "Extraocular Muscles",
+      "review_status": "draft"
+    }
+  }
+}

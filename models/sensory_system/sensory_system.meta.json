@@ -1,0 +1,196 @@
+{
+  "name": "Human Eyes, Ears, Nose & Sinuses",
+  "latin_name": "Organa Sensuum & Sinus Paranasales",
+  "size_cm": 13.3,
+  "location": "craniofacial region (orbits, petrous temporal bones, nasal cavity, paranasal bones)",
+  "function": "visual photoreception and oculomotor tracking (eyes), auditory transduction and vestibular balance (inner ear), olfaction and respiratory air conditioning (nasal cavity), voice resonance and facial shock absorption (paranasal sinuses)",
+  "common_diseases": [
+    "sinusitis",
+    "cataracts",
+    "glaucoma",
+    "hearing loss",
+    "tinnitus",
+    "allergic rhinitis",
+    "deviated septum",
+    "otitis media",
+    "conjunctivitis",
+    "macular degeneration"
+  ],
+  "mesh_names": [
+    "eyeball_left",
+    "eyeball_right",
+    "extraocular_muscles",
+    "optic_nerves",
+    "inner_ear_cochlea",
+    "paranasal_sinuses",
+    "nasal_airway_septum",
+    "ophthalmic_vasculature"
+  ],
+  "keywords": {
+    "en": [
+      "eye",
+      "eyes",
+      "ear",
+      "ears",
+      "nose",
+      "sinus",
+      "sinuses",
+      "vision",
+      "hearing",
+      "smell",
+      "sinusitis",
+      "sinus pressure",
+      "congestion",
+      "deviated septum",
+      "cataract",
+      "glaucoma",
+      "hearing loss",
+      "tinnitus",
+      "blurred vision",
+      "eye pain",
+      "nasal blockage",
+      "runny nose",
+      "rhinitis",
+      "earache",
+      "optic nerve",
+      "inner ear",
+      "cochlea"
+    ],
+    "hi": [
+      "aankh",
+      "aankhein",
+      "kaan",
+      "naak",
+      "sinus",
+      "drishti",
+      "sunna",
+      "sunai na dena",
+      "naak band hona",
+      "zukham",
+      "nazla",
+      "motiyabind",
+      "kaan me dard",
+      "aankh ka dard",
+      "sinus ka dard",
+      "khansi zukham"
+    ],
+    "pa": [
+      "akh",
+      "akhan",
+      "kan",
+      "nakk",
+      "sinus",
+      "nazar",
+      "sunan shakti",
+      "nakk band",
+      "motiyabind",
+      "kan dard",
+      "akh dard",
+      "zukham",
+      "nazla"
+    ]
+  },
+  "body_region": "head",
+  "camera": {
+    "position": [
+      0.0,
+      0.0,
+      0.35
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "eyeball_left": {
+      "fma_id": "FMA:54448",
+      "name_en": "Left Eyeball (Bulbus Oculi)",
+      "name_hi": "बायाँ नेत्रगोलक",
+      "name_pa": "ਖੱਬਾ ਅੱਖ ਦਾ ਗੋਲਾ",
+      "review_status": "reviewed",
+      "description": "Left sensory globe encompassing cornea, lens, uvea, and neural retina for visual transduction.",
+      "arterial_supply": "Ophthalmic artery, central retinal artery",
+      "nerve_supply": "Optic nerve (CN II), ciliary nerves",
+      "clinical_significance": "Cataracts, glaucoma, retinal detachment, refractive errors."
+    },
+    "eyeball_right": {
+      "fma_id": "FMA:54449",
+      "name_en": "Right Eyeball (Bulbus Oculi)",
+      "name_hi": "दायाँ नेत्रगोलक",
+      "name_pa": "ਸੱਜਾ ਅੱਖ ਦਾ ਗੋਲਾ",
+      "review_status": "reviewed",
+      "description": "Right sensory globe encompassing cornea, lens, uvea, and neural retina for visual transduction.",
+      "arterial_supply": "Ophthalmic artery, central retinal artery",
+      "nerve_supply": "Optic nerve (CN II), ciliary nerves",
+      "clinical_significance": "Cataracts, glaucoma, macular degeneration, amblyopia."
+    },
+    "extraocular_muscles": {
+      "fma_id": "FMA:49033",
+      "name_en": "Extraocular Muscles",
+      "name_hi": "नेत्र बाहरी मांसपेशियां",
+      "name_pa": "ਅੱਖ ਦੀਆਂ ਬਾਹਰੀ ਮਾਸਪੇਸ਼ੀਆਂ",
+      "review_status": "reviewed",
+      "description": "Six bilateral striated muscles (recti and obliques) executing precision conjugate globe kinematics.",
+      "arterial_supply": "Muscular branches of ophthalmic artery",
+      "nerve_supply": "Oculomotor (CN III), Trochlear (CN IV), Abducens (CN VI)",
+      "clinical_significance": "Strabismus, diplopia, cranial nerve palsies."
+    },
+    "optic_nerves": {
+      "fma_id": "FMA:50863",
+      "name_en": "Optic Nerves & Chiasm (CN II)",
+      "name_hi": "ऑप्टिक नसों और किआस्म",
+      "name_pa": "ਆਪਟਿਕ ਨਸਾਂ",
+      "review_status": "reviewed",
+      "description": "Bilateral paired second cranial nerves carrying visual afferents from retinal ganglion cells to the brain.",
+      "arterial_supply": "Central retinal artery, pial plexus",
+      "nerve_supply": "Special somatic sensory (vision)",
+      "clinical_significance": "Optic neuritis, papilledema, bitemporal hemianopsia."
+    },
+    "inner_ear_cochlea": {
+      "fma_id": "FMA:60908",
+      "name_en": "Inner Ear Cochlea & Vestibular Canals",
+      "name_hi": "आंतरिक कान कोक्लीअ और वेस्टिबुल",
+      "name_pa": "ਅੰਦਰੂਨੀ ਕੰਨ",
+      "review_status": "reviewed",
+      "description": "Membranous labyrinth housing organ of Corti for auditory transduction and semicircular canals for balance.",
+      "arterial_supply": "Labyrinthine artery (AICA branch)",
+      "nerve_supply": "Vestibulocochlear nerve (CN VIII)",
+      "clinical_significance": "Sensorineural hearing loss, Meniere disease, benign paroxysmal positional vertigo (BPPV)."
+    },
+    "paranasal_sinuses": {
+      "fma_id": "FMA:59670",
+      "name_en": "Paranasal Sinuses",
+      "name_hi": "पैरानासल साइनस",
+      "name_pa": "ਪੈਰਾਨਾਸਲ ਸਾਈਨਸ",
+      "review_status": "reviewed",
+      "description": "Air-filled mucosal pneumatic cavities (frontal, maxillary, ethmoid, sphenoid) ventilating into nasal meatuses.",
+      "arterial_supply": "Maxillary and ophthalmic arterial branches",
+      "nerve_supply": "Trigeminal nerve (CN V1, CN V2)",
+      "clinical_significance": "Acute/chronic rhinosinusitis, barotrauma, mucoceles."
+    },
+    "nasal_airway_septum": {
+      "fma_id": "FMA:59669",
+      "name_en": "Nasal Airway & Cartilaginous Septum",
+      "name_hi": "नाक का वायुमार्ग और पट",
+      "name_pa": "ਨੱਕ ਦਾ ਸਾਹ ਮਾਰਗ ਅਤੇ ਪਰਦਾ",
+      "review_status": "reviewed",
+      "description": "Median osteocartilaginous septum and bilateral turbinate chambers conditioning inspired respiratory air.",
+      "arterial_supply": "Sphenopalatine, greater palatine, and ethmoidal arteries (Kiesselbach plexus)",
+      "nerve_supply": "Olfactory nerve (CN I), maxillary nerve (CN V2)",
+      "clinical_significance": "Deviated nasal septum, epistaxis, allergic rhinitis."
+    },
+    "ophthalmic_vasculature": {
+      "fma_id": "FMA:49949",
+      "name_en": "Ophthalmic Neurovascular Arcade",
+      "name_hi": "नेत्र वाहिका जाल",
+      "name_pa": "ਅੱਖਾਂ ਦਾ ਖੂਨ ਵਹਿਣ ਪ੍ਰਣਾਲੀ",
+      "review_status": "reviewed",
+      "description": "Ophthalmic arterial arcade and vortex venous tributaries draining the orbit into cavernous sinus.",
+      "arterial_supply": "Internal carotid artery (ophthalmic branch)",
+      "nerve_supply": "Autonomic ciliary ganglion, sympathetics",
+      "clinical_significance": "Central retinal artery occlusion (amaurosis fugax), carotid-cavernous fistula."
+    }
+  }
+}

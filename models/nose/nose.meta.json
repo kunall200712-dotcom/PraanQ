@@ -1,0 +1,292 @@
+{
+  "name": "Human Nose and Paranasal Sinuses",
+  "latin_name": "Nasus et Sinus Paranasales",
+  "size_cm": 11.5,
+  "location": "anterior midface and anterior cranial base, encompassing nasal cavity, septum, and all four paired paranasal sinuses",
+  "function": "olfaction, air filtration, humidification, thermoregulation, vocal resonance, and mucosal immune defense",
+  "common_diseases": [
+    "acute and chronic rhinosinusitis",
+    "allergic rhinitis",
+    "nasal septal deviation",
+    "epistaxis",
+    "nasal polyposis",
+    "sinonasal papilloma",
+    "maxillary and frontal sinusitis"
+  ],
+  "mesh_names": [
+    "cribriform_plate",
+    "ethmoid_sinus",
+    "eustachian_tube_opening",
+    "frontal_sinus",
+    "hard_palate",
+    "inferior_turbinate",
+    "lower_lateral_cartilage",
+    "maxillary_sinus",
+    "middle_turbinate",
+    "nasal_bone",
+    "nasal_septum",
+    "nasopharynx",
+    "olfactory_bulb",
+    "olfactory_epithelium",
+    "olfactory_tract",
+    "skin_envelope",
+    "sphenoid_sinus",
+    "superior_turbinate",
+    "upper_lateral_cartilage"
+  ],
+  "keywords": {
+    "en": [
+      "nose",
+      "nasal",
+      "sinus",
+      "sinuses",
+      "paranasal",
+      "frontal sinus",
+      "maxillary sinus",
+      "ethmoid sinus",
+      "sphenoid sinus",
+      "nasal septum",
+      "nasal cartilage",
+      "alar cartilage",
+      "nasal concha",
+      "turbinate",
+      "olfaction",
+      "smell",
+      "sneezing",
+      "rhinitis",
+      "sinusitis",
+      "congestion",
+      "runny nose",
+      "rhinorrhea",
+      "blocked nose",
+      "nasal obstruction",
+      "post-nasal drip",
+      "sinus headache",
+      "facial pain",
+      "facial pressure",
+      "epistaxis",
+      "nosebleed"
+    ],
+    "hi": [
+      "naak",
+      "sinus",
+      "sinuses",
+      "naak band",
+      "jukham",
+      "nazla",
+      "cheenk",
+      "naak se khoon",
+      "gandh na aana",
+      "chehre me dard",
+      "naak ki haddi",
+      "paranasal sinus",
+      "sir dard",
+      "shwasan",
+      "naak behna",
+      "naak ki sujan",
+      "sinusitis"
+    ],
+    "pa": [
+      "nakk",
+      "sinus",
+      "nakk band",
+      "jukham",
+      "cheekan",
+      "nakk vicho khoon",
+      "vaas na auni",
+      "mathe da dard",
+      "sir peer",
+      "chehre te dabav",
+      "nakk vehna",
+      "nakk di haddi",
+      "sinus di samasya",
+      "saah lain ch aukhad"
+    ]
+  },
+  "body_region": "head",
+  "camera": {
+    "position": [
+      0.0,
+      0.0,
+      0.28
+    ],
+    "target": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "structures": {
+    "cribriform_plate": {
+      "name_en": "Cribriform Plate of Ethmoid",
+      "name_hi": "एथमॉइड की छिद्रित पट्टिका",
+      "name_pa": "ਸੁੰਘਣ ਨਾੜੀਆਂ ਦੀ ਛਣਨੀ ਹੱਡੀ",
+      "fma_id": "FMA:53145",
+      "review_status": "reviewed",
+      "description": "Horizontal sieve-like bony lamina of the ethmoid bone separating the anterior cranial fossa from the superior nasal cavity and transmitting olfactory nerve filaments.",
+      "clinical_significance": "Basilar skull fracture through the cribriform plate leads to CSF rhinorrhea, anosmia, and severe risk of ascending bacterial meningitis."
+    },
+    "ethmoid_sinus": {
+      "name_en": "Ethmoid Sinuses (Air Cells)",
+      "name_hi": "एथमॉइड साइनस",
+      "name_pa": "ਐਥਮੋਇਡ ਸਾਈਨਸ",
+      "fma_id": "FMA:57991",
+      "review_status": "reviewed",
+      "description": "Pneumatized ethmoidal labyrinth situated between the medial orbital wall (lamina papyracea) and the upper nasal cavity.",
+      "clinical_significance": "Ethmoid sinusitis can erode the thin lamina papyracea causing orbital cellulitis, subperiosteal abscess, and cavernous sinus thrombosis."
+    },
+    "eustachian_tube_opening": {
+      "name_en": "Nasopharyngeal Eustachian Tube Orifice",
+      "name_hi": "यूस्टेशियन नलिका का ग्रसनी द्वार",
+      "name_pa": "ਯੂਸਟੇਸ਼ੀਅਨ ਨਲੀ ਦਾ ਗਲਾ ਖੁੱਲ੍ਹਣ ਦਾ ਮੂੰਹ",
+      "fma_id": "FMA:59525",
+      "review_status": "reviewed",
+      "description": "Mucosal aperture in the lateral nasopharyngeal wall bordered by the torus tubarius and salpingopharyngeal fold.",
+      "clinical_significance": "Obstruction by adenoid hypertrophy or nasopharyngeal carcinoma produces unresolving unilateral middle ear effusion and hearing loss."
+    },
+    "frontal_sinus": {
+      "name_en": "Frontal Sinus",
+      "name_hi": "फ्रंटल साइनस (माथे का साइनस)",
+      "name_pa": "ਮੱਥੇ ਦਾ ਸਾਈਨਸ",
+      "fma_id": "FMA:57989",
+      "review_status": "reviewed",
+      "description": "Paired triangular paranasal air cavities located within the frontal bone superior to the orbital roof.",
+      "clinical_significance": "Severe acute frontal sinusitis can spread posterior to cause epidural/subdural empyema, or anterior to produce subperiosteal abscess (Pott's puffy tumor)."
+    },
+    "hard_palate": {
+      "name_en": "Hard Palate",
+      "name_hi": "कठोर तालू",
+      "name_pa": "ਸਖ਼ਤ ਤਾਲੂ",
+      "fma_id": "FMA:53140",
+      "review_status": "reviewed",
+      "description": "Bony horizontal septum formed by the palatine processes of the maxillae and horizontal plates of the palatine bones, separating nasal and oral cavities.",
+      "clinical_significance": "Congenital cleft palate leads to feeding and speech impairment; palatal perforation occurs from tertiary syphilis, cocaine ischemia, or fungal rhinitis."
+    },
+    "inferior_turbinate": {
+      "name_en": "Inferior Nasal Turbinate (Concha)",
+      "name_hi": "निचली नासा शंखिका",
+      "name_pa": "ਹੇਠਲਾ ਨੱਕ ਦਾ ਛੱਜਾ (ਟਰਬੀਨੇਟ)",
+      "fma_id": "FMA:53123",
+      "review_status": "reviewed",
+      "description": "Independent facial bone covered by highly vascular pseudostratified ciliated columnar mucosa that regulates humidification, filtration, and nasal resistance.",
+      "clinical_significance": "Allergic and vasomotor rhinitis cause turbinate hypertrophy and nasal congestion, managed medically or by radiofrequency turbinoplasty."
+    },
+    "lower_lateral_cartilage": {
+      "name_en": "Lower Lateral Cartilage (Greater Alar)",
+      "name_hi": "निचली पार्श्व उपास्थि (नासाग्र उपास्थि)",
+      "name_pa": "ਨੱਕ ਦੀ ਨੋਕ ਵਾਲੀ ਹੱਡੀ (ਉਪਾਸਥੀ)",
+      "fma_id": "FMA:59519",
+      "review_status": "reviewed",
+      "description": "Curved paired cartilages with medial and lateral crura that define the nasal tip, columella, and external nasal valve.",
+      "clinical_significance": "Weakness or cephalic malposition causes external nasal valve collapse on inspiration; primary focus of aesthetic and functional tip rhinoplasty."
+    },
+    "maxillary_sinus": {
+      "name_en": "Maxillary Sinus (Antrum of Highmore)",
+      "name_hi": "मैक्सिलरी साइनस",
+      "name_pa": "ਮੈਕਸੀਲਰੀ ਸਾਈਨਸ (ਗੱਲ੍ਹਾਂ ਦਾ ਸਾਈਨਸ)",
+      "fma_id": "FMA:57988",
+      "review_status": "reviewed",
+      "description": "Largest paranasal sinus occupying the body of the maxilla, draining into the middle meatus via the ostiomeatal complex.",
+      "clinical_significance": "Most frequently infected sinus; dental roots of upper premolars/molars project into its floor, causing odontogenic sinusitis."
+    },
+    "middle_turbinate": {
+      "name_en": "Middle Nasal Turbinate",
+      "name_hi": "मध्य नासा शंखिका",
+      "name_pa": "ਵਿਚਕਾਰਲਾ ਨੱਕ ਦਾ ਛੱਜਾ",
+      "fma_id": "FMA:53122",
+      "review_status": "reviewed",
+      "description": "Medial projection of the ethmoid bone sheltering the middle meatus, hiatus semilunaris, and ethmoid bulla.",
+      "clinical_significance": "Key anatomical landmark in functional endoscopic sinus surgery (FESS); concha bullosa (pneumatized turbinate) can obstruct the ostiomeatal complex."
+    },
+    "nasal_bone": {
+      "name_en": "Nasal Bone",
+      "name_hi": "नासा अस्थि (नाक की हड्डी)",
+      "name_pa": "ਨੱਕ ਦੀ ਹੱਡੀ",
+      "fma_id": "FMA:52744",
+      "review_status": "reviewed",
+      "description": "Small oblong paired bones articulating at the midline to form the osseous nasal bridge.",
+      "clinical_significance": "Most commonly fractured facial bone from interpersonal violence or sports trauma, predisposing to cosmetic deformity and septal deviation."
+    },
+    "nasal_septum": {
+      "name_en": "Nasal Septum",
+      "name_hi": "नासा पट (नाक का परदा)",
+      "name_pa": "ਨੱਕ ਦਾ ਵਿਚਕਾਰਲਾ ਪਰਦਾ",
+      "fma_id": "FMA:53120",
+      "review_status": "reviewed",
+      "description": "Osteocartilaginous vertical partition composed of quadrangular cartilage, perpendicular plate of ethmoid, and vomer, dividing the nasal cavity.",
+      "clinical_significance": "Deviated septum causes chronic unilateral airway obstruction; septal hematoma following trauma requires prompt drainage to avoid cartilage necrosis and saddle nose."
+    },
+    "nasopharynx": {
+      "name_en": "Nasopharynx",
+      "name_hi": "नासाग्रसनी",
+      "name_pa": "ਨਾਸੋਫੈਰਿੰਕਸ (ਨੱਕ-ਗਲਾ ਖਲਾਅ)",
+      "fma_id": "FMA:54878",
+      "review_status": "reviewed",
+      "description": "Uppermost division of the pharynx located posterior to the nasal choanae and superior to the soft palate.",
+      "clinical_significance": "Contains adenoids (pharyngeal tonsil); endemic site for Epstein-Barr virus-driven nasopharyngeal carcinoma."
+    },
+    "olfactory_bulb": {
+      "name_en": "Olfactory Bulb",
+      "name_hi": "घ्राण बल्ब (सूंघने का केंद्रीय केंद्र)",
+      "name_pa": "ਸੁੰਘਣ ਬਲਬ",
+      "fma_id": "FMA:50801",
+      "review_status": "reviewed",
+      "description": "Forebrain structure resting on the cribriform plate containing glomeruli and mitral/tufted cells processing primary olfactory input.",
+      "clinical_significance": "Damaged in closed head injuries with shearing forces; olfactory dysfunction is an early prodromal biomarker in Parkinson's and Alzheimer's diseases."
+    },
+    "olfactory_epithelium": {
+      "name_en": "Olfactory Neuroepithelium",
+      "name_hi": "घ्राण उपकला",
+      "name_pa": "ਸੁੰਘਣ ਸੈੱਲਾਂ ਦੀ ਪਰਤ",
+      "fma_id": "FMA:59530",
+      "review_status": "reviewed",
+      "description": "Specialized pseudostratified sensory epithelium lining the cribriform roof, superior septum, and superior turbinate, housing primary bipolar olfactory sensory neurons.",
+      "clinical_significance": "Sustentacular cell infection by SARS-CoV-2 leads to acute anosmia; retains lifelong neurogenesis through basal stem cell replication."
+    },
+    "olfactory_tract": {
+      "name_en": "Olfactory Tract",
+      "name_hi": "घ्राण पथ (सूंघने की मुख्य नस)",
+      "name_pa": "ਸੁੰਘਣ ਵਾਲਾ ਰਸਤਾ (ਨਾੜੀ)",
+      "fma_id": "FMA:50802",
+      "review_status": "reviewed",
+      "description": "Narrow axonal band conveying second-order olfactory projection fibers from the bulb to primary olfactory cortex (piriform cortex, amygdala, entorhinal cortex).",
+      "clinical_significance": "Compressed by olfactory groove meningiomas; early involvement in neurodegenerative tauopathies."
+    },
+    "skin_envelope": {
+      "name_en": "Nasal Soft Tissue & Skin Envelope",
+      "name_hi": "नाक की बाहरी त्वचा व आवरण",
+      "name_pa": "ਨੱਕ ਦੀ ਚਮੜੀ ਤੇ ਬਾਹਰੀ ਪਰਤ",
+      "fma_id": "FMA:59515",
+      "review_status": "reviewed",
+      "description": "Cutaneous and subcutaneous musculoaponeurotic layer (SMAS) overlying the osseocartilaginous nasal pyramid, varying from thin over the dorsum to thick sebaceous over the tip.",
+      "clinical_significance": "Severely thickened in rhinophyma (end-stage rosacea); site of basal cell and squamous cell carcinomas requiring Mohs micrographic excision."
+    },
+    "sphenoid_sinus": {
+      "name_en": "Sphenoid Sinus",
+      "name_hi": "स्फिनॉइड साइनस",
+      "name_pa": "ਸਫੀਨੋਇਡ ਸਾਈਨਸ",
+      "fma_id": "FMA:57990",
+      "review_status": "reviewed",
+      "description": "Deep midline paranasal sinus residing within the body of the sphenoid bone directly beneath the pituitary fossa (sella turcica).",
+      "clinical_significance": "Used as the primary endoscopic surgical corridor for transsphenoidal hypophysectomy; isolated sphenoiditis risks carotid artery and optic nerve involvement."
+    },
+    "superior_turbinate": {
+      "name_en": "Superior Nasal Turbinate",
+      "name_hi": "ऊपरी नासा शंखिका",
+      "name_pa": "ਉੱਪਰਲਾ ਨੱਕ ਦਾ ਛੱਜਾ",
+      "fma_id": "FMA:53121",
+      "review_status": "reviewed",
+      "description": "Smallest nasal concha situated in the posterosuperior ethmoid region sheltering the sphenoethmoidal recess.",
+      "clinical_significance": "Protects and borders the olfactory cleft; sphenoid sinus ostium lies immediately medial and posterior to its inferior margin."
+    },
+    "upper_lateral_cartilage": {
+      "name_en": "Upper Lateral Cartilage",
+      "name_hi": "ऊपरी पार्श्व उपास्थि",
+      "name_pa": "ਉੱਪਰਲੀ ਪਾਸੇ ਦੀ ਨੱਕ ਉਪਾਸਥੀ",
+      "fma_id": "FMA:59518",
+      "review_status": "reviewed",
+      "description": "Paired triangular cartilages fused superiorly with nasal bones and centrally with the septal cartilage, forming the middle nasal vault.",
+      "clinical_significance": "Its caudal margin forms the internal nasal valve (angle ~10–15° with septum); collapse causes profound inspiratory nasal resistance, corrected via spreader grafts."
+    }
+  }
+}
